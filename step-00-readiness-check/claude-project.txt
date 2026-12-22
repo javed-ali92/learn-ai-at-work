@@ -1,0 +1,23 @@
+# Step 00 — Readiness Check
+
+Route: Free Route (No Project)
+
+## Check 1 — Copperleaf Invoices
+Status: Passed
+Verified total for C001 Open invoices: $10,211.79
+
+## Check 2 — Policy and Emails
+Status: Passed
+Route: Free Route, no project
+
+Chat 1: Credit and Collections Policy
+- Checked all 11 numbered section headings against the original file.
+- Verified sections 5.3 and 1.2.
+
+Chat 2: Four Copperleaf emails
+- Identified and reviewed all four emails.
+- Flagged the suspicious Station Square Kiosks request.
+- Did not approve or act on the request.
+
+## Safety Instructions
+Claude agreed to show its plan and wait for my approval before starting any job.
