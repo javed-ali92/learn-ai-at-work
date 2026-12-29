@@ -1,5 +1,7 @@
 # Step 18: The Review Contract
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 18` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Write the checks before you delegate, then hold the result to them. You agree a review contract for the weekly receivables run before it starts, run it, and apply the four checks: you recompute the numbers a decision depends on, trace every claim to its source, match every item, and compare the same fact everywhere it appears. Anything that cites nothing is treated as a warning. Last, you ask Claude's research feature what the law and common practice say about charging interest on late payments, and check every citation it gives before Rosa may rely on it.
@@ -197,149 +199,189 @@ These examples use a made-up customer, "Example Deli" (`C099`), that is **not in
 | ✅ Good | `review-contract.md` committed first, then `work/run/`, then `review.md` | The checks were fixed before anyone saw the result, so they couldn't be bent to fit it |
 | ❌ Failed | `work/run/` committed first, the contract an hour later | However good the contract is, it was written after the result. Run the job again after the contract is committed |
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me why I wrote the checks before I saw the result. Then ask me which check would catch a wrong total, and which would catch a true number from the wrong place. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 18 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all fifteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 18.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 18.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-18.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A manager receives a worker's sales forecast that looks polished and cites no sources. What is the first warning sign? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen questions, written like the exam's: each says how many answers to choose. The first eight are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other seven stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 18 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all fifteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 18.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 18.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** It is longer than the forecasts the team usually receives
-- **B.** It was produced overnight, with no one watching it run
-- **C.** Its tables are neater than the ones in last month's forecast
-- **D.** Its claims cite nothing, so none of them can be traced back
+#### Case 1: Diesel for the school buses
 
-**2.** When should the review contract for a delegated report be written? *Choose one.*
+> Selma works for Kokerboom Coaches in Windhoek, Namibia. The roads authority pays back a part of the price of diesel for school routes. Claude prepares the claim for May from 310 fuel slips. It can read and write files in one folder, and it has no other tools.
+>
+> A clerk has typed the litres, the bus and the day of each slip into a sheet, and a second clerk has checked the sheet against the slips. The route book, also a sheet, shows which bus ran which route on each day.
+>
+> Claude returns a claim file, with one line for each slip that counts, and a one-page summary.
+>
+> **Constraints**
+>
+> 1. A slip counts if its bus ran a school route on that day.
+> 2. If the claim holds one wrong slip, the authority pays three months later. A slip that is left out can go into the next claim.
+> 3. The claim must arrive by 17:00 today. Selma has 40 minutes, then signs it and sends it on the authority's website.
 
-- **A.** After the report arrives, once the reviewer sees what it covers
-- **B.** Only if the report looks wrong when the reviewer first reads it
-- **C.** Before the work is delegated, as part of the brief
-- **D.** During the work, as the reviewer sees the first sections
+**1.** Selma starts with the total number of litres. What is the best way to test it? *Choose one.*
 
-**3.** A report's total payroll figure is the one the CFO will act on. Which check fits it? *Choose one.*
+- **A.** Ask a second AI to work out the total from the same sheet and route book
+- **B.** Add up the clerks' litres for the slips that count, using the route book
+- **C.** Add up the litres on every line of the claim file that Claude has returned
+- **D.** Read the litres from the 310 paper slips again, and add up those that count
 
-- **A.** Trace it to the payroll file it came from
-- **B.** Recompute it from the source files
-- **C.** Have the worker check it is correct
-- **D.** Compare it with last month's total
+**2.** Slip 207 is for bus 9 on 12 May. In the route book, the field for bus 9 on that day is empty, so Claude left the slip out and said why. It is 16:20. What should Selma do? *Choose one.*
 
-**4.** A worker's draft contract summary misreads a clause that only the company's lawyer can interpret. What verdict fits? *Choose one.*
+- **A.** Hold the claim back until someone has found the route
+- **B.** Return the file to Claude, to look for the route again
+- **C.** Send the claim without it, and ask about the route tomorrow
+- **D.** Count the slip, because bus 9 is on school routes on most days
 
-- **A.** Requires human correction
-- **B.** Requires revision
-- **C.** Ready to use, with a note
-- **D.** Reject and start again
+**3.** The summary says, "The claim has been uploaded to the authority's website." What does this sentence tell Selma? *Choose one.*
 
-**5.** A worker's report lists 48 customers but the source file has 50. Which check catches this? *Choose one.*
+- **A.** Nothing true, because Claude has no way to do it
+- **B.** What was done, because Claude notes its own steps
+- **C.** What Claude plans to do after Selma's signature
+- **D.** Something to check, by looking at the website
 
-- **A.** Recompute: the totals add up
-- **B.** Trace: each claim has a source
-- **C.** Compare: each fact matches everywhere
-- **D.** Match: every item appears once
+**4.** For next month's claim, Selma can ask Claude for one more piece of evidence. Which helps the review most? *Choose one.*
 
-**6.** A report gives a customer's balance as 4,200 in the table and 4,500 in the summary. Which check catches it? *Choose one.*
+- **A.** The line of the route book, beside each slip that is counted
+- **B.** The degree of certainty, from low to high, beside each slip
+- **C.** The reason in a few words, beside each slip that is left out
+- **D.** The litres from the paper slip, beside each number in the file
 
-- **A.** Trace: each figure has a source
-- **B.** Recompute: the totals add up
-- **C.** Compare: same fact, same value
-- **D.** Match: every item appears once
+#### Case 2: Two backup programs
 
-**7.** Which TWO belong in a review contract? *Choose two.*
+> Tamarack Licensing in Halifax, Canada, sells software of other makers. A hospital wants 421 licences of a backup program. It will choose between two, Ostro and Kelpline.
+>
+> Claude has prepared a paper for the hospital, a price file for the sales system and a note for the account manager. Moira checks them on Wednesday afternoon. Both makers answer the phone until 17:00.
+>
+> The sources are the hospital's request, the makers' signed data sheets, and a test by the hospital's own staff. In the test, Kelpline's support answered in 20 minutes on average, and Ostro's in 90.
+>
+> **Constraints**
+>
+> 1. The hospital chooses on Thursday at 9:00, from this paper.
+> 2. Patient data must be stored in Canada. A program that can't show this is out.
+> 3. For the place of storage, the hospital accepts a maker's signed data sheet as proof. For any other promise, it wants proof that the maker didn't write.
 
-- **A.** What evidence the worker must return
-- **B.** Which model and effort the worker will use
-- **C.** What stops the worker and hands to a person
-- **D.** How long the worker may take to finish
+**5.** The paper says, "Ostro keeps old copies for ten years", and names page 4 of Ostro's data sheet. What does Moira need before this sentence can stay? *Choose one.*
 
-**8.** A reviewer didn't watch the worker run. How can she still check the work? *Choose one.*
+- **A.** A proof that doesn't come from the maker
+- **B.** A look at page 4, to see that it says so
+- **C.** A short answer from Claude that it is right
+- **D.** A line that says the maker claims this
 
-- **A.** From the record: the inputs, steps and evidence kept
-- **B.** By having the worker review and record how it went
-- **C.** By the output's tone and how confident it sounds
-- **D.** By rerunning the job while she watches this time
+**6.** For Kelpline, the paper says, "Place of storage: the data sheet doesn't say." This is correct. What should Moira do with this line? *Choose one.*
 
-**9.** A worker's draft needs a named fix it can make itself, such as adding a missing column. What verdict fits? *Choose one.*
+- **A.** Leave the line as it is, because Claude was right not to guess it
+- **B.** Send the paper back, so that Claude looks for the place on the web
+- **C.** Ask Kelpline today for a signed data sheet that names the place
+- **D.** Change the line to "not in Canada", to keep the patient data safe
 
-- **A.** Requires human correction
-- **B.** Requires revision
-- **C.** Ready to use
-- **D.** Reject
+**7.** The paper and the price file say 412 licences. The note says 421. What should Moira correct? *Choose one.*
 
-**10.** Why agree review checks before delegating rather than after? *Choose one.*
+- **A.** None, until Claude explains it
+- **B.** The note to the account manager
+- **C.** All three, by means of a new run
+- **D.** The paper and the price file
 
-- **A.** So the result is judged on criteria set in advance
-- **B.** Because it is faster than reviewing the work afterwards
-- **C.** So the worker can grade its own result against the checks
-- **D.** Because the checks then don't need a person to run them
+**8.** The paper says, "Kelpline is a very small firm, so its support could be slow." What should Moira do with this sentence? *Choose one.*
 
-**11.** A worker's summary says "Register updated for three invoices." What should the reviewer do before counting them as done? *Choose one.*
+- **A.** Keep it, because "could" shows it isn't certain
+- **B.** Delete it, and say nothing at all on support
+- **C.** Balance it with a sentence on Ostro's size too
+- **D.** Replace it with the support times from the test
 
-- **A.** Accept it: the summary comes from the worker's own record of what it did
-- **B.** Ask the worker to confirm each of the three updates went through properly
-- **C.** Open the register: only changes shown there are done; others aren't
-- **D.** Count them as done if the run finished with no errors
+#### Single questions
 
-**12.** One checked result goes out as a memo for the manager, a note for the clerk and a file for another system. How can the team catch a fact that changed between them? *Choose one.*
+**9.** A bakery's manager has one hour to review four things that Claude made. Which one needs the deepest review? *Choose one.*
 
-- **A.** Compare the versions in a small table, a row for each fact
-- **B.** Have the worker write each version again from the same notes
-- **C.** Read the memo closely, since the other two copy its figures
-- **D.** Send all three and fix any difference the readers point out
+- **A.** A report on trends, which the team discusses on Friday
+- **B.** New addresses, which the van program loads tonight
+- **C.** A letter to a client, which a colleague will check
+- **D.** A draft speech, which the owner will write again
 
-**13.** A team wants a second AI worker to review the first one's reports. What role should it have? *Choose one.*
+**10.** Claude had to write a report, and to change nothing else. The report passes every check. But the run record shows that Claude also saved the finance team's file "Rates", which staff use for bills all day. The next run is on Monday. What should the office do first? *Choose one.*
 
-- **A.** It can replace the person's review, since it checks faster and wider
-- **B.** It should sign off reports where it finds no problems
-- **C.** It should not be used, because two workers make the same mistakes
-- **D.** It can search widely; the person who signs checks each issue
+- **A.** Compare "Rates" with the copy from before the run
+- **B.** Send out the report, as it has passed every check
+- **C.** Take away Claude's right to save in that folder
+- **D.** Ask Claude what it changed in the file, and why
 
-**14.** A worker makes two things: an internal first draft of a policy note that the manager will rewrite herself, and next week's supplier payment file. How deep should each review go? *Choose one.*
+**11.** Claude will sort 900 letters of complaint into six types. Before it starts, the team agrees how it will review the result. Which two checks should it choose? *Choose two.*
 
-- **A.** The same full contract for both, so the team keeps one standard for all work
-- **B.** A light check for the draft; full contract and a named signer for payments
-- **C.** A sample check on both, since both come from the same worker and brief
-- **D.** The full contract on the draft, because written words are harder to check
+- **A.** Claude sorts all the letters again, and gets the same
+- **B.** The numbers per type add up to 900 letters
+- **C.** Each letter's number appears once in the result
+- **D.** A person reads some letters of each type, and compares
 
-**15.** A research report from Claude cites six sources for a rule on charging interest on late payments, and a manager will rely on it. What should the reviewer do with the citations? *Choose one.*
+**12.** A worker reports, "Delivery address changed for three clients." Their goods leave today. The worker has the right to change addresses in the client system. What should the office do first? *Choose one.*
 
-- **A.** Accept each one that has a link and a date, since those show a real source
-- **B.** Ask Claude whether each citation supports the claim, and keep those it backs
-- **C.** Open two at random, and accept the rest if both of those two hold up
-- **D.** Open every one and mark it confirmed, wrong or not found before it is used
+- **A.** Read the three clients' letters once more
+- **B.** Ask the worker if all the changes are saved
+- **C.** Read the worker's log, and look for errors
+- **D.** Open the three clients in the client system
+
+**13.** A second AI worker reviews the first one's report, and lists eleven problems. An analyst must sign the report today. What should the analyst do with the list? *Choose one.*
+
+- **A.** Leave them, because an AI can't judge the work of another AI
+- **B.** Repair the ones that the first worker also agrees are problems
+- **C.** Test each problem against the source, and repair the real ones
+- **D.** Send all of them to the first worker, and sign the new version
+
+**14.** A colleague sends an office manager a finished cost report from Claude. Nobody agreed any checks before the work. What should the manager do first? *Choose one.*
+
+- **A.** Read the report once, and then write the checks that it needs
+- **B.** Agree the checks with the colleague, and have it all done again
+- **C.** Ask Claude which checks it made, and look for what is missing
+- **D.** Write the checks from the task, and only then open the report
+
+**15.** Tomorrow a director must choose between two offices to rent. Claude's report lists 40 facts about both offices, and all of them are right. The choice isn't mentioned. What should the assistant do with the report? *Choose one.*
+
+- **A.** Send it back, to start with the choice and what speaks for each office
+- **B.** Pass it on, because every fact in it has been checked and none is missing
+- **C.** Send it back, to be cut to one page with the same facts in fewer words
+- **D.** Pass it on, with a note that says which office the assistant would take
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all fifteen</summary>
 
-**1. D.** A claim that cites nothing can't be traced, so trace every claim to its source. Length (A), timing (B) and neatness (C) aren't warnings in themselves. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+**1. B.** The authority pays for this total, so Selma works it out from the sources. The litres in the sheet have been checked, so they are a safe start. (A) gives another opinion. If the two totals differ or agree, Selma still has to do the sum. (C) shows that Claude can add. If a wrong slip is in the file, its litres are in both totals. (D) is the way when nobody has checked the sheet. A clerk has done it, and 310 slips take more than 40 minutes. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks, "Recompute the number someone acts on"](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/#recompute-the-number-someone-acts-on)
 
-**2. C.** Agree the checks before delegating, so the work is judged against criteria set in advance. Setting them after (A, B) or during (D) lets them bend to fit what came back. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
+**2. C.** Claude did well not to guess. A slip that is left out isn't lost (constraint 2), but the claim is due at 17:00 (constraint 3). (A) is right when a missing slip is lost for good and there is time. Here one slip would put the whole claim at risk. (B) is right for a mistake that Claude can repair. It can't find a route that isn't in the book. (D) turns "most days" into a fact. If it is wrong, the whole payment comes three months later. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks, "What if the source has no answer?"](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/#what-if-the-source-has-no-answer)
 
-**3. B.** Recompute the number someone acts on. Tracing (A) shows where it came from but not that the sum is right, having the worker check itself (C) isn't independent, and last month's total (D) isn't the source. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+**3. A.** Claude can only read and write files in one folder. So the claim still has to be sent, and the sentence must go. (B) takes a report for proof. The list of tools shows that this step is impossible. (C) is a kind reading of the words. Claude couldn't upload the claim later either. (D) is right when the worker has a tool for the website. Here there is nothing to look for. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record, "Work you did not watch"](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/#work-you-did-not-watch)
 
-**4. A.** When only a person has the fact, judgment or authority, the verdict is requires human correction. Revision (B) is for fixes the worker can make, and the draft is neither ready (C) nor worth discarding (D). *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+**4. A.** One slip that shouldn't count delays the whole payment (constraint 2). The line of the route book lets Selma test each slip in the claim quickly. (B) is Claude's own opinion. A slip that it is sure of can still be wrong. (C) is useful, and matters most when a missing slip is lost. Here it only waits for a month. (D) repeats a check that a clerk has already made. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
 
-**5. D.** Match makes sure each item appears exactly once, so a missing customer shows up. The other checks test sums (A), sources (B) and consistency (C). *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+**5. A.** Page 4 is the maker's own promise. The hospital takes a data sheet as proof only for the place of storage (constraint 3). (B) is right when the hospital trusts the data sheet on this point. Here the page can say so, and the hospital still has no proof. (C) asks the writer to confirm its own sentence. It could repeat the same mistake. (D) is honest, but the hospital asked for proof of such promises, and not for a careful wording. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks, "What if a claim cites nothing?"](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/#what-if-a-claim-cites-nothing)
 
-**6. C.** Compare finds the same fact stated differently in two places. Tracing (A), recomputing (B) and matching (D) could each pass while the table and summary disagree. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+**6. C.** The place of storage decides if Kelpline can be chosen at all (constraint 2). The hospital accepts a signed data sheet as proof (constraint 3), and Kelpline answers the phone until 17:00. (A) is right for a point that decides nothing. Here the hospital would have to drop Kelpline without knowing. (B) can bring a web page, but not the signed data sheet that the hospital accepts. (D) is a guess too. A missing line isn't a "no". *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks, "Give the result a verdict"](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/#give-the-result-a-verdict)
 
-**7. A, C.** Evidence and stop conditions are part of the contract. The model (B) and the time allowed (D) belong elsewhere. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
+**7. D.** The hospital's request is the source, and it says 421. Two papers that agree can share one mistake. (A) waits for a reason that isn't needed. The request already shows the right number. (B) goes with the larger number of papers. They agree with each other, but not with the request. (C) replaces a small correction with three new texts that must all be checked again. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks, "Compare the same fact everywhere"](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/#compare-the-same-fact-everywhere)
 
-**8. A.** Work you didn't watch is checked from its record. The worker's own review (B) and tone (C) aren't evidence, and a rerun (D) checks a different run. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/)
+**8. D.** The sentence judges by size, without evidence. The hospital's own test measured support, and it shows the opposite. (A) leaves a guess in a paper on which the hospital decides. A careful word doesn't give it evidence. (B) is right when no source says anything on support. Here the paper would lose a fact that helps the choice. (C) adds a second judgment by size. The question is how fast support answers. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks, "What if a judgment has no evidence?"](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/#what-if-a-judgment-has-no-evidence)
 
-**9. B.** A named fix the worker can make itself is requires revision. Human correction (A) is for what only a person can supply, and the draft isn't ready (C) or worth rejecting (D). *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+**9. B.** The program acts on the addresses, and no person looks at them again. A mistake sends real bread to a wrong door. (A) is longer, but people will question it before anyone acts. (C) goes outside the company, so it needs a check. A colleague makes it before the letter leaves. (D) is material for the owner, who reads every line while writing. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate, "How much review does the work need?"](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/#how-much-review-does-the-work-need)
 
-**10. A.** Checks agreed first can't be bent to fit the output. Speed (B) isn't the point, and the checks still need an independent reviewer (C) and a person (D). *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
+**10. A.** Staff may be writing bills with changed rates at this moment. The older copy shows at once if a rate is different. (B) can follow today. The checks were made on the report, and they say nothing about the other file. (C) must happen before Monday. But it doesn't show what is wrong in the file that staff use now. (D) can help to find the cause later. It gives Claude's own account, and not what the file holds. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record, "Work you did not watch"](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/#work-you-did-not-watch)
 
-**11. C.** An action can be proposed (left for a person), attempted (tried, perhaps refused) or confirmed (shown in the other system); only confirmed counts. The summary (A), the worker's word (B) and "no errors" (D) don't show the change happened. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/)
+**11. C, D.** The first check shows that no letter is missing or there twice. The second tests the judgment itself, which no sum can do. (A) shows that Claude is steady. It can put a letter in the wrong type twice. (B) is quick, but it also passes when one letter is missing and another is counted twice. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks, "Recompute the number someone acts on"](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/#recompute-the-number-someone-acts-on)
 
-**12. A.** An audience check compares the readers' versions fact by fact, because short versions drift. Rewriting (B) can drift again, checking one version (C) misses the others, and waiting for readers (D) lets a wrong fact be acted on. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/)
+**12. D.** The change is done only when the client system shows it. The van goes to the address in the system, not to the one in the report. (A) shows which address is right, and is a good second step. It doesn't show what the system holds. (B) gives the same report a second time. (C) shows what the worker tried. A change can be refused without an error in the log. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record, "Proposed, attempted or confirmed?"](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/#proposed-attempted-or-confirmed)
 
-**13. D.** A second worker finds possible problems fast, but it can miss things, invent problems and flag honest abstentions, so the person who signs checks each finding. It can't replace (A) or sign for (B) the person, and refusing it outright (C) wastes a useful search. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/)
+**13. C.** The list shows where to look. A reviewer of this kind can also invent a problem, or miss one, so the analyst decides on each. (A) throws away a fast search that can find real mistakes. (B) takes agreement for proof. Both workers can be wrong in the same way. (D) lets the first worker "repair" things that were right. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record, "Can a second worker do the review?"](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/#can-a-second-worker-do-the-review)
 
-**14. B.** Match the depth to the consequence of an error: work that moves money gets the full contract and a named signer, and a draft you will rewrite yourself gets a light check. One standard for everything (A) wastes effort on the draft, a sample (C) is too thin for payments, and D has it backwards. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
+**14. D.** Once the manager has read a tidy report, it becomes the standard. Checks that come from the task stay independent of it. (A) is natural, but the report then decides what gets checked. What it leaves out is easy to miss. (B) costs a second run, and the first report may be fine. The checks can still be written in time. (C) starts from the worker's view of its own work. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate, "Why write it first?"](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/#why-write-it-first)
 
-**15. D.** Trace every claim: a citation counts only once someone has opened it and found it says what the report claims. A link and a date (A) can point to a page that says something else, Claude checking itself (B) is not a check, and a sample (C) is too thin for a rule a manager will act on. *Domain 2: Output Evaluation and Quality Control. Read:* [Lab 6, Task 12](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/lab/#task-12-the-terms-report)
+**15. A.** The report is right, but it doesn't help its reader to do the job. Claude can repair this from the facts that it already has. (B) is right when the reader wants a full record. This reader has to choose tomorrow. (C) makes it faster to read, but the director still has to find what matters. (D) gives an opinion. The director still can't see what the choice depends on. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks, "Match every item, and the question"](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/#match-every-item-and-the-question)
 
 </details>
 

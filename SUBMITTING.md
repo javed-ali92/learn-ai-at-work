@@ -105,6 +105,8 @@ Each milestone is graded once, out of 10, and passes at 7: six grades for the wh
 
 **The changed-data check (compulsory, once, before you graduate).** Your graders keep a changed copy of Copperleaf's files that you have never seen: some amounts, payments and credit limits are different. After you submit milestone 6, they send it to you, and within 48 hours you rerun your job on it with the same brief, envelope and review contract, and check the result. Do it in one of two ways: live, on a call with a grader watching, or in one continuous, uncut screen recording (up to ten minutes) that starts with you opening the file they sent. If your capstone used your own role, run your step 20 Copperleaf worker on it instead. It is pass or fail, and you don't graduate without a pass: if you understand the work, the same setup gives the right answer on new data.
 
+**Your overall grade and the ranking.** When you have finished the whole bootcamp, The AI Examination Board gives it one overall grade **out of 500**, worked out from the rubric above, and your letter says so. The other bootcamps are graded out of 1000. A grade of 360 or more is listed in the [Official All Pakistan AI Talent Ranking](https://github.com/panaversity/learn-mcp/blob/main/RANKING.md) and added to your Total. A lower grade stays private to you, in your letter.
+
 ## 10. Defend your work
 
 Claude does much of the work, so the bootcamp checks that you understand and own it. At the end of each milestone (steps 9, 16, 20, 23 and 24) you record a **project defence**: a screen recording, with your voice, of you walking through your own work. It is the conversation a manager, a client or an interviewer will have with you.

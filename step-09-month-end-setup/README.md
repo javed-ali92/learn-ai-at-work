@@ -1,5 +1,7 @@
 # Step 09: One Setup for the Month-End
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 09` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Follow the book's fourth case. Copperleaf's month-end receivables report takes two days of copying between files. You join the features you already use (a project, a skill, and a small script that Claude writes and you check by its results, not by reading it) into one setup, run it for October, and check the report before Rosa sees it. This step ends the first milestone.
@@ -196,131 +198,173 @@ These examples are made up and show no Copperleaf figures. Compare your own file
 | ⚠️ Weak | "Tested in a new thread, works. Rosa approved." | No comparison is shown, so the approval rests on a claim |
 | ❌ Failed | The correction run also changed a band it shouldn't have, and the file still says "approved" | A test that fails must stop the approval. Fix the setup, run both tests again, then ask |
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me how I know that the script is right when I can't read its code. Then ask me what I would check first if November's report looked wrong. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 09 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all thirteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 09.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 09.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-09.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A finance manager wants the month-end report produced the same way every month. Which combination fits best? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen questions, written like the exam's: each says how many answers to choose. The first seven are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other six stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 09 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all thirteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 09.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 09.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** A shared chat thread where the steps are pasted in afresh each month
-- **B.** Memory turned on, so Claude recalls last month's method on its own
-- **C.** A project with instructions, a skill for the steps, a script for the sums
-- **D.** A detailed prompt saved in a document and pasted into a new chat monthly
+#### Case 1: Six gyms, one report
 
-**2.** Claude writes a script that totals invoices by age band. How should the manager check it? *Choose one.*
+> Tomás makes the monthly report of Cumbre Viva, a chain of six gyms in Chile. Each gym puts a file with its members, visits and income on the shared drive on the 1st. The drive is new, and holds only this year's files.
+>
+> Claude runs a setup that Tomás has built: instructions, a skill, a script for the sums, and a corrections file for single mistakes in the data. Each run reads all of them, and makes one pack: the report, the slides and the cover.
+>
+> For August and September, the script's income agreed with totals counted by hand. In October, Tomás rewrote its part for Talca, a gym with two cash desks. The gyms' files have kept the same form.
+>
+> **Constraints**
+>
+> 1. Paula, the owner, reads the report on the 4th. It goes to the investors on the 5th.
+> 2. In Osorno, card payments from the last two days of a month reach the file only on the evening of the 2nd.
+> 3. The investors count only paying members. In every gym's file, people on a free week stand among the members, marked "free".
+> 4. The instructions say that slide 2 shows visits beside last year's visits.
 
-- **A.** Read the code line by line with Claude explaining what each part does
-- **B.** Run it on invoices whose totals she already knows, and compare
-- **C.** Trust it once it runs on the full ledger without showing any errors
-- **D.** Ask a second AI to review the script and confirm the logic is sound
+**1.** For October, the setup shows 9 percent more income in Talca than the bank does. The other five gyms agree with the bank. What should Tomás do first? *Choose one.*
 
-**3.** Last month a person fixed a customer's wrong address by hand in the final report. This month the old address is back. What would have kept the fix? *Choose one.*
+- **A.** Compare Talca's October file with an older one
+- **B.** Ask Talca to send its October file again
+- **C.** Test the script on Talca's September file
+- **D.** Use the bank's figure for Talca in this pack
 
-- **A.** A corrections file that every monthly run reads and applies
-- **B.** A note in chat telling Claude the right address for next time
-- **C.** Memory, which keeps the fix once a person has made it by hand
-- **D.** Editing last month's final report so the right address is saved there
+**2.** The manager in Temuco writes: "14 of the members in your pack are only on a free week." All three pieces show the wrong number. How should Tomás correct it? *Choose one.*
 
-**4.** Before trusting a new month-end setup, which TWO steps make sense? *Choose two.*
+- **A.** Ask Temuco for a new file, and rerun
+- **B.** Write a rule in the instructions, and rerun
+- **C.** Put the 14 in the corrections file, and rerun
+- **D.** Correct the number in all three pieces
 
-- **A.** Run it on last month's data, where the right answers are known
-- **B.** Let it send the first real report, and fix anything the client reports
-- **C.** Have a named person approve it before it's used for real
-- **D.** Ask Claude to review the skill it wrote and confirm it is complete
+**3.** After the October pack, Tomás set the run to start by itself on the 1st at 10 p.m. In both packs since then, Osorno's income was too low. Which change is best? *Choose one.*
 
-**5.** A team spends two days a month copying figures into a report. Which first step best fits the book's month-end setup? *Choose one.*
+- **A.** Tell the run to stop if a file is missing
+- **B.** Start the run on the morning of the 5th
+- **C.** Start the run on the morning of the 3rd
+- **D.** Add the missing income to the corrections
 
-- **A.** Buy a reporting tool and have the team re-key figures into it instead
-- **B.** Ask Claude in a new chat each month to copy the figures across
-- **C.** Write a checklist so whoever does it by hand misses fewer steps
-- **D.** Put the files in one place; write the steps as a skill, with a script
+**4.** Slide 2 shows this year's visits, but not last year's. What should Tomás do? *Choose one.*
 
-**6.** A month-end script gives correct totals on test data but a wrong total on the real data. What is the best next step? *Choose one.*
+- **A.** Ask for the comparison in the request
+- **B.** Put last year's files on the drive
+- **C.** Type last year's figures into the slide
+- **D.** Add a line on this to the instructions
 
-- **A.** Use the real result: the script passed every test it was given
-- **B.** Rewrite the script from scratch, with a different approach to the sums
-- **C.** Find how the real data differs, such as a new column, then test again
-- **D.** Ask Claude to re-run the script on the real data with more effort
+#### Case 2: Hours into bills
 
-**7.** Why keep a client's files in one place for the month-end? *Choose one.*
+> Dilini looks after the bills of Kandula Law Office in Kandy, Sri Lanka. Eight lawyers write their hours in a shared sheet. Beside each entry they type a kind, "work" or "travel", and a short note. Clients appear only as numbers.
+>
+> A setup in Claude turns the sheet into 40 bills. A script multiplies the hours by the rates, and a run note lists every bill that differs from the run before. The script was tested once, on five bills for office work with known totals. Before each run, Dilini compares every kind with its note.
+>
+> The October bills are finished, and none of them has travel. Ruwan, the partner, has compared all 40 with the clients' fee letters, and has signed them.
+>
+> **Constraints**
+>
+> 1. Travel costs half the normal rate, as the fee letters say.
+> 2. No bill leaves the office unless Ruwan has signed that version of it.
+> 3. From 1 November, new fee letters hold, with a third kind of hour, "court".
+> 4. Each month's bills are made in the first week of the next month. Dilini is on leave from 10 December until the end of January.
 
-- **A.** So every run reads the same, current sources and nothing is missed
-- **B.** Because Claude can only read files that sit together in one shared folder
-- **C.** So the files take less storage space and the project loads faster
-- **D.** So the client's owner can review every one of the files at login
+**5.** A client complains about an August bill: three hours of driving to Colombo were billed at the full rate. Which check would most likely have found this? *Choose one.*
 
-**8.** Which TWO belong in a month-end setup? *Choose two.*
+- **A.** Comparing the month's total with the month before
+- **B.** Adding up the hours of each bill in a spreadsheet
+- **C.** Reading the note beside each "work" entry in the sheet
+- **D.** Testing the script on a travel bill with a known total
 
-- **A.** A long chat that each month's run continues from
-- **B.** A corrections file that every run applies
-- **C.** A skill describing the steps
-- **D.** A note asking Claude to remember last month's fixes
+**6.** After the signing, two entries for client 17 and client 31 are corrected, and the setup runs again. The run note lists only these two bills. What must Ruwan read and sign now? *Choose one.*
 
-**9.** Who should approve a new month-end setup before it's used for real? *Choose one.*
+- **A.** The run note with the two changes
+- **B.** No bill, as the setup is the same
+- **C.** The two bills that have changed
+- **D.** All 40 bills of the new run
 
-- **A.** Claude: it built the setup and knows every step
-- **B.** The client: the report is about their business
-- **C.** The IT admin, who reviews and records Claude's access
-- **D.** A named person who is responsible for the report
+**7.** Nuwan will make the December bills alone, in January. Which test shows best that Nuwan can do it? *Choose one.*
 
-**10.** Claude's script handles the arithmetic, and Claude writes the summary. Which part should the manager check by results? *Choose one.*
+- **A.** Nuwan makes November's bills, and Dilini checks them
+- **B.** Nuwan makes the October bills again, and compares them
+- **C.** Nuwan explains each step to Dilini in a meeting
+- **D.** Nuwan writes a guide, and Dilini corrects it
 
-- **A.** The summary's wording: the script's numbers come from code
-- **B.** The script's totals, run on inputs whose answers she already knows
-- **C.** Only the final report's layout: both parts were already tested together
-- **D.** The summary's tone and length against the client's house style
+#### Single questions
 
-**11.** A charity corrected a wrong figure in its donor slides, but the report document still shows the old figure, and both reached the donor. Which setup prevents this? *Choose one.*
+**8.** A coordinator's monthly report takes ten hours. Collecting the files takes one, and copying and adding figures takes six. Phoning about doubtful entries takes one, and reading and approving takes two. Which part should a first setup take over? *Choose one.*
 
-- **A.** Fix each file wherever the error is found, and add a line about the change
-- **B.** Make every output from one checked set of figures, and fix errors there
-- **C.** Send the donor the corrected slides only, since the slides are what they read
-- **D.** Ask Claude each month to compare the document and the slides and log differences
+- **A.** The reading and approving
+- **B.** The collecting of files
+- **C.** The copying and adding
+- **D.** The calls about doubts
 
-**12.** A grant letter says vehicle repairs are not "moving books." A van repair was counted as moving books anyway. Which check would have caught it? *Choose one.*
+**9.** A team has built a setup for its monthly stock report. Until now, people made and checked the report by hand. Before anyone relies on it, which TWO tests show most? *Choose two.*
 
-- **A.** Claude totals the spreadsheet again and confirms the books figure is right
-- **B.** The chair reads the finished report carefully before writing "Approved"
-- **C.** A second AI reviews the slides for clarity and for any confusing wording
-- **D.** A person checks each payment's category against the grant letter's terms
+- **A.** Ask Claude to read the whole setup and list weak points
+- **B.** Run it on last month, and compare with that report
+- **C.** Run it on this month, and see if it ends without an error
+- **D.** Run it in a new thread, and compare it with the first run
 
-**13.** A charity's chair approves each monthly report by writing "Approved" in the team chat. What would make the approval stronger? *Choose one.*
+**10.** An assistant checks each run with a calculator. The assistant takes the closing balance from the run's own note, adds and subtracts, and gets the same result. Which extra check adds most? *Choose one.*
 
-- **A.** Name the exact report version, its key figures and the date, on record
-- **B.** Add a thumbs-up and "looks good" in the team chat
-- **C.** Give the approval out loud in the monthly meeting, where all volunteers hear it
-- **D.** Approve "the monthly report" once for the whole year, to save time each month
+- **A.** Compare that balance with the bank's own statement
+- **B.** Compare the result with the one from last month
+- **C.** Ask a second AI to do the sum from the same note
+- **D.** Do the same sum once more in a separate spreadsheet
+
+**11.** A monthly run used a sales file from the 1st, although a newer one from the 3rd was in the folder. Nobody noticed for a week. Which line in the instructions helps most from now on? *Choose one.*
+
+- **A.** "Use the sales file of the 3rd, and leave the one of the 1st out."
+- **B.** "Read all the files in the folder carefully before you start work."
+- **C.** "Use the sales file that agrees best with last month's figures."
+- **D.** "Use the newest sales file, and give its name and date on top."
+
+**12.** Only one volunteer knows how a food bank's monthly report is made, and that person leaves soon. Each month the volunteer also corrects the same wrong entries from memory. Which two things should be made first, so that the job goes on? *Choose two.*
+
+- **A.** A folder with the best reports of past years
+- **B.** A skill that holds the steps in order
+- **C.** A note that asks Claude to remember the job
+- **D.** A list of the entries to correct each month
+
+**13.** A property office uses a Claude setup to turn an owner's bills into a yearly cost statement. A person has compared each figure with its bill. The owner wants to show the statement to a bank, for a loan. Nobody knows if the owner handed in every bill. Which line should stand on it? *Choose one.*
+
+- **A.** "Made by a setup that has passed all of its tests this year."
+- **B.** "Made from the bills we received. We can't say if any are missing."
+- **C.** "All costs of the year, checked by our office against the bills."
+- **D.** "Made with the help of AI. Please check the figures before use."
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all thirteen</summary>
 
-**1. C.** A recurring job needs a setup: a project, instructions, a skill and code for the arithmetic. Re-pasting the steps (A, D) depends on someone and drifts, and memory (B) isn't a procedure. *Domain 4: Workflow Design and Integration. Read:* [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/)
+**1. C.** The files have the same form as before, but the script's part for Talca is new. September's total was counted by hand, so this test shows if the new part counts wrongly. (A) is right when the gym has changed its program or its file. Here the form is the same, and the script is what changed. (B) helps when a file arrived incomplete. That would more likely give too little income than too much. (D) makes this month's figure right, but the mistake stays in the script for November. *Domain 2: Output Evaluation and Quality Control. Read:* [How the Panaversity team works, "How do we learn from each job?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-we-learn-from-each-job)
 
-**2. B.** Check a script by its results on known inputs. An explanation (A) or another AI's review (D) is opinion, and running without errors (C) isn't the same as working. *Domain 2: Output Evaluation and Quality Control. Read:* [The run](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/the-run/)
+**2. B.** Every gym's file has such people, and the investors never count them (constraint 3). A rule in the instructions leaves them out for all six gyms, now and in each later month. (A) is right when the file itself is wrong. This file is right, and marks these people as "free". (C) is the place for a single mistake in one month's file. This comes back every month, in every gym. (D) works if no place is forgotten, but only for Temuco and only this month. *Domain 4: Workflow Design and Integration. Read:* [The run, "What the first run got wrong"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/the-run/#what-the-first-run-got-wrong)
 
-**3. A.** A confirmed fix belongs in a corrections file the run reads, so it lasts. A chat note (B) and memory (C) don't reliably reach the next run, and last month's report (D) isn't a source the run reads. *Domain 5: Configuration and Knowledge Management. Read:* [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/)
+**3. C.** Osorno's file is complete only on the evening of the 2nd (constraint 2). A run on the 3rd reads complete files, and Paula still has the report on the 4th. (A) is a good rule for a missing file. Osorno's file is there on the 1st, but it isn't complete. (B) gives complete files too, but Paula reads the report on the 4th. (D) repairs by hand each month what a later start solves for good. *Domain 4: Workflow Design and Integration. Read:* [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/)
 
-**4. A, C.** Test on known data, then have a person approve it. Fixing what the client spots (B) tests on the client, and Claude reviewing its own skill (D) isn't independent. *Domain 4: Workflow Design and Integration. Read:* [Lab: build the month-end](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/lab-build-the-month-end/)
+**4. B.** The instructions already ask for the comparison (constraint 4). But the drive holds only this year's files, so no run can find last year's visits. (A) is right for a wish that holds for one month only. It gives the run no figures either. (C) is quick today, and the same work comes back every month. (D) is right when the instructions don't mention the comparison. Here a second line would ask again for figures that the run can't reach. *Domain 5: Configuration and Knowledge Management. Read:* [One place for Northgate, "Where are the files?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/one-place-for-lakeshore/#3-where-are-the-files-where-they-already-are)
 
-**5. D.** One place, written steps and a script for the sums make the job repeatable. New software (A) and a checklist (C) keep the copying, and a fresh chat each month (B) has no written procedure. *Domain 4: Workflow Design and Integration. Read:* [Two days of copying](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/two-days-of-copying/)
+**5. D.** Dilini compares each kind with its note, so the entry was probably marked "travel". But the script was tested only on office work, so nobody has seen if it gives travel the half rate. (A) can show a big jump, but three hours among 40 bills don't stand out. (B) gives the same sum. The number of hours is right, and the rate is wrong. (C) is right when nobody checks the marks. Here Dilini does it before each run. *Domain 2: Output Evaluation and Quality Control. Read:* [How the Panaversity team works, "How do you build an AI Worker for any profession?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-you-build-an-ai-worker-for-any-profession)
 
-**6. C.** Find what differs and test again. Trusting the real result (A) ignores a known error, a rewrite (B) goes too far, and effort (D) doesn't change what a script does. *Domain 2: Output Evaluation and Quality Control. Read:* [The run](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/the-run/)
+**6. C.** The other 38 are the versions that Ruwan has already signed. Constraint 2 asks for a new signature only where a bill is new. (A) shows what is different, but the clients receive the bills, not the note. (B) trusts the setup. The two new versions haven't been read by the person who answers for them. (D) is right when a change touches every bill. Here it repeats the reading of 38 signed bills. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Wednesday morning, "A new approval"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/wednesday-morning/#a-new-approval)
 
-**7. A.** One place means consistent, complete inputs. Claude can read files from many places (B), and storage (C) or the owner's access to review them (D) isn't the reason. *Domain 5: Configuration and Knowledge Management. Read:* [One place for Northgate](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/one-place-for-lakeshore/)
+**7. A.** The November bills are the first with the new fee letters and the new kind of hour (constraint 3). Dilini is still there in the first week of December to check them. (B) is right when the method stays the same, as these answers are known. But October has the old rates and no "court" hours. (C) shows what Nuwan remembers. The gaps appear only when Nuwan does the work. (D) is worth having. It doesn't show that Nuwan can get the right bills with it. *Domain 4: Workflow Design and Integration. Read:* [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/)
 
-**8. B, C.** A skill and a corrections file make the job repeatable and keep fixes. A long chat (A) and a request to remember (D) aren't a setup a run reads. *Domain 4: Workflow Design and Integration. Read:* [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/)
+**8. C.** It is the longest part, it follows fixed rules, and its result can be compared with last month's report. People keep the calls and the approval. (A) would save two hours, but it is the part where a person answers for the report. (B) can follow later. Alone, it saves one hour out of ten. (D) needs a talk with people who know the entries, and it takes only one hour. *Domain 4: Workflow Design and Integration. Read:* [Two days of copying](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/two-days-of-copying/)
 
-**9. D.** A named person who owns the report approves it; the AI doesn't approve its own setup (A). The client (B) receives the report, and IT (C) reviews access, not the report. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Lab: build the month-end](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/lab-build-the-month-end/)
+**9. B, D.** Last month's report was checked, so the first test has a known answer. A new thread knows only what is written in the setup, and nothing from the chat where it was built. So if both runs agree, the method is in the setup. (A) can bring useful ideas, but it is the maker's opinion of its own work. (C) shows that the setup runs. A wrong total also comes without an error. *Domain 2: Output Evaluation and Quality Control. Read:* [How the Panaversity team works, "How do you build an AI Worker for any profession?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-you-build-an-ai-worker-for-any-profession)
 
-**10. B.** Check a script by its results on known inputs. Code isn't right just because it is code (A), and layout (C) or tone (D) doesn't test the figures. *Domain 2: Output Evaluation and Quality Control. Read:* [The run](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/the-run/)
+**10. A.** The sum is right, but it starts from a number that the run wrote itself. The bank's statement is a source outside the run. (B) can raise a question, but the result may rightly change from month to month. (C) uses the same note, so a wrong balance would stay wrong. (D) repeats a step that is already proved. *Domain 2: Output Evaluation and Quality Control. Read:* [Wednesday morning, "The old habit"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/wednesday-morning/#the-old-habit)
 
-**11. B.** Fix a mistake where it came from and remake every output from it, so they can't disagree. Fixing files one by one (A) is how they drifted apart, sending only the slides (C) leaves the wrong document out there, and comparing them monthly (D) finds drift after it has happened. *Domain 4: Workflow Design and Integration. Read:* [Final assessment: four questions](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/final-assessment-four-questions/)
+**11. D.** It gives a rule that fits every month, and it makes the choice visible. A reader sees at once if an old file was used. (A) is clear for this month, but next month there are other files with other dates. (B) asks for care, and doesn't say which file is the right one. (C) sounds like a check, but it prefers old figures when sales have really changed. *Domain 5: Configuration and Knowledge Management. Read:* [What the setup did, "The firm's new rule and new habit"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/#the-firms-new-rule-and-new-habit)
 
-**12. D.** The error was in how a payment was classified, so the check must compare categories with the grant's definition, done by a person. Re-totalling (A) repeats the wrong category, reading the report (B) can't see the payment lines, and a clarity review (C) checks words, not classification. *Domain 2: Output Evaluation and Quality Control. Read:* [Final assessment: four questions](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/final-assessment-four-questions/)
+**12. B, D.** The steps and the corrections are what lives only in the volunteer's head. Written down in files that each run reads, they stay when the person goes. (A) shows what the result looks like, but not how it is made or which entries were corrected. (C) depends on what Claude writes down in its own words. It isn't a full list that anyone can check. *Domain 4: Workflow Design and Integration. Read:* [One place for Northgate, "Where does the method live?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/one-place-for-lakeshore/#2-where-does-the-method-live-in-a-skill)
 
-**13. A.** An approval should say exactly what was approved and sit where the team keeps its records, so it can't drift onto a later version. A chat reaction (B) and a spoken OK (C) leave no exact record, and a yearly approval (D) approves reports nobody has seen. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Final assessment: four questions](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/final-assessment-four-questions/)
+**13. B.** The bank will rely on the statement. The line says what it was made from, and where the office's check ends. (A) speaks for the method. A good setup also gives too low a total when bills are missing. (C) is true about the check, but "all costs" promises something that nobody has tested. (D) is open about the tool, but the bank can't check the figures, and a person has done it already. The open point is the missing bills. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Friday's decision, "How far may it run alone?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/fridays-decision/#how-far-may-it-run-alone)
 
 </details>
 

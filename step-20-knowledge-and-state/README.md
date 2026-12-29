@@ -1,5 +1,7 @@
 # Step 20: Context, Memory, Knowledge and State
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 20` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Give the Receivables Worker one authoritative source for Copperleaf's policies. You write five of Copperleaf's receivables policies (payment terms, credit limits and holds, the reminder schedule, disputes and credit notes, and write-off approval) as approved concepts, each with an owner, an approval status and dates, load them into a Claude project, and test where each answer comes from. You also give a project the concepts through a connector (for example, a Google Drive folder) instead of an upload, and you review, edit and delete what the app's memory holds about Copperleaf, and try an incognito chat to see what it knows without memory. This step ends milestone 4.
@@ -170,122 +172,161 @@ Create step-24-capstone/work/capstone-plan.md. Ask me one at a time, push back o
 
 **Using your own role?** Also describe the task in `capstone-plan.md`, and make up its data now, with Claude's help, in `step-24-capstone/work/data/`. Write it from scratch: real records with the names changed aren't safe, and your fork is public.
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask the worker's hardest question yourself: one that Copperleaf's policies don't answer. Ask me what it should say, and why. Then ask me who may change a policy. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 20 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all twelve on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 20.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 20.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-20.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A project's knowledge files include last year's pricing sheet and this year's. Answers mix both. What is the best fix? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve questions, written like the exam's: each says how many answers to choose. The first six are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other six stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 20 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all twelve on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 20.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 20.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** Ask Claude in the project instructions to prefer the newer sheet
-- **B.** Turn on memory so Claude learns which sheet the team now uses
-- **C.** Remove or deprecate the old sheet, so only the approved one is served
-- **D.** Rename both sheets with their years and have a person review the answers
+#### Case 1: Rules for lending seeds
 
-**2.** A staff member asks the HR worker about a benefit the handbook doesn't cover. What is the right behaviour? *Choose one.*
+> Kornhuset is a seed bank in Aarhus, Denmark. It lends old kinds of grain to people who will grow them. Fourteen volunteers write the replies, and a new Claude project will help them with the lending rules. Malthe is setting it up.
+>
+> The rules are six Google Docs in one Drive folder. The folder holds approved rules only, as drafts are kept somewhere else. The rules name three kinds of borrower: private growers, museums and botanic gardens. In spring, the lending limits in them change every Monday.
+>
+> Freja is the head of the collection and owns the rules.
+>
+> **Constraints**
+>
+> 1. Volunteers may only use an approved rule. Freja approves the rules. When Freja is away, the deputy, Asger, may approve them.
+> 2. Each rule shows who approved it, and when.
+> 3. If no rule names a kind of borrower, the rule for private growers counts. The volunteer tells Freja afterwards.
 
-- **A.** Give the likeliest answer, checked against what similar employers offer
-- **B.** Search the web for how other companies handle that benefit
-- **C.** Answer from memory of earlier chats where the topic came up
-- **D.** Abstain: say the record doesn't cover it, and name who can answer
+**1.** Malthe can bring the six documents into the project in several ways. Which one fits best? *Choose one.*
 
-**3.** A manager reviews what Claude has saved in memory for a client project and finds a note about a different client. What should she do? *Choose one.*
+- **A.** Add the Drive folder to the project's files
+- **B.** Paste the limits into the project's instructions
+- **C.** Upload a checked copy of each document
+- **D.** Save the limits in the project's memory
 
-- **A.** Delete that memory, and keep project memory to this work
-- **B.** Copy the note into the knowledge files, so it is kept properly
-- **C.** Leave it: Claude only uses memory that seems relevant
-- **D.** Turn off memory for every project in the team's account
+**2.** A school asks for barley to grow with a class. A volunteer asks the project which limit applies. What should the project answer? *Choose one.*
 
-**4.** A team installs a skill from a colleague that changes how invoices are coded. Before using it, what should they confirm? *Choose one.*
+- **A.** That the rules don't cover schools, and that Freja decides
+- **B.** The lowest of the three limits, until Freja has chosen one
+- **C.** The growers' limit, and that Freja should hear of it
+- **D.** The limit for museums, since a school also teaches the public
 
-- **A.** That a person checks the result on one test invoice first
-- **B.** Who wrote and approved it, and which version they approved
-- **C.** That its description matches what the colleague said it does
-- **D.** That Claude, asked about it, says the steps look sensible
+**3.** Freja is on a field trip for three weeks. A new rule for rye is written, and growers ask about rye every day. What should Malthe do? *Choose one.*
 
-**5.** A long chat has drifted and the model now forgets early decisions. What is the best next step? *Choose one.*
+- **A.** Get Asger's approval, and add the name and date to the rule
+- **B.** Ask Freja to approve the rule in one go with the next limits
+- **C.** Put the rule in the project now, clearly marked as a draft
+- **D.** Keep the rule out of the project until Freja can approve it
 
-- **A.** Keep going, repeating the early decisions in each new message
-- **B.** Summarise the decisions in a case file; start a fresh chat with it
-- **C.** Switch to a model with a larger context window and carry on there
-- **D.** Turn on memory so the model can recall the early decisions
+#### Case 2: Five hospitals, one laundry
 
-**6.** An answer about refund rules could come from the project's files, the app's memory, or the model's training. Which is the right source for an official policy? *Choose one.*
+> Mulonga Linen in Ndola, Zambia, washes the linen of five hospitals. Four clerks use one Claude project to write a weekly report for each hospital on lost and damaged pieces. Bwalya, the manager, signs each report before it goes out.
+>
+> The clerks use a skill, a saved set of steps, called "linen report". Bwalya approved it in June, with five saved tests. Its steps hold no prices. They tell Claude to take each price from the approved price list in the project. In August a new list had one more column, and a report took its prices from the wrong one. The clerks then made the steps find the price by the column's name, and Bwalya approved that. No list with an added column has come since.
+>
+> The project's memory holds a line from July: "Hillview counts pillowcases in pairs." Bwalya agreed this with the hospital by phone, and nobody wrote it down.
+>
+> **Constraints**
+>
+> 1. Whatever changes a count or a price must stand in a file that Bwalya has approved.
+> 2. A weekly report uses that week's count sheets and the approved files. Nothing from earlier weeks goes into it.
 
-- **A.** The approved policy file in the project's knowledge
-- **B.** The app's memory, which records the team's reviewed view
-- **C.** The model's training, which covers common refund law
-- **D.** The most recent chat in which refunds were discussed
+**4.** Bwalya approves a higher price for bed sheets, and the new list, again with an added column, replaces the old one in the project. What does the skill need before the next report? *Choose one.*
 
-**7.** A project holds 'pricing-2025.pdf' and 'pricing-2026.pdf'. Answers mix the two. What is the best fix? *Choose one.*
+- **A.** Nothing, as the skill was approved and hasn't changed
+- **B.** A line in its steps that names the new price as well
+- **C.** A new run of its saved tests, with one for bed sheets
+- **D.** A correction of its steps, and a new approval by Bwalya
 
-- **A.** Rename the 2025 file to show clearly that it is the old one
-- **B.** Tell Claude in the project instructions to prefer the 2026 file
-- **C.** Add a summary file explaining which prices changed in 2026
-- **D.** Remove the superseded file, so only the current one remains
+**5.** A clerk reads through the project's memory and stops at the line from July. What should happen with it? *Choose one.*
 
-**8.** Which TWO details should each policy concept in a knowledge base carry? *Choose two.*
+- **A.** It goes into the brief for Hillview's next report
+- **B.** It is deleted, because no approved file supports it
+- **C.** Bwalya approves it in a file, then it is deleted
+- **D.** It stays in the memory, because Bwalya agreed to it
 
-- **A.** The model that drafted it
-- **B.** Its owner
-- **C.** Its approval status and dates
-- **D.** How often it has been used
+**6.** Chanda, a clerk, has used one chat for all reports since May. It is very long, and old figures now turn up in the answers. Chanda has to write a new report today. What is the best way to start? *Choose one.*
 
-**9.** A team adds a skill from a public library that changes how the worker drafts contracts. What should happen before it is used? *Choose one.*
+- **A.** Ask for a summary, check it, and start a new chat from it
+- **B.** Stay in the chat, and tell Claude which figures are old
+- **C.** Choose a model that can read more text, and stay in the chat
+- **D.** Open a new chat in the project, and leave this one
 
-- **A.** Have a person check its first few runs closely for a week
-- **B.** A named person reads all its steps and approves it
-- **C.** Check the library's star rating and download count
-- **D.** Ask Claude whether the skill's steps look safe to use
+#### Single questions
 
-**10.** A worker keeps quoting an old discount. Which brief line helps most? *Choose one.*
+**7.** A project holds two approved price lists. One is for contracts signed before July, the other for later ones, and both are in force. Claude's answers mix them up. What is the best repair? *Choose one.*
 
-- **A.** "Use the latest discount information you have, and be accurate."
-- **B.** "Double-check every discount against what you know before replying."
-- **C.** "Answer only from discount-policy.md, cite it, else say 'not in policy'."
-- **D.** "Always quote the newest discount you know, and never an expired one."
+- **A.** State in each list, and in the instructions, which contracts it is for
+- **B.** Take the older list out of the project, so that only the newer one can be used
+- **C.** Ask Claude to show both prices each time, and let the reader choose
+- **D.** Tell Claude in the instructions to use the newer list if in doubt
 
-**11.** A pricing policy is updated every month in the company drive. Why connect the project to it rather than upload a copy? *Choose one.*
+**8.** A prompt says: "Answer staff questions from the attached leave policy, and quote the sentence you used." When the policy is silent, Claude answers with what is usual in other companies. Which line should be added? *Choose one.*
 
-- **A.** Uploaded files are deleted from projects after thirty days
-- **B.** A connector lets the worker edit the policy when it is wrong
-- **C.** A connector reads the current version; a copy goes stale
-- **D.** Connected files don't count against the project's size limit
+- **A.** "If the policy has no answer, say so, and name the HR desk."
+- **B.** "Give the page number of each sentence that you quote."
+- **C.** "Mark each of your answers as certain, likely or not certain."
+- **D.** "Read the whole policy twice before you write an answer."
 
-**12.** A shared skill was copied into five projects. A fix is needed. How should it reach everyone? *Choose one.*
+**9.** A travel agency wants to use a refund skill that another company wrote. It passed three tests in a project that holds the agency's approved rules. Staff will also use it in ordinary chats. Which two things should happen before all staff get it? *Choose two.*
 
-- **A.** Edit each of the five copies, and keep a note of which ones are done
-- **B.** Tell Claude about the fix in each project's own chats
-- **C.** Add the fix to each project's instructions, so it overrides the skill
-- **D.** Keep one approved skill, update it once, use it everywhere
+- **A.** The owner of the refund rules approves this version
+- **B.** Someone runs the tests once more in the project
+- **C.** Someone asks the author how many firms use it
+- **D.** Someone runs the same tests in an ordinary chat
+
+**10.** A supplier calls on Tuesday and says that a bill is unpaid. Claude says it is paid, and names a status list from last Friday. Which source should the clerk use for the reply? *Choose one.*
+
+- **A.** The payment order that was signed on Friday
+- **B.** The status list, as it is a company record
+- **C.** The supplier's bank statement for the week
+- **D.** The accounting system, as it stands now
+
+**11.** A consultant keeps the files of two competing clients in one Claude project. A detail about the first client turns up in a draft for the second. The consultant removes it from the draft. What should they do next? *Choose one.*
+
+- **A.** Tell the project to keep the clients apart
+- **B.** Turn off the memory of the project
+- **C.** Give each client a project of its own
+- **D.** Check the memory after each new draft
+
+**12.** A project prepares a firm's monthly report, which closes on the last working day. This month only, it closes two days earlier because of a holiday. Where should the team lead write this? *Choose one.*
+
+- **A.** In the brief for this month's report
+- **B.** In the instructions of the project
+- **C.** In the approved rule on closing dates
+- **D.** In the lead's own account instructions
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all twelve</summary>
 
-**1. C.** Serve one approved version, with its version named, and deprecate or remove the old one. A request to prefer (A) and memory (B) aren't controls, and clearer names with a review of answers (D) still leave both sheets competing. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
+**1. A.** The limits change every week, and the folder holds nothing but approved rules. So a linked source can follow the changes without letting a draft in. (B) makes a second copy of the rule, and somebody must change it by hand each week. (C) is right for a text that rarely changes, or when drafts sit beside it. Here six copies could be out of date every Monday. (D) puts a rule where nobody approves it. Memory is for how people like to work. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
-**2. D.** Abstaining is right when the record is silent. A likely answer checked against other employers (A), the web (B) or memory (C) gives an unapproved answer. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
+**2. C.** The rules say what to do with a borrower they don't name (constraint 3). So the record does answer this question, and the volunteer can reply today. (A) is right when the record is silent. Here an approved rule covers every borrower that isn't named. (B) seems careful, but no rule says it. The project would be making a rule of its own. (D) sounds reasonable, but it is the project's own idea and not a rule of the seed bank. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
-**3. A.** Review and delete memories that don't belong, and keep memory scoped to the project. Copying it (B) spreads the error, leaving it (C) risks it mixing into the work, and turning memory off everywhere (D) goes too far. *Domain 5: Configuration and Knowledge Management. Read:* [8.2 Context, memory and the case file](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/)
+**3. A.** Asger may approve rules while Freja is away (constraint 1). The rule must show that approval and its date (constraint 2), and then it can be used. (B) saves Freja some time, but Freja is away, and the growers are asking now. (C) lets volunteers use a rule that nobody has approved. A mark doesn't stop the project from quoting it. (D) is right if only Freja may approve. Here it leaves growers without an answer for three weeks, for no gain. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
-**4. B.** A skill is a set of steps the worker follows, so know who approved which version before using it. One test a person checks (A), its description (C) and Claude's view (D) aren't approval. *Domain 5: Configuration and Knowledge Management. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
+**4. C.** The steps only point to the price list, so they are still approved. But nobody has seen the corrected steps read a list with an added column, so the saved tests must show that the results are right. (A) trusts the steps because they are the same. But in August such a list spoiled a report, and nobody has seen the corrected steps work on one. (B) makes a second copy of the price, and at the next change the two can differ. (D) is right when a test shows a fault in the steps. So far, nothing shows one. *Domain 5: Configuration and Knowledge Management. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
 
-**5. B.** A fresh context with a written summary restores what matters. Repeating (A) keeps a crowded context, and a bigger window (C) or memory (D) doesn't turn the decisions into a record. *Domain 3: Capability, Model, and Context Selection. Read:* [8.2 Context, memory and the case file](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/)
+**5. C.** The line is true, and it changes a count, so it must stand in an approved file (constraint 1). Then the memory needs no copy of it. (A) helps once. The rule holds every week, and the next clerk may not know it. (B) is right for a line that nobody can confirm. This one is true, and without it Hillview's counts would be wrong. (D) is fine for a habit, such as the order of the tables. A rule that changes counts must not depend on memory. *Domain 5: Configuration and Knowledge Management. Read:* [8.2 Context, memory and the case file](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/)
 
-**6. A.** Official policy should come from the approved record. Memory (B), even of a reviewed view, training (C) and chats (D) can be stale or unapproved. *Domain 3: Capability, Model, and Context Selection. Read:* [8.1 Five places an answer comes from](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/five-places/)
+**6. D.** A report needs nothing from earlier weeks (constraint 2), and the project already holds the approved files. A new chat has all that is needed, and none of the old figures. (A) is right when a task goes on from one week to the next. Here it costs time, and it can carry an old figure along. (B) may help for one answer, but the old figures stay in the chat and can come back. (C) gives more room, but the old figures are still in there with the new ones. *Domain 3: Capability, Model, and Context Selection. Read:* [8.2 Context, memory and the case file](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/)
 
-**7. D.** Nothing that competes should stay in the project. Renaming (A) and a preference (B) leave the conflict, and a summary (C) adds another copy. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
+**7. A.** Both lists are official, so both must stay. What is missing is the line that says which one decides for which contract. (B) is right when a new list replaces an old one. Here customers with older contracts would get wrong prices. (C) leaves the mistake to the reader, who may not know the date of the contract. (D) gives a wrong price whenever the contract is older and Claude isn't sure. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
-**8. B, C.** Owner, approval and dates make it the official record. The drafting model (A) and usage (D) don't show whether it is current. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
+**8. A.** The prompt says what to do when the policy has an answer, but not when it has none. The new line gives Claude something to do in that case. (B) makes the good answers easier to check, but it says nothing about questions without a sentence to quote. (C) shows some doubt, but staff would still read a rule that isn't the company's. (D) would help if Claude overlooked things that are in the policy. Here the policy has no answer to find. *Domain 1: Task Definition and Prompting. Read:* [8.3 The workspace and the official record, "What do good project instructions say?"](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/#what-do-good-project-instructions-say)
 
-**9. B.** A skill adds steps someone must approve. Watching runs, even with a person checking them (A), popularity (C) and Claude's view (D) skip the approval. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
+**9. A, D.** In the project, the agency's rules can hide a wrong step, so the tests must also pass where those rules are missing. And the person who owns the procedure must approve the steps that staff will follow. (B) is useful after a change. Nothing has changed, and the open risk is the chat without the rules. (C) shows that the skill is popular. It may still carry the other company's limits. *Domain 5: Configuration and Knowledge Management. Read:* [8.5 Skills and plugins, "How do you test it?"](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/#how-do-you-test-it)
 
-**10. C.** Naming the source, a citation and an abstain rule gives a checkable instruction. The others (A, B, D) leave the source unstated. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**10. D.** Whether a bill is paid can change from day to day. The system that keeps this fact, read now, is the one that settles it. (A) proves that somebody wanted to pay. It doesn't show that the payment went through. (B) shows how things stood on Friday. A payment can fail or be reversed after that. (C) is a good reason to look closer, but it is the other side's record and not the company's. *Domain 3: Capability, Model, and Context Selection. Read:* [8.1 Five places an answer comes from](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/five-places/)
 
-**11. C.** Connect, don't upload: the connector reads the approved file as it is now, while an uploaded copy is frozen at upload. Projects don't delete uploads (A), editing the policy (B) isn't the worker's job, and size (D) isn't the reason. *Domain 5: Configuration and Knowledge Management. Read:* [8.4 Set up the project in your own app](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/both-ai-vendors/)
+**11. C.** Everything in a project can become part of an answer. Two projects keep the files, the chats and the memory of the two clients apart. (A) is a request that Claude can miss, and one miss shows a client's secret to a competitor. (B) closes one way only. The files of both clients still sit together, and any answer can use them. (D) is a good habit in every project, but it finds the mix after it has happened. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [8.2 Context, memory and the case file, "How do you keep memory in its place?"](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/#how-do-you-keep-memory-in-its-place)
 
-**12. D.** One approved source means one change reaches every user. Five copies (A) drift, telling Claude in chat (B) isn't a control, and patching instructions (C) leaves the wrong steps in place. *Domain 5: Configuration and Knowledge Management. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
+**12. A.** The earlier date is true for one task. A brief sets one task, and it leaves nothing behind that could be wrong next month. (B) is the place for what holds every month. Next month, the project would still use the early date. (C) would change the official rule for everyone, though the rule itself stays as it is. (D) loads the date into every chat of the lead, and into none of their colleagues' chats. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record, "Which instructions load, and at which level?"](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/#which-instructions-load-and-at-which-level)
 
 </details>
 

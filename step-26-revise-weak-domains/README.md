@@ -1,5 +1,7 @@
 # Step 26: Revise Your Weak Domains
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 26` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners in Claude. Expect small changes.
 
 The second exam-preparation step. Step 25 measured where you stand; this step raises your weakest domains on purpose. You turn the book sections behind your missed questions into a revision plan by skill, using [Appendix C's map of the guide's 21 skills](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-map-the-guides-21-skills). For each weak skill you re-read the lesson, do its practice again in Claude, and redo the chapter's Check yourself round. Then you write practice questions on those skills, check every answer key against the book, and drill the exam's pace of about 1 minute 43 seconds a question. Last, everyone does a live drill of Claude's features: choosing the right one for a job, and finding which layer of a project changed an answer.
@@ -147,122 +149,169 @@ Give ChatGPT the same prompt you wrote for instruction 5, for six questions on y
 - [ ] **The features were used, not described.** Each of the six jobs in `feature-drill.md` was done live (or is marked *simulated*), and the layer table records what you actually saw after each change.
 - [ ] **No exam question left the exam.** No prompt in `prompts.md` contains a sample exam question.
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Choose one of my weak skills and have me teach it to you with an example from Copperleaf. Then ask me for a case where the opposite choice would be right. Don't open the sample exams or the mocks. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 26 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all twelve on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 26.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 26.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-26.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A team's Claude answers drifted after a colleague replaced one knowledge file with an older copy. Instructions and skills are unchanged. Which fix is sized to the problem? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve questions, written like the exam's: each says how many answers to choose. The first six are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other six stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 26 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all twelve on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 26.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 26.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** Rewrite the instructions so they name the current file
-- **B.** Restore the current knowledge file, and note its version
-- **C.** Switch to the most capable model to catch the old figures
-- **D.** Delete the project and rebuild it from the start
+#### Case 1: Four evenings before Saturday
 
-**2.** A learner's practice questions were written by Claude. One answer key looks wrong. What should the learner do? *Choose one.*
+> Innocent keeps the books of Umurage Growers, a tea cooperative in Rwanda. In the last sitting of the sample exam, Innocent missed most questions on two skills: choosing a model, and protecting data. The next sitting is on Saturday, in four days. They haven't opened the "Check yourself" questions of the two chapters yet.
+>
+> The internet at home is slow, so Innocent reads the lessons in a printed copy from October. The book's website has new versions of its pages almost every week.
+>
+> Every evening, Innocent does practice questions that Claude writes, each with an answer key. This happens in a Claude project that Innocent shares with two colleagues. The colleagues use the project every evening too.
+>
+> **Constraints**
+>
+> 1. Nobody may put a question of the sample exam into an AI app.
+> 2. The project's instructions say, "After each question, explain the right answer at once." The two colleagues asked for this line.
 
-- **A.** Trust the key: it was written alongside the question
-- **B.** Ask Claude to re-check its key and confirm the right answer
-- **C.** Drop the whole set: one wrong key means others are wrong
-- **D.** Check it against the book section, and correct it if wrong
+**1.** On Friday evening, Innocent wants to know whether the work on data protection has helped. What shows it best? *Choose one.*
 
-**3.** A team must produce a chart a manager can open and look at, from a small table. Which capability fits best? *Choose one.*
+- **A.** New questions that Claude models on the sample exam questions they missed
+- **B.** The "Check yourself" questions of that chapter
+- **C.** A mixed set of new questions from all six domains
+- **D.** The questions on this skill that Claude has written
 
-- **A.** An artifact built from the table
-- **B.** Research on how to chart the data
-- **C.** A scheduled task that redraws it daily
-- **D.** Memory of the table for later chats
+**2.** One of Claude's answer keys rests on a sentence that it quotes from lesson 10.2. Innocent can't find the sentence in the printed copy. What should they do first? *Choose one.*
 
-**4.** An employee wants to ask Claude about a personal matter and leave nothing in their history or memory. Which choice fits? *Choose one.*
+- **A.** Mark the key as wrong, as the quote was invented
+- **B.** Ask Claude for the heading that the quote is under
+- **C.** Keep the key if it fits the rest of the lesson
+- **D.** Look for the sentence on today's web page
 
-- **A.** A chat in the team project
-- **B.** A project with memory on
-- **C.** An incognito chat on their account
-- **D.** A normal chat, deleted straight after
+**3.** On Wednesday, Innocent wants Claude to act as a strict examiner for one hour, and never give the answer. In the project, Claude explains everything at once. What should Innocent do? *Choose one.*
 
-**5.** A worker's answers are good but too long for the reader. Which part of the brief should change? *Choose one.*
+- **A.** Change the line for an hour, and change it back later
+- **B.** Open a chat outside the project, and give the rule there
+- **C.** Change that line in the project's instructions for good
+- **D.** Put the examiner's rule into a file in the project
 
-- **A.** The output: state the length and format
-- **B.** The context: add more about the readers
-- **C.** The task: narrow what it should cover first
-- **D.** None: trim each answer by hand instead
+#### Case 2: Answers about water bills
 
-**6.** A chat with many uploaded files gets slow and starts ignoring early ones. What is the best fix? *Choose one.*
+> Tarqui Aguas supplies water in Cuenca, Ecuador. Carmen, Luis and Paola answer customers' letters with one shared Claude project. It holds the price list, some standing instructions and a skill called "reply", which sets the parts of each letter. One of these parts is the customer's meter number.
+>
+> Three things changed in December. On 7 December, Luis replaced the price list. On 9 December, a new version of the skill "reply" was turned on. On 11 December, Paola added a line to the instructions: "Keep each letter short and friendly."
+>
+> The board has also asked for one report on water leaks, for a talk about old pipes in January. It will read the report on a screen. After the talk, Carmen will change some parts of it with Claude.
+>
+> **Constraints**
+>
+> 1. Names, street addresses and phone numbers may not go into Claude.
+> 2. The board wants to see the number of leaks in each of the 15 districts.
 
-- **A.** Upload the files again, so the early ones are fresh in the chat
-- **B.** Delete the older files, so the chat holds only the newest ones
-- **C.** Use a shorter prompt, so more room is left for the files
-- **D.** Put the files in project knowledge and start a fresh chat
+**4.** It is 14 December. A customer writes that the last letter gave no meter number. Carmen looks at four drafts.
 
-**7.** Which TWO tasks fit a model with extended thinking better than a quick reply? *Choose two.*
+```text
+Draft of 4 December: price right, meter number given
+Draft of 8 December: price right, meter number given
+Draft of 10 December: price right, meter number given
+Draft of 14 December: price right, no meter number
+```
 
-- **A.** Translating one word into French
-- **B.** Fixing a typo in a short email
-- **C.** A multi-step analysis with trade-offs
-- **D.** Checking a plan against several policies
+What should Carmen put back to its earlier version? *Choose one.*
 
-**8.** A user wants a worker to remember their preferred report layout across chats. What fits best? *Choose one.*
+- **A.** All three of them
+- **B.** The skill "reply"
+- **C.** The price list
+- **D.** The instructions
 
-- **A.** Paste the layout into each new chat at the start
-- **B.** Trust that memory will pick it up over time
-- **C.** Put it in the project instructions, or review memory
-- **D.** Keep it in a file of their own and check each report
+**5.** For the report, Claude will count the leaks. The file has the date, the street address and a short note for each leak. The notes hold nothing personal. What should happen to the file before the upload? *Choose one.*
 
-**9.** A team member wants to share a project that holds client files with an outside contractor. What is the first check? *Choose one.*
+- **A.** Change each address into its district
+- **B.** Give each address a number as a code
+- **C.** Take out the whole column of addresses
+- **D.** Leave it, and turn the memory off
 
-- **A.** Share it: contractors sign a confidentiality agreement
-- **B.** Check who may open it under the policy; share only that
-- **C.** Make a copy of the project and share the copy with them
-- **D.** Ask Claude to check whether the policy allows access
+**6.** Carmen has made the leak report in one chat. After 14 rounds of corrections, it is just right. What should Carmen keep from this chat? *Choose one.*
 
-**10.** A worker recommends rejecting a loan application. What should happen? *Choose one.*
+- **A.** The finished report, saved as an artifact
+- **B.** The full chat, with all of its versions
+- **C.** The steps to follow, saved as a skill
+- **D.** The 14 corrections, saved in the project's memory
 
-- **A.** Accept it if the model's stated confidence is above 90%
-- **B.** Have a second AI review it, and accept if both agree
-- **C.** Accept it, with a person reviewing the logged record for appeals
-- **D.** A person reviews and decides, and the case is recorded
+#### Single questions
 
-**11.** In most exam questions, one choice skips a check, one trusts the wrong thing and one goes too far. Which is usually right? *Choose one.*
+**7.** An office manager wants Claude to plan a day out for 40 staff. Three drafts went in different directions, and none was right. The manager can't say what the request lacks. What is the best next step? *Choose one.*
 
-- **A.** The choice that does the most checks, whatever the size of the problem
-- **B.** The careful step that is sized to the problem in the scenario
-- **C.** The choice that hands the decision to the most senior person named
-- **D.** The quickest choice, since the exam rewards speed
+- **A.** Write down all that comes to mind, and send it as a longer brief
+- **B.** Give Claude another company's plan, and ask for one that is just like it
+- **C.** Let Claude ask questions, one at a time, and then write the brief
+- **D.** Ask Claude for five more plans, and work on with the closest one
 
-**12.** A learner missed four questions about data routes, spread across three chapters. How should they plan revision? *Choose one.*
+**8.** An AI Worker sorts requests for refunds by the company's rules. For one request it writes, "The rules don't cover this case. I have put it on the manager's list." That is true. What should the reviewer do with this line? *Choose one.*
 
-- **A.** Reread all three chapters in order, from the first page to the last
-- **B.** Redo the four missed questions until each answer is remembered
-- **C.** Group the misses by the guide's skill, revise, practise, retest
-- **D.** Move on to other domains, since four misses is a small number
+- **A.** Send it back, with the rule that comes closest
+- **B.** Send it back, and ask for the most likely answer
+- **C.** Mark it as an error, and decide the case themselves
+- **D.** Accept it, and leave the case to the manager
+
+**9.** A team uses a balanced model at normal effort. The team leader looks at four weak results. Which two are a good reason to try a higher effort? *Choose two.*
+
+- **A.** It quoted a price from an old list that is still in the folder
+- **B.** It wrote four pages, but the reader has time for only one
+- **C.** It had all the figures, and drew a wrong conclusion from them
+- **D.** It compared three offers, and missed that two terms conflict
+
+**10.** A clerk needs one fact for a contract today: the country's minimum wage. The labour ministry publishes it. How should the clerk use Claude for this? *Choose one.*
+
+- **A.** Ask the most capable model, with web search off
+- **B.** Start a research report with many cited sources
+- **C.** Ask for a web search, and open the ministry's page
+- **D.** Add last year's contract to a project, and ask there
+
+**11.** An office has a small monthly allowance for Claude's most capable model. That is enough for one of four jobs. Which job should get it? *Choose one.*
+
+- **A.** Weighing three offers for a ten-year lease with conflicting terms
+- **B.** Sorting 2,000 short customer emails a week into six folders
+- **C.** Putting the notes of each meeting into the company's usual form
+- **D.** Adding up the overtime of 140 staff for this month's pay
+
+**12.** A city office may use Claude to sum up residents' comments for its own staff. A person reads a sample of the summaries. Now the mayor wants to put all of them on the city's website. What should come first? *Choose one.*
+
+- **A.** A test of a stronger model on some of the older summaries
+- **B.** A note under each summary that says that AI has written the text
+- **C.** The same sample as before, as Claude's task stays the same
+- **D.** A new decision on this use, as the readers will be the public
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all twelve</summary>
 
-**1. B.** Find the layer that changed and fix that one. The instructions (A) and the model (C) didn't change, and rebuilding (D) goes too far. *Domain 5: Configuration and Knowledge Management. Read:* [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think)
+**1. B.** Innocent hasn't seen the chapter's questions yet, so a good score there can't come from memory. They are also on the right skill, and each answer links to its lesson. (A) needs the missed exam questions in an AI app, and constraint 1 forbids that. (C) shows how the whole preparation stands. Only a few of its questions would be on data protection. (D) are on the right skill, but Innocent has done them every evening. A high score could be memory. *Domain 2: Output Evaluation and Quality Control. Read:* [How to Use This Book, "A routine that works"](https://agentfactory.panaversity.org/how-to-use-this-book/#a-routine-that-works)
 
-**2. D.** Verify independently against the source. Trusting it (A) or asking the writer (B) isn't a check, and dropping the set (C) goes too far. *Domain 2: Output Evaluation and Quality Control. Read:* [The map: the guide's 21 skills](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-map-the-guides-21-skills)
+**2. D.** The copy is from October, and the pages change almost every week. The sentence may be new, so only today's page can show whether the quote is real. (A) is right when the copy is up to date. An old copy can't prove that a sentence was invented. (B) may point to a place, but Claude would confirm its own quote. The page itself is one search away. (C) is a sensible feeling, not a check. A sentence can fit the lesson and still not be in it. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
-**3. A.** An artifact is a standalone thing to view or use. Research (B) finds outside information, a schedule (C) isn't needed, and memory (D) doesn't make a chart. *Domain 3: Capability, Model, and Context Selection. Read:* [Practice in Claude, as the guide asks](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#practice-in-claude-as-the-guide-asks)
+**3. B.** The two colleagues asked for the line in the instructions (constraint 2), and use the project every evening. A rule for one hour of one person belongs in that person's own chat. (A) would work for Innocent. But the colleagues use the project every evening, so they could lose their explanations in that hour. (C) is right when everybody who uses the project wants the new rule. The colleagues want their explanations. (D) leaves two rules against each other in the project, and Claude may follow either one. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
-**4. C.** An incognito chat keeps nothing. The shared project (A) and a project with memory (B) keep it, and a normal chat (D) may feed memory before it is deleted. *Domain 3: Capability, Model, and Context Selection. Read:* [Practice in Claude, as the guide asks](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#practice-in-claude-as-the-guide-asks)
+**4. D.** The draft of 10 December still had the number, and the next one lost it. Only the instructions changed between the two, on 11 December. A line that asks for short letters can also make Claude drop a part. (A) would bring the number back, and the old prices with it. It also hides which change was the cause. (B) is the first place to look when a part of a letter is missing. But the new version was turned on on 9 December, and the draft of the next day still had the number. (C) changed on 7 December, and two later drafts had the number. A price list also doesn't set the parts of a letter. *Domain 5: Configuration and Knowledge Management. Read:* [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/)
 
-**5. A.** Change the part that failed: the answers are good but the wrong length. The context (B) and task (C) aren't the problem, and trimming by hand (D) doesn't fix the brief. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
+**5. A.** The policy keeps street addresses out (constraint 1), but the board needs the districts (constraint 2). The district in place of the address serves both. (B) hides the address, but it hides the district as well, so the count isn't possible. (C) is the safest cut when the place doesn't matter. Without it, nobody can count the leaks by district. (D) limits what Claude remembers. The addresses would still have gone in, and the policy forbids that. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
 
-**6. D.** Project knowledge keeps sources available without crowding one chat. Uploading again (A) adds more, deleting files (B) loses material, and a shorter prompt (C) barely helps. *Domain 3: Capability, Model, and Context Selection. Read:* [Why the borrowed desk gets cleared](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/why-the-borrowed-desk-gets-cleared/)
+**6. A.** The board wants one report, to read on a screen, and Carmen will change it later. An artifact holds the finished piece, so it can be shared and then edited with Claude. (B) holds everything, wrong turns included. The board needs only the last version. (C) is right for a report that comes back and must always look the same. This one is made once. (D) keeps how Carmen came to the result, but not the report itself. Claude also chooses what memory holds. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
-**7. C, D.** Harder, multi-step reasoning benefits from more thinking. A single word (A) and a typo (B) are simple jobs. *Domain 3: Capability, Model, and Context Selection. Read:* [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
+**7. C.** The manager knows the staff and the budget, but doesn't see what Claude is missing. Questions bring this out, and the new brief then holds it. (A) adds text, but not always the missing point. The manager would have named it if they knew it. (B) shows a form that works. It says nothing about these 40 people or what they can spend. (D) may bring a lucky hit. But the plans would still be guesses, as the request is the same. *Domain 1: Task Definition and Prompting. Read:* [5.3 Decompose, "Three ways to split it"](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/#three-ways-to-split-it)
 
-**8. C.** Instructions, or memory the user reviews, carry a stable preference. Pasting it (A) is fragile, hoping (B) isn't a control, and a file of their own they check against (D) isn't something the worker reads. *Domain 5: Configuration and Knowledge Management. Read:* [8.4 Set up the project in your own app](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/both-ai-vendors/)
+**8. D.** The rules are silent, and the worker said so and passed the case to the right person. That is good work, and it is ready to use. (A) makes a rule cover a case that it wasn't written for. Only the owner of the rules may do that. (B) teaches the worker to guess when it doesn't know. The next guess may not be marked as one. (C) corrects something that is right, and it takes a decision away from the manager. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
-**9. B.** Access follows the policy. An agreement (A) or a copy (C) shares without checking, and Claude's check (D) doesn't decide. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.4 Before it leaves: who signs, and who can open it](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/when-a-human-must-sign/)
+**9. C, D.** In both cases, everything needed was there, and the thinking fell short. That is what more effort on the same model can improve. (A) comes from the source. More thinking about an old list still gives an old price. (B) comes from the brief, which didn't give a length. One line there costs less than more effort. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
-**10. D.** Decisions about people stay with people. Confidence (A), a second AI (B) and a record reviewed only for appeals (C) still leave the decision to the AI. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
+**10. C.** This is one quick fact with one official source. A web search finds the page, and opening it shows the figure and its date. (A) gives an answer from training, which may be older than the last change of the wage. (B) is right for a question that needs many sources. Here one page settles it, and the report takes longer. (D) shows what the company paid last year. The wage may have changed since then. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
-**11. B.** The right answer is the careful step sized to the problem. More checks than the case needs (A) goes too far, escalating everything (C) skips judgment, and speed (D) often skips a check. *Domain 2: Output Evaluation and Quality Control. Read:* [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think)
+**11. A.** The lease needs hard judgment, and a mistake would last for ten years. The other three jobs follow simple rules, and a cheaper way does them well. (B) is simple work in large numbers. A small, fast model suits it, and it would use up the allowance. (C) is everyday writing with a fixed form. A balanced model with a saved procedure is enough. (D) matters a lot, but it is arithmetic. Code gives the exact sum, whichever model writes it. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model, "Choose the model"](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/#choose-the-model-by-trading-off-capability-speed-and-cost)
 
-**12. C.** Revise by skill, not by chapter: name the skill behind the misses, revise it, practise it in Claude, then test without help. Rereading (A) is slow and untargeted, memorizing answers (B) doesn't transfer, and ignoring a pattern (D) leaves the gap. *Domain 2: Output Evaluation and Quality Control. Read:* [The map: the guide's 21 skills](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-map-the-guides-21-skills)
+**12. D.** The use was approved for staff, with a light check. On a public page, a mistake or a private detail does more harm, so the approval and the check must be looked at again. (A) can make the summaries better. It doesn't answer whether this use is allowed, and with which check. (B) may well be part of the new rules. It doesn't settle whether the texts may be public, or who reads them first. (C) fits work that stays in the office. The task is the same, but a mistake now reaches everyone. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record, "The Governance Record"](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/#the-governance-record)
 
 </details>
 

@@ -1,5 +1,7 @@
 # Step 00: Get Set Up and Check You're Ready
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts with this step by itself and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Set up your accounts, your copy of the bootcamp and Claude, then take three short checks of the skills every step uses. New to AI? Do the README's [first 15 minutes with AI](../README.md#start-here-your-first-15-minutes-with-ai) first.

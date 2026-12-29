@@ -1,5 +1,7 @@
 # Step 23: When the Worker Goes Wrong
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 23` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Diagnose a failed run from its record, fix one thing and make the fix last, then show that the method travels outside receivables. The bootcamp gives you a Copperleaf run that went wrong, in this step's [`failed-run/`](failed-run/) folder: you stop it, read its record, find where the failure lives (the brief, the inputs, the tools and permissions, the capacity, or the task's fit), fix the cheapest cause first, rerun it, and change the workflow so it can't happen again. You finish with the complete Role Contract and a short transfer challenge in another field. This step ends milestone 5.
@@ -229,113 +231,150 @@ This is step 24's instructions 1 and 2, done now, while this step's fix is fresh
 
 Don't write or commit the review contract yet: step 24 does that, before the run, in class or at home.
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me where the failure lived and which line of the record told me. Then ask me why my fix will still work next month. Don't tell me the cause if I have it wrong: give me a hint. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Eleven short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 23 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all eleven on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 23.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 23.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-23.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A recurring worker sent customers reminders with the wrong payment terms. What should the owner do first? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Eleven questions, written like the exam's: each says how many answers to choose. The first six are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other five stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 23 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all eleven on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 23.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 23.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** Fix the brief straight away, so tomorrow's reminders are right
-- **B.** Switch to a stronger model, and rerun today's reminders with it
-- **C.** Read the run record to find the cause before touching anything
-- **D.** Stop the run and hold its output until the cause is known
+#### Case 1: The morning callbacks
 
-**2.** A proposals project starts quoting a retired price list, though its instructions and skill haven't changed. Where is the failure most likely to live? *Choose one.*
+> Sarika Contact in Phnom Penh, Cambodia, answers calls for a group of hotels. Sokha runs the team. Every night a Claude job reads the call notes of the day. For each customer who wants a call back, it puts a row in the callback list, with the customer number and the reason. No names go into Claude. The agents start with these calls at 7:00.
+>
+> Since Monday, some rows have given a wrong reason. All of them belong to customers who called twice on the same day, and they show the reason of the first call. Two things changed on Monday. Dara, a team leader, shortened the job's instructions, and the hotels sent a new table of reason codes.
+>
+> **Constraints**
+>
+> 1. Every customer on the list must be called before noon.
+> 2. The list holds one row for each customer. A new row for the same customer replaces the old one.
+> 3. Every agent can open the call notes.
 
-- **A.** The inputs: stale knowledge files in the project
-- **B.** The model: a vendor update changed its behaviour
-- **C.** The brief: the price wording has become unclear
-- **D.** The task's fit: quoting is too hard for a worker
+**1.** Sokha wants to find the cause of the wrong reasons. What is the best place to look first? *Choose one.*
 
-**3.** The owner finds two possible causes and wants to fix them. What does the book advise? *Choose one.*
+- **A.** The number of call notes in each night's run
+- **B.** The call notes that the agents have written
+- **C.** The instructions, before and after the change
+- **D.** The table of reason codes, and its date
 
-- **A.** Change both at once, rerun, and check whether the problem has gone
-- **B.** Replace the worker with a new one built from a fresh brief
-- **C.** Change one lever at a time, rerun, and check it worked
-- **D.** Change neither, and watch the next three runs for a pattern
+**2.** On Wednesday at 7:30 Sokha learns that today's list has the fault too. The night job is already paused. What should happen with today's calls? *Choose one.*
 
-**4.** The fix worked in a rerun. How should it be made to last? *Choose one.*
+- **A.** They go on, and agents read the call notes before each call
+- **B.** They stop until the cause is found and the list is corrected
+- **C.** They go on, and agents say sorry if the reason is wrong
+- **D.** They stop until the job has run again on the same notes
 
-- **A.** Move it into the setup and record it in the change log
-- **B.** Tell the worker about the fix in chat, so it remembers it
-- **C.** Save it in memory and check it is recalled on future runs
-- **D.** Leave it as it is: the rerun has shown that it works
+**3.** Some weeks after the repair, the job stops in the middle of the night at a usage limit. At 6:30 the job can run again, and the list already has 180 rows. A full run takes 15 minutes, and the new limit is enough for it. What should Sokha do? *Choose one.*
 
-**5.** A scheduled worker has started sending wrong reminders. What is the first move? *Choose one.*
+- **A.** Note the 180 numbers, and run the job for the others
+- **B.** Let the agents call the 180, and the others tomorrow
+- **C.** Ask the job where it stopped, and let it go on there
+- **D.** Start the job again for all the notes of the day
 
-- **A.** Fix the brief first, then let the schedule carry on as normal
-- **B.** Stop the run and hold anything not yet sent out
-- **C.** Ask the worker why it went wrong
-- **D.** Wait for a few more reports, to be sure it is a real problem
+#### Case 2: Orders for green coffee
 
-**6.** A worker used an old price list. The brief said 'use the price list'. Where does the failure most likely live first? *Choose one.*
+> Union Ndar Cafe in Saint-Louis, Senegal, buys green coffee for its twelve roasters. Every Monday they send their orders to Awa, the secretary. A Claude job reads the messages and writes one order note. Moussa, the chair, signs it before it goes to the importer.
+>
+> The note of 4 May left out one roaster. This roaster had sent a photo of a page written by hand, and the job couldn't read it. The note didn't mention this. On 11 May all orders came as text, and the note was complete.
+>
+> Each week Awa also makes the same correction. The note gives kilos, but the importer wants bags of 60 kilos. All orders are for full bags.
+>
+> **Constraints**
+>
+> 1. Awa may change the job's instructions. Each change goes into a log with its date.
+> 2. Moussa must approve anything that changes a roaster's price or share.
 
-- **A.** The capacity: the price list was too long to read in one go
-- **B.** The model: it confused the two lists when choosing one
-- **C.** The task's fit: price lookups shouldn't go to a worker
-- **D.** The brief: it didn't name which file and version to use
+**4.** Awa is tired of turning kilos into bags. What should Awa do? *Choose one.*
 
-**7.** A worker misses items at the end of a very long list it was given in one go. Which cause and fix fit best? *Choose one.*
+- **A.** Go on by hand, because Moussa checks the note later
+- **B.** Tell Claude about the bags in the chat each Monday
+- **C.** Write down the change, and ask Moussa to approve it
+- **D.** Add a line on bags to the instructions, and log it
 
-- **A.** Permissions: give the worker more tools to handle the list
-- **B.** The brief: add "check and verify every item" as a rule in it
-- **C.** Capacity: split the list into batches, each with a check
-- **D.** The task's fit: stop giving lists like this to a worker
+**5.** Awa has repaired the fault that left out a roaster. Which test shows best that the repair works? *Choose one.*
 
-**8.** After fixing a brief, how do you know the fix worked? *Choose one.*
+- **A.** A run on the messages of 4 May
+- **B.** A run on the messages of 11 May
+- **C.** A run on next Monday's messages
+- **D.** A run on messages that Awa invents
 
-- **A.** Read the brief again, to confirm the new wording is clear
-- **B.** Rerun on the same inputs; check against the review contract
-- **C.** Run it on next week's new data and check that result instead
-- **D.** Ask the worker to check whether the new brief solved the problem
+**6.** Awa wants each note to begin with a line that makes such a fault visible at once. What should this line give? *Choose one.*
 
-**9.** After an incident traced to a stale file, which change makes the fix last? *Choose one.*
+- **A.** The total weight of all the orders, and the number of bags
+- **B.** How many orders it read, and how many roasters there are
+- **C.** The time when the run ended, and any errors
+- **D.** The day and time of the newest message that it has read
 
-- **A.** Remove the stale file; keep one approved, dated, owned version
-- **B.** Rename the stale file "OLD", so the worker knows to avoid it
-- **C.** Add a note in the chat telling the worker which file is current
-- **D.** Tell the team to check file dates before each run from now on
+#### Single questions
 
-**10.** A run 'succeeded' but nobody checked what it did. Which TWO show whether it really worked? *Choose two.*
+**7.** An assistant writes to Claude: "Answer each supplier politely, and tell them when we will pay." The payment dates in the answers have been wrong since the first try. What should the assistant change first? *Choose one.*
 
-- **A.** The run finished quickly, without errors
-- **B.** The run's record: inputs, steps and actions
-- **C.** The worker reports high confidence in it
-- **D.** A check of the output against the sources
+- **A.** Give the task to a larger, stronger Claude model
+- **B.** Name the file that holds the payment dates
+- **C.** Add two examples of a good, polite answer
+- **D.** Ask Claude to be careful with the dates
 
-**11.** A weekly job reported "done" every week, but it had quietly skipped a missing input file for a month. What change stops this from hiding again? *Choose one.*
+**8.** A weekly Claude job didn't start on two Tuesdays. The record says, "Usage limit reached." The job shares one paid account with a colleague, who does large one-off tasks on Mondays. What is the best lasting repair? *Choose one.*
 
-- **A.** Run the job twice each week, so one of the runs is likely to see the file
-- **B.** Make every run state what it checked and what it couldn't, in its output
-- **C.** Ask the worker to be more careful with missing files in its instructions
-- **D.** Switch the job to a more capable model that notices missing inputs itself
+- **A.** Set the job to a smaller, cheaper model
+- **B.** Give the job a company account of its own
+- **C.** Move the job to a private account at home
+- **D.** Start the job by hand each time it is missing
+
+**9.** A Claude job makes price lists and saves one in the folder of each of 14 shops. It reports, "14 lists saved." Which two checks show that the work was really done well? *Choose two.*
+
+- **A.** Open the folders, and see if each list is there
+- **B.** Compare the prices with the approved prices
+- **C.** See if the run's record lists all 14 save steps
+- **D.** See if the app shows that the run has finished
+
+**10.** Since last week, all offers from a Claude project have had their sections in a new order. Prices and facts are right, and the project's other texts look as before. What should the team check first? *Choose one.*
+
+- **A.** Whether the project's memory holds wrong notes
+- **B.** Whether the project's instructions were edited
+- **C.** Whether the skill for offers has a new version
+- **D.** Whether an old file is still in the project
+
+**11.** Three colleagues answer complaints with Claude in one project, which also handles many other tasks. Each tells Claude different steps, so customers get very different answers. The team has now agreed on one set of six steps. Where should it go? *Choose one.*
+
+- **A.** In a message to each of the three colleagues
+- **B.** In the project's instructions, as six rules
+- **C.** In a shared skill for answers to complaints
+- **D.** In the project's files, as one good example
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all eleven</summary>
 
-**1. D.** Stop first and hold the output, then read the record (C) before changing anything. Fixing the brief (A) or rerunning (B) comes after stopping, and may hide the cause. *Domain 4: Workflow Design and Integration. Read:* [11.1 Stop, read the record, and check it worked](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/)
+**1. C.** The wrong rows all take the first of two calls. Which call counts is something the instructions say, and Dara cut them on the day when the trouble began. (A) fits mistakes that grow with the amount of work. These depend on a second call, and not on the amount. (B) could hold mistakes, but then customers who called only once would have wrong rows too. (D) fits rows with codes that no longer exist. Here the code is a real one, but it belongs to the wrong call. *Domain 5: Configuration and Knowledge Management. Read:* [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/)
 
-**2. A.** If the instructions and skill didn't change but output drifted to old prices, the knowledge source is stale. A model update (B) or the task's fit (D) wouldn't bring back a retired list, and the brief (C) hasn't changed. *Domain 5: Configuration and Knowledge Management. Read:* [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/)
+**2. A.** The calls must be made before noon (constraint 1), and the agents can see the true reason in the notes (constraint 3). So people do this part by hand while Sokha looks for the cause. (B) is right when the calls can wait. Here it would break the promise to every customer on the list. (C) keeps the time, but it uses customers to find mistakes that the agents could find themselves. (D) brings back the same fault, as nothing in the job has been repaired yet. *Domain 4: Workflow Design and Integration. Read:* [11.1 Stop, read the record, and check it worked](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/)
 
-**3. C.** One change at a time shows which fix worked. Changing both (A) hides which one did, replacing the worker (B) goes too far, and waiting (D) leaves the failure running. *Domain 5: Configuration and Knowledge Management. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
+**3. D.** A second row replaces the first (constraint 2), so a full new run can't do any harm. It is the quickest way to a complete list before 7:00. (A) is right when a second run adds a second row. Here it takes time that Sokha doesn't have, for no gain. (B) leaves the other customers without their call before noon. (C) trusts the job's own report on where it stopped. If the report is wrong, some customers are missing. *Domain 4: Workflow Design and Integration. Read:* [11.1 Stop, read the record, and check it worked](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/)
 
-**4. A.** A lasting fix lives in the setup (brief, knowledge, folder or permissions) and the change log, so it holds for everyone. Chat (B) and memory (C) don't reliably reach later runs, and leaving it unrecorded (D) risks losing it. *Domain 5: Configuration and Knowledge Management. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
+**4. D.** The same correction comes back every week, so it belongs in the setup. Awa may change the instructions (constraint 1), and bags change neither a price nor a share. (A) keeps a small job for a person that one line would end. Each sum by hand can also go wrong. (B) works for one week, and it fails when Awa is away or forgets it. (C) is right for a change to a price or a share. This one only writes the same order in another unit. *Domain 5: Configuration and Knowledge Management. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
 
-**5. B.** Stop first. Fixing the brief (A) and asking why (C) come after stopping, and waiting (D) lets the harm continue. *Domain 4: Workflow Design and Integration. Read:* [11.1 Stop, read the record, and check it worked](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/)
+**5. A.** The fault showed on 4 May, when a photo came in. Only a run on the same messages shows whether the job now deals with it. (B) had no photo in it, so the old job passed it too. It is useful as a second test, to see that nothing else broke. (C) may hold no photo at all, and a mistake would then reach a note that is needed on that day. (D) is a good way when the real case is lost. Here the real one is still there. *Domain 2: Output Evaluation and Quality Control. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
 
-**6. D.** Check the cheapest cause first: the brief was ambiguous. Capacity (A), the model (B) and the task's fit (C) are later, costlier causes. *Domain 1: Task Definition and Prompting. Read:* [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/)
+**6. B.** One of twelve orders was missing on 4 May. The two numbers side by side, 11 and 12, would have shown it. (A) gives figures that look normal. Nobody would see that one order isn't in them. (C) shows that the job ran. On 4 May it ran to the end too, and it said nothing about the photo. (D) would show it if the job had read last week's messages. On 4 May they were the right ones. *Domain 2: Output Evaluation and Quality Control. Read:* [11.1 Stop, read the record, and check it worked](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/)
 
-**7. C.** Long inputs strain capacity, so decompose. More tools (A) is unrelated, a "check every item" rule (B) is a request that doesn't shrink the list, and giving up (D) goes too far. *Domain 3: Capability, Model, and Context Selection. Read:* [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/)
+**7. B.** The request never says where the dates are, so Claude has to guess them. A fault from the very first try often means that the brief lacks something. (A) is a costly step, and a stronger model doesn't know the company's dates either. (C) helps with tone and length. The dates in an example would not be the dates of other suppliers. (D) asks for care, but Claude still can't see the right dates. *Domain 1: Task Definition and Prompting. Read:* [11.2 Where a failure lives, "Five causes, cheapest first"](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/#five-causes-cheapest-first)
 
-**8. B.** A rerun on the same inputs proves the fix. Rereading (A) checks nothing, new data (C) changes two things at once, and the worker's own review (D) isn't evidence. *Domain 2: Output Evaluation and Quality Control. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
+**8. B.** The Monday tasks use up what the job needs on Tuesday. With an account of its own, nobody else's work can stop it. (A) makes the job use less. But the Monday tasks can still use up the whole limit before it starts. (C) takes company work out of the approved account, and nobody at the company controls it there. (D) helps for one week, and only if somebody notices. The limit may still be used up at that time. *Domain 3: Capability, Model, and Context Selection. Read:* [11.2 Where a failure lives, "How does a usage limit stop a recurring job?"](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/#how-does-a-usage-limit-stop-a-recurring-job)
 
-**9. A.** Change the setup so it can't recur. Renaming (B), a chat note (C) and a reminder to people (D) leave the stale file in place. *Domain 5: Configuration and Knowledge Management. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
+**9. A, B.** One check shows that the lists are where they should be. The other shows that what they say is right. (C) is the job's own report on what it did. It is a good place to look for a cause, but not a proof. (D) shows that the job came to its end. It can end with wrong prices or in a wrong folder. *Domain 4: Workflow Design and Integration. Read:* [11.1 Stop, read the record, and check it worked, "A record and a finished run are both reports"](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/#a-record-and-a-finished-run-are-both-reports)
 
-**10. B, D.** The record and a check against the sources show what happened. A quick, error-free finish (A) and confidence (C) are not evidence. *Domain 4: Workflow Design and Integration. Read:* [11.4 Check a quiet run in your own app](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/both-ai-vendors/)
+**10. C.** Only one kind of task has changed, and only in its steps and layout. That is what a skill controls, so its version is the first thing to look at. (A) fits texts that hold details from another customer or an earlier chat. (B) fits a change in all the project's texts, because instructions load in every chat. (D) fits offers with old prices or rules. Here the facts are right. *Domain 5: Configuration and Knowledge Management. Read:* [11.2 Where a failure lives, "When a setup that worked starts to drift"](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/#when-a-setup-that-worked-starts-to-drift)
 
-**11. B.** A job that says what it checked, and what it could not, turns a quiet failure into a visible one. Running twice (A) doesn't report anything, a request for care (C) is an instruction, not evidence, and a stronger model (D) fixes none of the reporting. *Domain 2: Output Evaluation and Quality Control. Read:* [11.1 Stop, read the record, and check it worked](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/)
+**11. C.** The agreed steps are a procedure for one kind of task. A skill holds them once, and it loads when somebody works on a complaint. (A) leaves it to three people to type the steps in the same way each time. (B) is the place for rules that hold in every chat. These steps would load with all the other tasks too. (D) shows how an answer can look. It doesn't tell Claude which steps to take in the next case. *Domain 5: Configuration and Knowledge Management. Read:* [11.3 Fix one thing, and make the fix last, "Make the fix last"](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/#make-the-fix-last)
 
 </details>
 

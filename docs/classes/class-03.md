@@ -274,7 +274,9 @@ Do it in the **chat tab** of Claude Desktop, in your project, with the two skill
 
 **2. The book's Check yourself round,** on your own in the book, with no AI. Write your score for each exam domain in the step's `NOTES.md`: [step 04](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/), [step 05](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/check-yourself/).
 
-**3. Practice questions.** Each is shown one at a time; answer first, then Claude tells you if you were right, explains why, and answers your questions.
+**3. Practice questions,** on their own pages: [step 4](https://panaversity.github.io/learn-ai-at-work/practice/step-04.html) and [step 5](https://panaversity.github.io/learn-ai-at-work/practice/step-05.html). Answer each one on your own first, then read the answer and the reasons.
+
+Or answer them in the **chat tab** of Claude Desktop with the practice-questions skill, when you want to ask about an answer. Each is shown one at a time; answer first, then Claude tells you if you were right, explains why, and answers your questions.
 
 ```text
 Practice questions for class 3.

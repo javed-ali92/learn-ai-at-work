@@ -1,5 +1,7 @@
 # Step 15: The 10-80-10 Operating Rhythm
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 15` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Run one piece of Copperleaf's work through the rhythm every delegated job follows: you set the intent, scope, authority and checks (the first 10 percent), the worker plans and executes (the middle 80), and you review the evidence, correct and approve (the final 10). You do it for the weekly reminder run, find which of the three common failures each weak run shows, and add the review checks to the Role Contract.
@@ -193,140 +195,190 @@ These examples are made up. A marketing team gives its coordinator three jobs: i
 | ⚠️ Weak | The same split, but every job is "right when it looks complete" | The order is safe, but nobody can tell whether a result is right, so the final 10 percent has nothing to check against |
 | ❌ Failed | "All three at once, to save time." The report is built from last month's survey, because the new one hasn't been imported yet | It ran, but it didn't work: a dependency was missed, and the person approved the plan without asking what each job reads |
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what I did in the first 10 percent and in the last 10 percent. Then ask me what would have gone wrong if I had skipped one of them. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Fourteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 15 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all fourteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 15.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 15.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-15.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A manager delegates a vendor comparison and then checks in every ten minutes, rewriting each partial result. Which failure is this? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Fourteen questions, written like the exam's: each says how many answers to choose. The first seven are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other seven stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 15 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all fourteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 15.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 15.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** Skipping the first 10 percent: no scope
-- **B.** Micromanaging the middle 80 percent
-- **C.** Skipping the final 10 percent: no review
-- **D.** A model failure: drafts need fixing
+#### Case 1: Meals for 204 flights
 
-**2.** Before a worker starts a quarterly report, which four things should the person decide? *Choose one.*
+> Samira plans the meals at Amwaj Catering, which cooks for airlines in Casablanca. Every Thursday, an AI Worker turns the airline's forecast into a list of meals for each flight of the next week. It has done this for eight months, and Samira's checks have found no mistakes.
+>
+> This week 14 extra flights for a sports event stand in the usual file. The 16 flights to Dakar come in a file with a new layout. Another office of the airline sends them, for this week only.
+>
+> The brief says: "Mark a flight that you can't read, and go on with the rest." Samira needs one minute to check one flight against the forecast.
+>
+> **Constraints**
+>
+> 1. The run starts at 14:00 and takes two and a half hours.
+> 2. The kitchen needs the list at 17:00. Only Samira may send it.
+> 3. Each flight must carry its own allergy meals. A meal can't move to another flight.
 
-- **A.** Intent, scope, authority and the review contract
-- **B.** Model, effort, deadline and the length of the report
-- **C.** Deadline, format, audience and the number of drafts
-- **D.** Sources, tools, model and where to save the output
+**1.** Samira adds one line to the brief about the evidence for the allergy meals. Which line helps most? *Choose one.*
 
-**3.** A worker's report had a wrong total. The reviewer fixed the number in the final file only. What does the final 10 percent ask instead? *Choose one.*
+- **A.** "Give each flight's allergy meals beside the airline's number."
+- **B.** "Quote the line of the forecast behind each meal on the list."
+- **C.** "Say for each flight how sure you are of its allergy meals."
+- **D.** "Give the week's allergy meals beside the airline's total."
 
-- **A.** Nothing more: the file is now correct and can be approved
-- **B.** Rerun the report with a stronger model to avoid the mistake
-- **C.** Record the wrong total in the approval so reviewers can check it was fixed
-- **D.** Fix it at its source (input, brief or setup), then approve
+**2.** At 14:20 the progress view shows six of the flights to Dakar marked "not clear". The worker is now busy with the other flights. What should Samira do? *Choose one.*
 
-**4.** A report was approved without anyone checking its figures. Which failure is this, and what is the risk? *Choose one.*
+- **A.** Let the run finish, and settle the six flights by hand
+- **B.** Stop the run, and make the list of the Dakar flights by hand
+- **C.** Ask the worker to show each flight before the next one
+- **D.** Stop the run, explain the new layout, and start again
 
-- **A.** No failure: the reviewer had checked the worker's past reports
-- **B.** Skipping the final 10 percent: unchecked errors go out
-- **C.** Skipping the first 10 percent: the brief was never written
-- **D.** Micromanaging the middle: time was spent in the wrong place
+**3.** The list is ready at 16:30. Which check should Samira do before sending it? *Choose one.*
 
-**5.** Which belongs in the first 10 percent before delegating a research brief? *Choose one.*
+- **A.** A sample from all of the flights, as in the weeks before
+- **B.** The extra flights one by one, and a sample of the rest
+- **C.** The marked flights one by one, and a sample of the rest
+- **D.** The flights to Dakar one by one, and a sample of the rest
 
-- **A.** Reviewing the evidence the research comes back with
-- **B.** Approving the brief once the worker has finished it
-- **C.** Deciding how you will know that the result is right
-- **D.** Correcting any errors found in the finished brief
+**4.** Samira finds that two of the flights to Dakar count the crew as passengers. The new layout has no separate line for the crew. What should Samira do about it? *Choose one.*
 
-**6.** During the middle 80 percent, what should the manager watch for? *Choose one.*
+- **A.** Correct the list, and add a crew rule to the weekly instructions
+- **B.** Correct both flights in the list, and send it
+- **C.** Correct the list, and keep the file as a test for each week
+- **D.** Correct the brief, and run the whole list again
 
-- **A.** A reason to stop it, such as going outside scope
-- **B.** Each draft section, so errors are fixed as they appear
-- **C.** Its progress, so she can speed it up where it lags
-- **D.** Nothing; the middle is the worker's job alone
+#### Case 2: The library's night mail
 
-**7.** Which TWO belong to the final 10 percent? *Choose two.*
+> The city library of Fjellvik in Norway gets about 40 emails a day, also at weekends. An AI Worker reads them at 2:00 at night. It writes a draft reply to each one, or flags the email for a person. Drafts wait in a queue. It leaves a short record of each run.
+>
+> Ingrid owns the worker, reads the flags and the drafts at 9:00, and sends the replies. The caretaker starts at 7:00. At night both have their phones off. The porter of the town hall next door works all night, and has a key to the library. The worker can send each of the three an alert.
+>
+> For loan times and fees, the worker reads the library's rules page. Jonas at the front desk keeps this page, and changes it when there is time. Loans went from three weeks to four on 1 November.
+>
+> **Constraints**
+>
+> 1. Every email gets a draft or a flag, except advertising, about three emails a day. Nothing is deleted.
+> 2. A person sends each reply, within one working day.
+> 3. The worker may not change the rules page.
 
-- **A.** Choosing the scope of the work
-- **B.** Approving or correcting the result
-- **C.** Writing down the intent and authority
-- **D.** Reviewing the evidence the worker returned
+**5.** It is 9:00, and Ingrid has a few minutes before a meeting.
 
-**8.** A team skips writing scope and authority and just says "go." Which failure is this? *Choose one.*
+```text
+Run record, Tuesday
+Start 2:00, end 2:12, status: completed
+Emails read: 19
+Drafts in the queue: 16
+Flags: 0
+```
 
-- **A.** Micromanaging the middle 80 percent
-- **B.** Skipping the final 10 percent
-- **C.** Skipping the first 10 percent
-- **D.** No failure, if the worker knows the job
+What should Ingrid look at in these minutes? *Choose one.*
 
-**9.** The 10-80-10 rhythm applies at three scales. Which is one of them? *Choose one.*
+- **A.** The worker's settings, as it raised no flags
+- **B.** The three emails without a draft or a flag
+- **C.** The inbox, for emails that the run didn't read
+- **D.** The drafts that answer questions about fees
 
-- **A.** A single task, but not a standing worker
-- **B.** A single task, a worker, and a whole company
-- **C.** A worker and a team, but not one task
-- **D.** A company, once it has a governance office
+**6.** It is 10 November. This week Ingrid has corrected "three weeks" to "four weeks" in five drafts. Where should the correction go, so that it stops coming back? *Choose one.*
 
-**10.** A worker's weekly report is put on a schedule. What should still happen every week? *Choose one.*
+- **A.** In the worker's Role Contract, as a limit
+- **B.** In a message to the worker's thread
+- **C.** On the rules page, through Jonas
+- **D.** In the worker's standing instructions
 
-- **A.** Nothing: once scheduled, the report runs and is used as is
-- **B.** A person rewrites the schedule's instructions weekly
-- **C.** The worker checks its own report against the source first
-- **D.** A person reviews the evidence before the report is used
+**7.** Last week a reader wrote at 23:40 that water was coming in at a window. Ingrid read the email the next morning. Which rule should the instructions get for damage to the building? *Choose one.*
 
-**11.** A reconciliation task has run without errors every week for months. How does its 10-80-10 rhythm change? *Choose one.*
+- **A.** "Alert the porter of the town hall, and flag the email."
+- **B.** "Alert the caretaker of the library, and flag the email."
+- **C.** "Alert Ingrid, as the worker's owner, and flag the email."
+- **D.** "Flag the email, and put it at the top for the morning."
 
-- **A.** The person's two ends can be dropped, as the task has proven itself
-- **B.** The worker takes over the final 10 percent and approves its own results
-- **C.** The numbers become a timesheet: ten minutes, eighty minutes, ten minutes
-- **D.** The ends take less time, but the same person still owns both of them
+#### Single questions
 
-**12.** A Standing worker starts runs at 3 a.m. whenever invoices arrive. How does its owner do the final 10 percent? *Choose one.*
+**8.** A private college gives its coordinator three jobs: import the new enrolments, plan the rooms from the enrolment numbers, and compare two offers for the canteen. Which plan is ready first and still safe? *Choose one.*
 
-- **A.** By waking for each run and reading its result before the run finishes
-- **B.** Through an approval queue, flags read at a set time, and spot checks
-- **C.** By letting the worker approve its own work when no person is awake
-- **D.** By rereading the standing instructions after every run the worker makes
+- **A.** The offers and the rooms side by side, and the import at the end
+- **B.** The import first, and after its check the rooms and the offers side by side
+- **C.** Import and offers side by side, and the rooms after the import is checked
+- **D.** All three side by side, and the room plan corrected at the end
 
-**13.** Where should a team write down who reads a worker's flags, and when? *Choose one.*
+**9.** A manager let an AI Worker build a list of 60 invoices, but approved each one before the next. The list was right, and the job took as long as by hand. The manager's worry is invoices over 5,000 euros. What should change next time? *Choose one.*
 
-- **A.** On the Owner line of the worker's Role Contract
-- **B.** In the worker's memory, so it can remind people
-- **C.** In a weekly chat message to the team's channel
-- **D.** In the model's settings, beside the effort level
+- **A.** Give the worker the small invoices, and enter the large ones by hand
+- **B.** Tell the worker to stop at invoices over 5,000 euros, and let it do the others
+- **C.** Let the worker run without a stop, and read the whole finished list with care at the end
+- **D.** Approve the invoices in groups of ten, and not one at a time as before
 
-**14.** A finance team gives its project's coordinator three Monday jobs: import this week's bank file, build the cash forecast from the imported figures, and summarise two new supplier contracts. Which split should they approve? *Choose one.*
+**10.** A manager asks for "a comparison of three phone contracts". A correct table comes back. The manager wanted to know which contract to propose to the board on Friday. What should the next request add first? *Choose one.*
 
-- **A.** Start all three as separate threads at once, so the whole week finishes sooner
-- **B.** Ask for one thread that does all three in order, so nothing runs side by side
-- **C.** Run the import and contracts side by side; start the forecast once the import is checked
-- **D.** Run the forecast and the contracts first, and import the bank file last so it is freshest
+- **A.** The columns that the table must have
+- **B.** The decision that the table must help to make
+- **C.** An earlier table that the manager liked
+- **D.** The documents that the worker must use
+
+**11.** Before the first run of a weekly job, a team leader asks the worker, "What will you do if an order has no price?" It answers, "I will handle it in a suitable way." What should the team leader do? *Choose one.*
+
+- **A.** Decide the rule, and write it in the job's instructions
+- **B.** Tell the worker the rule in the chat, and start the run
+- **C.** Ask the worker for its best rule, and let it use that one
+- **D.** Start the run, and look at the orders without a price first
+
+**12.** A worker has checked 300 travel claims and reports "completed". All 300 have a receipt linked, and four are flagged. The office manager has 30 minutes before the claims are paid. Which two checks should come first? *Choose two.*
+
+- **A.** Ask the worker to check all claims again
+- **B.** Read the four flags and settle them
+- **C.** Look if every claim has a receipt linked
+- **D.** Open the receipts of the largest claims
+
+**13.** An AI Worker is 20 minutes into a three-hour report that compares each of 30 shops with their average. Now the director decides that six shops which will close don't count. The report is due tomorrow, and a colleague will check it against the brief. What should the manager do? *Choose one.*
+
+- **A.** Let the run finish, and delete the six shops by hand
+- **B.** Let the run finish, and correct the brief afterwards
+- **C.** Stop the run, correct the brief, and start it again
+- **D.** Send the change in the chat, and let the run go on
+
+**14.** A worker has sorted a cleaning company's requests for 14 months, and its results match its instructions. Since then the company has added two services and closed one. What should the owner's next monthly review do first? *Choose one.*
+
+- **A.** Compare the instructions with the services of today, and update them
+- **B.** Run the old tests again, and see if the worker still passes them
+- **C.** Read a larger sample of the requests that the worker has sorted
+- **D.** Move the worker to a newer model, and keep its instructions
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all fourteen</summary>
 
-**1. B.** In the middle 80 percent, watch only for a reason to stop; constant rewriting is micromanaging. The brief (A) and the review (C) aren't the problem here, and nothing points to the model (D). *Domain 4: Workflow Design and Integration. Read:* [3.6 The three failures](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-failures/)
+**1. A.** A meal can't move between flights (constraint 3), so the numbers must agree flight by flight. Two numbers side by side are also quick to read in the half hour that is left. (B) gives the most proof, but nobody can read it for 204 flights in half an hour. (C) gives the worker's opinion of its own work. Samira can't check an opinion. (D) is quicker still, but one meal too many on one flight can hide a missing one on another. *Domain 1: Task Definition and Prompting. Read:* [3.2 The first 10 percent, "What is the review contract?"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/first-10-percent/#what-is-the-review-contract)
 
-**2. A.** The first 10 percent is intent, scope, authority and how you'll know it's right. The others are useful details but leave the job undefined. *Domain 1: Task Definition and Prompting. Read:* [3.2 The first 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/first-10-percent/)
+**2. A.** The worker does what the brief says: it marks and goes on. A new start after 14:20 ends close to 17:00 (constraints 1 and 2), and six flights take only a few minutes at the end. (B) throws away a run that works well for all the other flights. (C) moves the work back to Samira. Nothing shows that the other flights go wrong. (D) is right when there is time for a second run. Here the list would be ready at about 17:00, with no time to check it. *Domain 4: Workflow Design and Integration. Read:* [3.3 The middle 80 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/middle-80-percent/)
 
-**3. D.** Fix each problem at its source, not only in the output, so it doesn't recur. Leaving it (A) or recording it in the approval (C) lets it happen again, and a stronger model (B) doesn't fix the cause. *Domain 2: Output Evaluation and Quality Control. Read:* [3.4 The final 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/final-10-percent/)
+**3. D.** The worker has read the usual file for eight months without a mistake, but never the new layout. The 16 flights to Dakar take 16 minutes, so there is time left for a sample. (A) is right for work with a clean record. The flights to Dakar have none in this layout. (B) looks at what is new for the kitchen. For the worker these flights are nothing new, because they stand in the usual file. (C) is the right place to start, but a worker can also misread a line in a new layout and not notice it. *Domain 2: Output Evaluation and Quality Control. Read:* [3.4 The final 10 percent, "Review the evidence"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/final-10-percent/#1-review-the-evidence)
 
-**4. B.** Approving without checking the evidence lets errors leave. Checks of past reports (A) aren't evidence for this report, and the other failures (C, D) happen at other points of the rhythm. *Domain 2: Output Evaluation and Quality Control. Read:* [3.6 The three failures](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-failures/)
+**4. B.** The mistake is small, and the list is due at 17:00 (constraint 2). The new layout won't come back, so a new rule would never be used. (A) is right when the case can come up again. This layout is for one week only, and rules that nobody needs make the instructions harder to follow. (C) is a good habit for a case that returns. This file tests a layout that the worker won't see again. (D) is right for a problem across the whole list. For two flights, it takes two and a half hours that Samira doesn't have. *Domain 4: Workflow Design and Integration. Read:* [3.4 The final 10 percent, "Correct"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/final-10-percent/#2-correct)
 
-**5. C.** The review contract, how you'll know it's right, is agreed in the first 10 percent. Reviewing (A), approving (B) and correcting (D) belong to the final 10 percent. *Domain 1: Task Definition and Prompting. Read:* [3.2 The first 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/first-10-percent/)
+**5. C.** The library gets about 40 emails a day, and this run read only 19. The others may still be unread, and no draft or flag will show them. (A) is too early. A night without flags can be normal, and the low number of emails is a clearer sign. (B) is right when every email must have one. About three emails a day are advertising and get neither (constraint 1). (D) is a good place to start among the drafts. But they are safe in the queue until after the meeting. *Domain 2: Output Evaluation and Quality Control. Read:* [3.4 The final 10 percent, "When the worker runs without you"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/final-10-percent/#when-the-worker-runs-without-you)
 
-**6. A.** In the middle 80 percent, watch only for a reason to stop. Fixing as it goes (B) and pushing for speed (C) are micromanaging, and watching nothing (D) misses a job going off course. *Domain 4: Workflow Design and Integration. Read:* [3.3 The middle 80 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/middle-80-percent/)
+**6. C.** The worker takes loan times from the rules page, so the page is the likely source of the old figure. Jonas keeps it, and a correction there reaches everyone who reads it. (A) is the place for the most that the worker may do. A loan time is a fact, not a limit. (B) helps with one run at most. The next night starts again from the page. (D) is right for a rule about how to work. Here it puts a second copy of a fact beside the page, and the two can differ. *Domain 5: Configuration and Knowledge Management. Read:* [3.2 The first 10 percent, "Question what the worker made from your setup"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/first-10-percent/#question-what-the-worker-made-from-your-setup)
 
-**7. B, D.** Review and approval come at the end; scope, intent and authority (A, C) come first. *Domain 2: Output Evaluation and Quality Control. Read:* [3.4 The final 10 percent](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/final-10-percent/)
+**7. A.** The worker runs at 2:00, and only the porter reads an alert then and can get into the library. A rule for a run without its owner must name someone who can act in time. (B) names the person who looks after the building. But the caretaker's phone is off until 7:00, and the water runs for five more hours. (C) is right while Ingrid is at work. At 2:00 nobody would see the alert. (D) is right for most unusual emails. With water, seven more hours can cost a lot. *Domain 4: Workflow Design and Integration. Read:* [3.3 The middle 80 percent, "When nobody is watching"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/middle-80-percent/#when-nobody-is-watching)
 
-**8. C.** With no intent, scope or authority, the first 10 percent was skipped. Nobody hovered (A) or skipped the review (B), and a worker that "knows the job" (D) still needs its limits set. *Domain 1: Task Definition and Prompting. Read:* [3.6 The three failures](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-failures/)
+**8. C.** Only the room plan needs another job's result. The offers need nothing from the import, so they can start at once. (A) puts the job that gives the numbers after the job that needs them. (B) is safe, but the offers wait for a result that they don't use. (D) plans the rooms from old or missing numbers. The plan must then be made twice. *Domain 4: Workflow Design and Integration. Read:* [Work in a project](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/work-in-a-project/#how-does-work-flow-through-a-project)
 
-**9. B.** The same rhythm works for a task, a worker and a company. The others leave out one of the three scales. *Domain 4: Workflow Design and Integration. Read:* [3.5 Three scales: a task, a worker, a company](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-scales/)
+**9. B.** A stop rule puts the manager's care where the risk is. The worker can do the rest without waiting. (A) is safe, but it takes back work that the worker did without a mistake. (C) saves the most time, and is right when a mistake can wait until the review. It gives no answer to the worry about large invoices. (D) is a little faster, but the manager still steps in for invoices that are no worry. *Domain 4: Workflow Design and Integration. Read:* [3.6 The three failures](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-failures/)
 
-**10. D.** Scheduling doesn't remove the final 10 percent. Using it as is (A) skips the review, rewriting the instructions (B) isn't a review, and the worker checking itself, even against the source (C), isn't independent. *Domain 4: Workflow Design and Integration. Read:* [3.7 Schedule the rhythm in your own app](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/both-ai-vendors/)
+**10. B.** The worker did what the words said, not what the manager meant. The purpose tells it what "done" means, and which facts matter. (A) shapes the table, but a table with better columns still doesn't propose a contract. (C) shows a good form. It doesn't say what this table is for. (D) is right when the figures are wrong or old. Here the table was correct. *Domain 1: Task Definition and Prompting. Read:* [3.2 The first 10 percent, "What four decisions come before the work?"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/first-10-percent/#what-four-decisions-come-before-the-work)
 
-**11. D.** The numbers are a shape, not a timesheet: setup and review shrink as trust grows, but the person who owns each end stays the same. Dropping the ends (A) or handing over the review (B) removes the human gate, and minutes (C) misread the rule. *Domain 4: Workflow Design and Integration. Read:* [3.1 One rhythm in three parts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/one-rhythm/)
+**11. A.** The vague answer shows a gap in the setup, and the worker would guess. The rule is the team leader's decision, and in the instructions it helps every week. (B) closes the gap for this run only. Next week's run doesn't know the chat. (C) can bring a useful idea. But then the worker writes its own rule, and nobody has decided it. (D) finds the guesses after they are made, and the gap stays open. *Domain 1: Task Definition and Prompting. Read:* [3.2 The first 10 percent, "How do you question it, step by step?"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/first-10-percent/#how-do-you-question-it-step-by-step)
 
-**12. B.** For a worker that never stops, the final 10 percent happens at times you choose: a queue for anything it may only prepare, flags for anything unusual, and spot checks on a sample. Waking for each run (A) doesn't scale, self-approval (C) removes the gate, and rereading instructions (D) checks the setup, not the work. *Domain 4: Workflow Design and Integration. Read:* [3.1 One rhythm in three parts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/one-rhythm/)
+**12. B, D.** The flags show where the worker was unsure, and the largest claims are where a mistake costs most. Both checks open the evidence itself. (A) lets the worker judge its own work, and brings no new evidence. (C) repeats what the report already says. A linked receipt can still show another amount. *Domain 2: Output Evaluation and Quality Control. Read:* [3.4 The final 10 percent, "Review the evidence"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/final-10-percent/#1-review-the-evidence)
 
-**13. A.** Who reads the flags, and when, is part of owning the worker, so it goes on the Owner line of the Role Contract. Memory (B), a chat message (C) and model settings (D) aren't where the worker's ownership is defined. *Domain 5: Configuration and Knowledge Management. Read:* [3.1 One rhythm in three parts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/one-rhythm/)
+**13. C.** What the report must cover has changed, so this run works towards the wrong result. A clean start costs 20 minutes, and the colleague then checks the report against the right brief. (A) leaves the average wrong. It was worked out with the six shops, and each comparison rests on it. (B) is right when only the next report is different. This report would still be about 30 shops. (D) is quick, and can be enough for a small point. Here the brief would still say 30 shops, and the colleague would check against the wrong one. *Domain 4: Workflow Design and Integration. Read:* [3.3 The middle 80 percent, "When to step in"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/middle-80-percent/#when-to-step-in)
 
-**14. C.** The import and the contract summary need nothing from each other, so they can run in parallel threads, while the forecast needs the imported figures, checked first. Starting all three at once (A) builds the forecast before its input exists, one long thread (B) gives up the time saved and is harder to review, and importing last (D) turns the dependency upside down. *Domain 4: Workflow Design and Integration. Read:* [Work in a project](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/work-in-a-project/#how-does-work-flow-through-a-project)
+**14. A.** The worker does last year's job carefully. The job has changed, so the instructions are the first thing to put right. (B) is a good part of each review, but old tests ask about the old services. (C) is right when the results are in doubt. They match the instructions here, and the instructions are old. (D) can help with hard cases. A newer model still follows the old list of services. *Domain 4: Workflow Design and Integration. Read:* [3.5 Three scales, "A worker's working life"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-scales/#a-workers-working-life)
 
 </details>
 

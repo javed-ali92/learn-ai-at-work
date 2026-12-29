@@ -11,7 +11,7 @@ Each class has a **workspace**: one page you work down in class, with the book l
 1. **Before class, read.** Each workspace starts with **Before class: read in the book**: the must-read lesson for each of its steps. Class time goes on the job, not on reading.
 2. **In class, work down the workspace.** It has the job, the files, what you'll make, a time plan for the 3 hours, every instruction and prompt for today (copied from the steps, so you don't switch pages), and **Done today when**: the boxes to tick before you leave.
 3. **Before you leave, check and commit.** Ask the work-checker skill to check each step you worked on, then commit and push in GitHub Desktop. Claude never commits for you.
-4. **At home, follow "Home work after class N"** at the bottom of the workspace: finish the work, the book's Check yourself round on your own, the practice questions, your notes and reflection, a check of each step before you commit it, and the reading for the next class. Each item gives the exact prompt to type in the **chat tab** of Claude Desktop. Plan about 3 hours a week.
+4. **At home, follow "Home work after class N"** at the bottom of the workspace: finish the work, the book's Check yourself round on your own, the practice questions on [their own pages](https://panaversity.github.io/learn-ai-at-work/practice/) or with the practice-questions skill, your notes and reflection, a check of each step before you commit it, and the reading for the next class. Each item gives the exact prompt to type in the **chat tab** of Claude Desktop. Plan about 3 hours a week.
 
 The step READMEs stay the reference: every instruction, the full **Check it** lists, the practice questions and their answers.
 

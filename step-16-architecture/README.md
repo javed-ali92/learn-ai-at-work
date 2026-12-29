@@ -1,5 +1,7 @@
 # Step 16: The Architecture in One Picture
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 16` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Name the parts of a governed AI Worker and decide which ones Copperleaf must own. You draw the Receivables Worker's layers (what knows, what remembers, what tracks where the work stands, what acts, what executes and what connects), mark which layers Copperleaf rents from Anthropic or OpenAI and which knowledge, policies, state and records it owns, and name them in the Role Contract. This step ends milestone 3.
@@ -165,140 +167,179 @@ Help me finish step-16-architecture/NOTES.md, in the layout of docs/notes-templa
 - [ ] **The move test is checked.** Every "keep" has a path in your repo, and you checked the ones you weren't sure of, including your project instructions and skills.
 - [ ] **Draft 3 is logged** in the contract's change log.
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Name one piece of Copperleaf's information at a time and ask me which layer it belongs to. Then ask me what the company would lose if it changed its AI provider tomorrow. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Fourteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 16 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all fourteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 16.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 16.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-16.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A worker answers a customer using a discount rule it "remembered" from a chat last month. The current policy file says otherwise. Which should win? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Fourteen questions, written like the exam's: each says how many answers to choose. The first seven are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other seven stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 16 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all fourteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 16.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 16.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** Memory: it was recorded from a chat a person reviewed last month
-- **B.** Whichever the customer's request matches, to keep them happy
-- **C.** Whichever the model judges more reasonable in context
-- **D.** The governed policy file, the KSoR, which holds approved rules
+#### Case 1: Offers for clean offices
 
-**2.** A team wants a clear record of where each collections case stands, what was tried, and who approved what. Which layer provides this? *Choose one.*
+> Sapu Biru cleans offices in Surabaya, Indonesia. An AI Worker drafts its offers, and Dewi in sales reads and sends each one. The rules for writing an offer are in the project's instructions in the AI app, and nowhere else.
+>
+> The approved price list is in the company's folder. Rizal in finance keeps it. Version 6 asked 8,500 rupiah per square metre a month. Version 7 asks 9,000, and has been in force since 1 October.
+>
+> After each visit to a client, the sales team enters the floor area in the customer system. Each offer also has a case file in the company's folder, with a dated line for each step. The app's memory holds notes from old chats.
+>
+> **Constraints**
+>
+> 1. An offer keeps its price for 60 days after it is sent.
+> 2. The worker may read the customer system. Only the sales team may change it.
 
-- **A.** Memory, which recalls what was tried on each case
-- **B.** The SSoR, with one case file per piece of work
-- **C.** The channel, where the messages about each case live
-- **D.** The KSoR, which holds the approved collections rules
+**1.** Dewi sent an offer to a law firm on 5 September. The firm says yes on 10 October, and asks for the contract. Which price should the worker put in the draft? *Choose one.*
 
-**3.** A worker should be able to update customer records, but only after checks and with evidence kept. Where is that power governed? *Choose one.*
+- **A.** No price yet, but a question to Rizal about the two versions
+- **B.** The price from the last contract that memory has a note of
+- **C.** 8,500 rupiah, with version 6 named as the source
+- **D.** 9,000 rupiah, with version 7 named as the source
 
-- **A.** In the DSoR, the door that checks, acts and keeps evidence
-- **B.** In the prompt, with a clear rule to check before changing records
-- **C.** In memory, which recalls each record the worker has changed before
-- **D.** In the KSoR, which holds the rules for when records may change
+**2.** The worker drafts a new offer for a bank. It finds three notes on the size of the office. Memory: 400 square metres. The case file, in March: "Client says 400." The customer system, in September: 460. What should it use? *Choose one.*
 
-**4.** An accountant worries that if the AI vendor changes, the firm loses everything. Which design answers this? *Choose one.*
+- **A.** No size, until the bank has measured the office again
+- **B.** 460, and a line about the difference in the case file
+- **C.** 400, because two of the three places agree on it
+- **D.** 400, because the case file shows where it came from
 
-- **A.** Keep each client's work in chat history, which can be exported later
-- **B.** Rent the model and runtime; own the knowledge, state and records
-- **C.** Sign a long contract with one vendor so the service can't change
-- **D.** Use several vendors at once, each one reviewed every quarter
+**3.** A client writes that all letters must go to its new address in Malang. What should the worker do with the new address? *Choose one.*
 
-**5.** Where should a company's approved refund threshold live so every worker uses the same value? *Choose one.*
+- **A.** Prepare the change for the sales team to enter
+- **B.** Save it in memory, and use it in the next letters
+- **C.** Enter it in the customer system, and tell Dewi
+- **D.** Add it to the price list's folder as a new file
 
-- **A.** In each worker's memory, set once by the person who owns the rule
-- **B.** In a pinned message in the team's chat, where everyone can see it
-- **C.** In the KSoR, the governed knowledge store, with an accountable owner
-- **D.** In each worker's instructions, copied from the finance manual
+**4.** The company may move to another AI app in January. What should Dewi bring to the company's folder before then? *Choose one.*
 
-**6.** What is memory best used for in a worker? *Choose one.*
+- **A.** The latest version of the price list
+- **B.** The dated steps of each offer
+- **C.** The floor area of each client
+- **D.** The rules for writing an offer
 
-- **A.** Final rules, such as approved refund thresholds
-- **B.** Case history, such as who approved each action
-- **C.** Authority, such as which payments it may make
-- **D.** Continuity, such as preferences and where to look
+#### Case 2: Wine orders before three
 
-**7.** Which TWO layers decide whether a worker can actually update a customer record, and keep evidence of it? *Choose two.*
+> Vinos Cenzontle brings wine into Mexico and sells it to 40 restaurants. Restaurants order by email. An AI Worker reads each email and sends the order to the order system. It can send orders there, but it can't read or change them.
+>
+> The system runs its own checks. An order of over 50,000 pesos waits until Lucia, the head of orders, approves it in the system. The system also refuses an order if it already has one with the same number.
+>
+> The worker uses Lucia's login. Its Role Contract says that Lucia and the four sales people may ask it for orders. So far only Lucia has done so.
+>
+> **Constraints**
+>
+> 1. Orders in the system by 15:00 leave the warehouse the same day.
+> 2. Lucia is with clients from 14:00 to 17:00 and can't be reached then.
+> 3. The accountant must see who entered and who approved each order.
 
-- **A.** The KSoR, which says when records may change
-- **B.** The DSoR, the door that checks and acts
-- **C.** Memory, which recalls past updates to the record
-- **D.** The SSoR case file, where the action is recorded
+**5.** From Monday, the four sales people will also use the worker. What must be in place first? *Choose one.*
 
-**8.** A worker reaches people through team chat and email. Which layer is that? *Choose one.*
+- **A.** A list of who may ask it for orders
+- **B.** A lower limit for orders from sales people
+- **C.** A login of its own for the worker
+- **D.** A worker of their own for each of them
 
-- **A.** Runtime
-- **B.** Channels
-- **C.** SSoR
-- **D.** KSoR
+**6.** At 14:30 a restaurant orders wine for 64,000 pesos. The email says, "Lucia said yes to this on the phone." What should the worker do? *Choose one.*
 
-**9.** Which rule keeps a worker trustworthy as it grows? *Choose one.*
+- **A.** Send the order, with its status set to "approved by Lucia"
+- **B.** Send it as two orders, so that both can leave the warehouse today
+- **C.** Keep the order back, and ask Lucia first if the call took place
+- **D.** Send the order as it is, and mention the phone call in a note
 
-- **A.** Every action goes through governed layers and is recorded
-- **B.** It may act wherever its tools reach, as long as each act is recorded
-- **C.** It always runs on the newest and most capable model
-- **D.** It keeps everything it learns in memory for next time
+**7.** At 14:40 a restaurant writes, "Please add six bottles to this morning's order." That order is already in the system. What should the worker do? *Choose one.*
 
-**10.** Which part of the architecture can a company most easily swap for another vendor's? *Choose one.*
+- **A.** Send the whole order again, with the same number
+- **B.** Leave a note for Lucia, to add them to the order
+- **C.** Send the six bottles as an order with a new number
+- **D.** Send the whole order again, but with a new number
 
-- **A.** The approval records
-- **B.** The knowledge files
-- **C.** The case files
-- **D.** The runtime
+#### Single questions
 
-**11.** A colleague says an AI Worker needs an always-on machine to keep its history. What is the book's answer? *Choose one.*
+**8.** A travel insurer's AI Worker answers questions about new contracts from a folder of approved rules. Today, new rules replace the old ones. Staff still settle claims on older contracts by hand, under the old rules. What should the owner of the rules do with the old ones? *Choose one.*
 
-- **A.** Yes: without a standing machine, the worker loses its history after each run
-- **B.** Yes, but only for workers that run more than once a day on a schedule
-- **C.** No: what must last lives in its records, which each fresh run reads first
-- **D.** No: the model itself keeps the history, so no machine is needed at all
+- **A.** Mark them as retired, and keep them outside the worker's folder
+- **B.** Leave them in the folder, with the word "old" in the file name
+- **C.** Delete them, so that nobody can use them by mistake any more
+- **D.** Leave them in the folder, and tell the worker to use the new ones
 
-**12.** Which is a real cost of a worker that has no permanent machine? *Choose one.*
+**9.** Three teams each uploaded the travel rules to their own AI project. The rules changed twice this year, and the three workers now give different answers. What solves the cause? *Choose one.*
 
-- **A.** Each run rebuilds the context it needs, costing tokens and startup time
-- **B.** Its work can't be audited afterwards, because the machine that did it is gone
-- **C.** Its history is lost each night, when the borrowed machine is cleared
-- **D.** It can't be handed to a new owner, since nothing about it persists
+- **A.** One approved file with an owner, which all three projects read
+- **B.** A date at the top of each team's file, which every answer names
+- **C.** One team that compares the three workers' answers each week
+- **D.** A new upload of the rules to all three projects every month
 
-**13.** Until now a worker has served its owner alone. Now the whole team will ask it for things. What should change? *Choose one.*
+**10.** A worker starts fresh each morning. It reads all 90 files of a building project before it can go on, and this uses a large part of the plan's limit. What is the best change? *Choose one.*
 
-- **A.** It now acts for every team member, each one a principal with their own authority
-- **B.** Its authority grows to cover whatever each new team member is allowed to do
-- **C.** Nothing: it keeps running under the owner's personal login, as it does today
-- **D.** Rows on who may ask for what, and a login of its own; it still serves its owner
+- **A.** A case file with the state of the work and the files for the next step
+- **B.** One conversation that stays open for as long as the project lasts
+- **C.** A note in memory with the main facts, so that no file must be read
+- **D.** A model with more room, so that all of the files fit in more easily
 
-**14.** A supplier company wants a page where its staff can ask the worker about their own invoices. What does that move need? *Choose one.*
+**11.** A travel agency's worker prepares visa files. Its run ends before a file is complete, and tomorrow a new run or a colleague goes on. Which last line in the case file helps most? *Choose one.*
 
-- **A.** A shared login for the supplier's staff, inside the owner's existing project
-- **B.** Its own identity, a view per company, and a runtime on no one's account
-- **C.** A copy of the worker for the supplier, with its own knowledge and instructions
-- **D.** The supplier's approval of the worker's Role Contract
+- **A.** "Waiting for the bank letter, asked on 4 May. Then print the form."
+- **B.** "Form filled in from the passport copy. See the chat for the rest."
+- **C.** "Team leader agrees with the file, as the client's email of 4 May says."
+- **D.** "Nearly complete. All the steps of today went well, without errors."
+
+**12.** A housing association wants to let a building firm ask its AI Worker about the firm's own repair jobs. Which two things does the association need before it opens this access? *Choose two.*
+
+- **A.** A copy of the worker and its records for the firm
+- **B.** A test in which the worker must refuse to show another firm's jobs
+- **C.** A shared login for the firm and the association's repair team
+- **D.** A view for the firm that holds only its own jobs
+
+**13.** A finance program has no special access for AI. A worker could mark refunds as "paid" by clicking on its screen, as a person does. How should the company use the worker here? *Choose one.*
+
+- **A.** It sets the status, and saves a picture of the screen each time
+- **B.** It sets the status, and a person reads a sample every week
+- **C.** It prepares the list of refunds, and a person sets the status
+- **D.** It sets the status of small refunds, and a person does the others
+
+**14.** A firm keeps its work procedures on a paid online service. A colleague says, "Then we don't own them." What should the firm check to settle this? *Choose one.*
+
+- **A.** If the contract with the service runs for several more years
+- **B.** If the service stores its data in the firm's own country
+- **C.** If it controls the versions, the access and a full export
+- **D.** If all of the procedures were written by the firm's own staff
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all fourteen</summary>
 
-**1. D.** Approved rules live in governed knowledge; memory helps continuity but is never the final word on a rule, even when a person reviewed the chat it came from (A). The customer (B) and the model (C) don't set policy. *Domain 5: Configuration and Knowledge Management. Read:* [4.3 Memory remembers](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/memory-remembers/)
+**1. C.** The offer was sent under version 6, and only 35 days have passed. It still keeps its price (constraint 1). (A) is right when the rules don't settle a case. Here they do, and Rizal would only repeat them. (B) takes a figure from a place that nobody approves or keeps up to date. (D) is right for an offer that goes out in October. The newest version doesn't change an offer that is still open. *Domain 5: Configuration and Knowledge Management. Read:* [4.2 KSoR knows, "What makes it one official record?"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/ksor-knows/#what-makes-it-one-official-record)
 
-**2. B.** Case state belongs in the State System of Record (SSoR). Memory (A) isn't a record, the channel (C) carries messages, and the KSoR (D) holds rules, not where each case stands. *Domain 4: Workflow Design and Integration. Read:* [4.4 SSoR tracks where the work stands](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/ssor-tracks/)
+**2. B.** The sales team enters the area in the customer system after each visit, so this is where the present size is kept. The case file tells how the work went, and it can note the difference. (A) is careful, but it asks for a visit that the sales team has already made. (C) counts places, but memory and the March line can both come from the same old remark. (D) is right for a question about what was done and when. The March line only records what the client said. The September figure is newer, and stands where the sales team keeps the area. *Domain 5: Configuration and Knowledge Management. Read:* [4.3 Memory remembers, "Who wins when memory disagrees with the record?"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/memory-remembers/#who-wins-when-memory-disagrees-with-the-record)
 
-**3. A.** Action on real systems goes through a governed door that checks and records. A prompt (B) is only an instruction, memory (C) isn't a control, and the KSoR (D) holds the rules but doesn't act. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.5 DSoR acts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/dsor-acts/)
+**3. A.** An address is a fact about today, so its place is the customer system. There the worker may only read (constraint 2), so a person makes the change. (B) helps this worker for a while. Everyone who reads the customer system still finds the old address. (C) puts it in the right place, but the worker isn't allowed to change that place. (D) makes a second home for the address. The next person looks in the customer system. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.5 DSoR acts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/dsor-acts/)
 
-**4. B.** Rented above, owned below: the firm owns what makes the worker its own. Chat history (A), a long contract (C) or several vendors under quarterly review (D) doesn't give the firm its own knowledge and records. *Domain 5: Configuration and Knowledge Management. Read:* [4.6 Rented above, owned below](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/rented-and-owned/)
+**4. D.** The writing rules have their only home in the AI app. They say how the company works, so they must not stay behind when the app goes. (A) matters most in general, but Rizal already keeps it in the company's folder. (B) would be lost if it stood in the chats. The case files are already in the company's folder. (C) has its home in the customer system. A second copy would soon be old. *Domain 5: Configuration and Knowledge Management. Read:* [4.6 Rented above, owned below, "How do you test where things are really kept?"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/rented-and-owned/#how-do-you-test-where-things-are-really-kept)
 
-**5. C.** Approved rules belong in governed knowledge with an owner. Memory (A) isn't the final word, a chat message (B) isn't governed, and copies (D) drift apart. *Domain 5: Configuration and Knowledge Management. Read:* [4.2 KSoR knows](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/ksor-knows/)
+**5. C.** Under Lucia's login, the system shows Lucia as the one who entered an order and as the one who approved it. The accountant can't see that the worker entered it (constraint 3). (A) is needed when others start to use a worker. Here the Role Contract already has it. (B) is a decision about risk. The present check already stops the large orders. (D) makes five workers to keep up to date, and says nothing about who entered an order. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.10 What changes when others use the worker?, "What changes when others use it?"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/when-others-use-it/#what-changes-when-others-use-it)
 
-**6. D.** Memory is for continuity, never the final word. Rules (A) belong in the KSoR, case history (B) in the SSoR, and authority (C) in the DSoR. *Domain 5: Configuration and Knowledge Management. Read:* [4.3 Memory remembers](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/memory-remembers/)
+**6. D.** The system holds an order of this size until Lucia approves it there. So nothing leaves too early, and the email's claim doesn't have to be believed. (A) turns a sentence in an email into an approval. Only Lucia's own approval in the system is one. (B) goes round a check that the company has made on purpose. (C) is right when nothing else stops the order. Here the system does, and Lucia finds the order waiting at 17:00. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.5 DSoR acts, "What does the door check before every action?"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/dsor-acts/#what-does-the-door-check-before-every-action)
 
-**7. B, D.** The DSoR acts, with checks, and the SSoR records state. The KSoR (A) holds the rules but doesn't act or record, and memory (C) isn't evidence. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.5 DSoR acts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/dsor-acts/)
+**7. C.** The worker can't change an order that is in the system. As an order of their own, the six bottles can still arrive by 15:00 and leave today (constraint 1). (A) is right when a new version replaces the old one. This system refuses a number that it already has, so the six bottles would be missing. (B) is right when only a person can solve it. Lucia is away until 17:00 (constraint 2), and the bottles would miss today's delivery. (D) gets past the check for doubles, and the restaurant receives this morning's wine twice. *Domain 4: Workflow Design and Integration. Read:* [4.5 DSoR acts, "What does the door check before every action?"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/dsor-acts/#what-does-the-door-check-before-every-action)
 
-**8. B.** Channels connect people and systems to the worker. The runtime (A) is where it runs, and the SSoR (C) and KSoR (D) hold state and knowledge. *Domain 4: Workflow Design and Integration. Read:* [4.1 Six layers, six verbs](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/five-layers/)
+**8. A.** Staff still need the old rules for older contracts, so they must be kept. The worker only answers questions about new contracts, so it should find only the new rules. (B) helps a person who looks at the names. The worker can still read the old file and answer from it. (C) keeps the worker right, but staff lose the rules that decide the older claims. (D) helps most of the time. But the worker never needs the old rules, and one missed line gives a customer a wrong answer. *Domain 5: Configuration and Knowledge Management. Read:* [4.2 KSoR knows, "What makes it one official record?"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/ksor-knows/#what-makes-it-one-official-record)
 
-**9. A.** The governance rule keeps every action governed and recorded. Recording its acts (B) doesn't govern what it may do, and the model (C) and memory (D) don't make it trustworthy. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.7 The governance rule](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/governance-rule/)
+**9. A.** The answers differ because there are three homes for one set of rules. With one approved file, a change reaches all three at once. (B) shows that a file is old, and is good in any case. The three files still differ. (C) finds the differences after somebody has used a wrong answer. (D) shortens the time in which a file is old. A change in the second week is still missed until the next upload. *Domain 5: Configuration and Knowledge Management. Read:* [4.2 KSoR knows, "What makes it one official record?"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/ksor-knows/#what-makes-it-one-official-record)
 
-**10. D.** The runtime is rented and replaceable; approval records (A), knowledge (B) and case files (C) are owned. *Domain 5: Configuration and Knowledge Management. Read:* [4.6 Rented above, owned below](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/rented-and-owned/)
+**10. A.** A fresh run needs what the next step uses, and not everything. A short record of the work tells it where to look. (B) keeps the history in one long conversation, which nobody governs and which gets longer every day. (C) is fast, but the facts in memory grow old, and nobody checks them against the files. (D) makes room for the 90 files, but still reads all of them each morning. *Domain 3: Capability, Model, and Context Selection. Read:* [4.9 Isn't the missing permanent machine a gap?, "What does it cost?"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/worker-is-the-records/#what-does-it-cost)
 
-**11. C.** The worker is its records, tied together by the Role Contract: knowledge, case files and the governed door. A trigger starts a fresh machine that reads them. History isn't lost (A), frequency doesn't change this (B), and the model keeps nothing (D). *Domain 5: Configuration and Knowledge Management. Read:* [4.9 Isn't the missing permanent machine a gap?](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/worker-is-the-records/)
+**11. A.** The next person needs to know what the work waits for, since when, and what comes next. This line gives all three. (B) says what was done, but sends the reader to a chat that belongs to the app and that a colleague may not see. (C) records an approval that the team leader didn't make. Nobody records a step for someone else. (D) sounds good, but doesn't say what is missing. *Domain 4: Workflow Design and Integration. Read:* [4.4 SSoR tracks where the work stands](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/ssor-tracks/)
 
-**12. A.** A fresh machine reads what each run needs from the records, which costs tokens and time; it also reacts only when a trigger fires, and long jobs must save progress. Audit (B), history (C) and handover (D) are what the records make possible. *Domain 3: Capability, Model, and Context Selection. Read:* [4.9 Isn't the missing permanent machine a gap?](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/worker-is-the-records/)
+**12. B, D.** The firm must see its own jobs and nothing else. A separate view makes this so, and the test shows that it works. (A) gives the firm all of the records, and the two copies grow apart. (C) is simple to set up, but it opens the team's data, and nobody can tell who asked. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.10 What changes when others use the worker?, "What does another company need?"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/when-others-use-it/#what-does-another-company-need)
 
-**13. D.** A team changes who can ask the worker for things, not who it works for, and a worker doing a business process needs its own identity. Adding a channel must not grow its authority (A, B), and a personal login (C) stops when that person leaves. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.10 What changes when others use the worker?](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/when-others-use-it/)
+**13. C.** On the screen, the program sees only a user who clicks. It can't check the worker's limits or keep proof of who acted, so an action with money stays with a person. (A) shows what the worker clicked. It doesn't check if the worker was allowed to do it. (B) finds mistakes days later, when the money may be gone. (D) makes the loss smaller, but the same check is missing for each small refund. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.5 DSoR acts, "What about actions taken through an app's screen?"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/dsor-acts/#what-about-actions-taken-through-an-apps-screen)
 
-**14. B.** For another company, the worker needs its own identity with a separate view for each company, a runtime that keeps going if one person leaves, and terms that say who answers for it. A shared login (A) mixes data, a copy (C) drifts from the governed original, and the owner, not the supplier (D), governs the worker. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.10 What changes when others use the worker?](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/when-others-use-it/)
+**14. C.** To own a record means to control it, and not to run the computer. With versions, access and export in its hands, the firm can move the procedures whole. (A) makes the service last longer, but the firm still can't leave with its records. (B) matters for some data rules. It doesn't say if the firm can take its procedures out. (D) shows who the author is. The service could still lock the only copy. *Domain 5: Configuration and Knowledge Management. Read:* [4.6 Rented above, owned below, "Does owned mean you host it yourself?"](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/rented-and-owned/#does-owned-mean-you-host-it-yourself)
 
 </details>
 

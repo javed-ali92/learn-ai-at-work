@@ -6,6 +6,11 @@
   <img src="assets/hero-light.png" alt="Put AI Workers to Work, the CCAO-F Bootcamp: brief the job, let Claude do it, check every claim, and have a person sign before anything leaves the company. For absolute beginners, no code needed." width="100%">
 </picture>
 
+> [!IMPORTANT]
+> **🧑‍🏫 You don't read this bootcamp like a book. The AI teaches it to you.**
+>
+> Fork this repo, clone your fork, open the folder in **Claude Code** or **OpenCode**, and say **hi**. The agent starts teaching by itself, from Step 00. It reads the files, tells you what to do next, explains it, asks you questions and checks your work. You follow its directions, answer its questions and make the decisions. **[How to use this bootcamp](#how-to-use-this-bootcamp-the-ai-teaches-you)** shows you how.
+
 **From absolute beginner to AI Worker manager.** Learn to delegate, verify and manage real work with Claude. No coding required · 27 practical steps · PCAO-F and CCAO-F preparation.
 
 **Competence first; the certificate follows.** Many AI courses teach you how to prompt. This bootcamp teaches you to delegate, manage, verify and govern AI-enabled work, and your exam preparation comes from doing that work, not in place of it.
@@ -65,6 +70,42 @@ That is the whole bootcamp in miniature: **hand over a job, then check what come
 4. **People stay responsible** for any decision that matters, and for anything that leaves the company.
 
 Ready for more? Step 00 sets up the tools you will use from Step 01 on.
+
+## How to use this bootcamp: the AI teaches you
+
+**You are not expected to read this repo line by line.** The step pages are written for your AI agent as much as for you. The agent reads them and teaches you, and you learn by talking with it and doing the work.
+
+**Start in four moves:**
+
+1. **Fork** this repo to your own GitHub account.
+2. **Clone** your fork to your computer with GitHub Desktop.
+3. **Open the folder** in Claude (the **Code** tab of Claude Desktop, or a thread in your Claude project) or in OpenCode. Open the whole `learn-ai-at-work` folder, not one step's folder.
+4. **Say `hi`.** That's all. The app needs one message from you to wake the agent, and any words will do. **The agent then starts Step 00 by itself.** You don't have to choose anything or know what to ask.
+
+Next time, open a new session and say `hi` again. The agent finds the step you are on and carries on from there. You can stop at any time, even in the middle of a step: the agent keeps your place in a small file, `LESSON-PROGRESS.md`. Commit it with your work, and your place comes with you to another computer. To go to a step of your choice, type `Teach me step 03`.
+
+| ❌ Not like this | ✅ Like this |
+| --- | --- |
+| Read every page from top to bottom, then try to begin | Open the folder, say `hi`, and let the agent begin |
+| Copy prompts one after another without knowing why | Let the agent explain each piece, ask "why?", and then tell it to go ahead |
+| Get stuck and search through the files | Tell the agent: "Explain that more simply", "Show me an example" or "I'm lost" |
+| Say yes to everything and let the AI do the work | Answer its questions in your own words, and check what it made |
+
+**What it sounds like** (an example, yours will be different):
+
+> **You:** Hi
+>
+> **Agent:** You finished step 02, so today is **step 03**: your first whole job for Copperleaf. Before we start: what would you check first in work that somebody else did for you?
+>
+> **You:** The totals?
+>
+> **Agent:** Good start. Where would you look to find out whether a total is right?
+
+**Your teacher asks the questions.** The agent does not lecture you. It asks, you answer in your own words, and it gives you a hint when you are wrong. From step 05, every step ends with a conversation called **Talk it through with your teacher**, before you commit.
+
+**What stays yours.** You make the decisions, you explain your work in your own words, and you commit and push it in GitHub Desktop. The agent never does these for you. When you need a page of the book, the agent tells you which one: the book is for reading, and the bootcamp is for doing.
+
+**Using ordinary chats on the free route?** A chat can't open your folder. Open the folder in [OpenCode](https://opencode.ai/desktop), which can run on a free model, and let it teach you while you do the jobs in your chats. Or paste a step's page into a chat and type: `Teach me this step, one small piece at a time. Ask me questions and wait for my answers. Don't show me the practice answers.`
 
 ## What you will be able to do
 
@@ -309,36 +350,38 @@ Each step has its own folder and builds on the one before it. Every step is writ
 
 **Start with the [first 15 minutes](#start-here-your-first-15-minutes-with-ai), then Step 00.** Step 00 is your guided setup: you create your accounts, install the apps, make your copy of the bootcamp and your Claude project, then take three short checks. If you pass them all, go straight on to Step 01. If not, each check tells you exactly what to read.
 
-| Step | Folder | What you do | Book | Status |
-| --- | --- | --- | --- | --- |
-| 0 | [`step-00-readiness-check/`](step-00-readiness-check/) | Get set up and check you are ready: accounts, apps, your copy of the bootcamp, and three short checks. Not graded | Claude and ChatGPT 2.0 (setup pages) | 🚧 Written, in testing |
-| 1 | [`step-01-what-ai-actually-is/`](step-01-what-ai-actually-is/) | Find out where AI answers come from, and why one said "90 days" when the policy says 60 | Chapter 0.1 | 🚧 Written, in testing |
-| 2 | [`step-02-markdown/`](step-02-markdown/) | Turn a long policy into one checked Markdown page | Chapter 0.2 | 🚧 Written, in testing |
-| 3 | [`step-03-first-whole-job/`](step-03-first-whole-job/) | Hand over your first whole job: match a week's payments to invoices in one brief | The New Way of Working, Tour of the Apps | 🚧 Written, in testing |
-| 4 | [`step-04-three-deliverables/`](step-04-three-deliverables/) | Turn one job into a sheet, a memo and five slides | Build Something | 🚧 Written, in testing |
-| 5 | [`step-05-behind-the-screen/`](step-05-behind-the-screen/) | Set up a safe place for the work: a project, its limits, a second signature and a scheduled run | Behind the Screen | 🚧 Written, in testing |
-| 6 | [`step-06-second-opinion/`](step-06-second-opinion/) | Let Claude draft and grade a memo for the bank, get a second AI's opinion, and check every figure yourself | Case 1 | 🚧 Written, in testing |
-| 7 | [`step-07-overnight-client-job/`](step-07-overnight-client-job/) | Run a bigger job overnight, then check every statement and reminder in the morning | Case 2 | 🚧 Written, in testing |
-| 8 | [`step-08-shared-worker/`](step-08-shared-worker/) | Share one AI worker in a team safely: who can cause a send, and who approves a skill | Case 3 | 🚧 Written, in testing |
-| 9 | [`step-09-month-end-setup/`](step-09-month-end-setup/) | Build one setup for the month-end report, and run it for October | Case 4 | 🚧 Written, in testing |
-| 10 | [`step-10-the-big-picture/`](step-10-the-big-picture/) | See the big picture: one job done three ways, and a one-page briefing on where AI work is going | The Five Horizons, Preface, How to Use This Book, Roadmaps, The FDE 2027 Master Plan, From Skills to Income | 🚧 Written, in testing |
-| 11 | [`step-11-ai-fluency/`](step-11-ai-fluency/) | Plan a job with the 4Ds before you run it | Chapter 0.3 | 🚧 Written, in testing |
-| 12 | [`step-12-critical-thinking/`](step-12-critical-thinking/) | Write a decision note you can defend, and sit the first practice exam | Chapter 0.4 | 🚧 Written, in testing |
-| 13 | [`step-13-chatbots-to-ai-workers/`](step-13-chatbots-to-ai-workers/) | See which jobs an AI can really take, write five checked briefs and hand one task off | Chapter 1 | 🚧 Written, in testing |
-| 14 | [`step-14-role-contract/`](step-14-role-contract/) | Write the Role Contract, the job description of Copperleaf's Receivables Worker | Chapter 2 | 🚧 Written, in testing |
-| 15 | [`step-15-operating-rhythm/`](step-15-operating-rhythm/) | Run a job in three parts: set it up, let it work, check it | Chapter 3 | 🚧 Written, in testing |
-| 16 | [`step-16-architecture/`](step-16-architecture/) | Draw the worker's parts, and decide what Copperleaf rents and what it must own | Chapter 4 | 🚧 Written, in testing |
-| 17 | [`step-17-four-part-brief/`](step-17-four-part-brief/) | Write the Four-Part Brief for the weekly job | Chapter 5 | 🚧 Written, in testing |
-| 18 | [`step-18-review-contract/`](step-18-review-contract/) | Write the checks before the job runs, then trace every claim | Chapter 6 | 🚧 Written, in testing |
-| 19 | [`step-19-authority-envelope/`](step-19-authority-envelope/) | Set exactly what the worker may do, and stop it acting on a fake email | Chapter 7 | 🚧 Written, in testing |
-| 20 | [`step-20-knowledge-and-state/`](step-20-knowledge-and-state/) | Give the worker one official source of Copperleaf's rules | Chapter 8 | 🚧 Written, in testing |
-| 21 | [`step-21-recurring-work/`](step-21-recurring-work/) | Set up work that runs without you, and decide who still checks it | Chapter 9 | 🚧 Written, in testing |
-| 22 | [`step-22-governance/`](step-22-governance/) | Write the rules for safe and responsible AI use, and a policy for the bank | Chapter 10 | 🚧 Written, in testing |
-| 23 | [`step-23-when-it-goes-wrong/`](step-23-when-it-goes-wrong/) | Find out why a run went wrong from its record, fix it, and stop it happening again; then use the same method on a job from another field | Chapter 11 | 🚧 Written, in testing |
-| 24 | [`step-24-capstone/`](step-24-capstone/) | Capstone: prove one complete delegated job, from brief to checked result | Part II capstone | 🚧 Written, in testing |
-| 25 | [`step-25-know-the-exam/`](step-25-know-the-exam/) | Know the exam: PCAO-F and CCAO-F, the guide's practice tasks in Claude, how the questions think, and a first timed sitting of both sample exams | Appendix C, both sample exams | 🚧 Written, in testing |
-| 26 | [`step-26-revise-weak-domains/`](step-26-revise-weak-domains/) | Revise your weakest domains skill by skill, write practice questions and check their keys, drill the exam's pace, and use Claude's features live | Appendix C, the 21-skill map | 🚧 Written, in testing |
-| 27 | [`step-27-timed-practice/`](step-27-timed-practice/) | Sit the timed sample exam and check it against its readiness gate, sit two CCAO-F 1.1 mocks on unseen questions, then decide which exam to book | PCAO-F sample exam, the CCAO-F 1.1 guide | 🚧 Written, in testing |
+| Step | Folder | What you do | Book | Status | Practice |
+| --- | --- | --- | --- | --- | --- |
+| 0 | [`step-00-readiness-check/`](step-00-readiness-check/) | Get set up and check you are ready: accounts, apps, your copy of the bootcamp, and three short checks. Not graded | Claude and ChatGPT 2.0 (setup pages) | 🚧 Written, in testing |   |
+| 1 | [`step-01-what-ai-actually-is/`](step-01-what-ai-actually-is/) | Find out where AI answers come from, and why one said "90 days" when the policy says 60 | Chapter 0.1 | 🚧 Written, in testing | [Quiz 1](https://panaversity.github.io/learn-ai-at-work/practice/step-01.html) |
+| 2 | [`step-02-markdown/`](step-02-markdown/) | Turn a long policy into one checked Markdown page | Chapter 0.2 | 🚧 Written, in testing | [Quiz 2](https://panaversity.github.io/learn-ai-at-work/practice/step-02.html) |
+| 3 | [`step-03-first-whole-job/`](step-03-first-whole-job/) | Hand over your first whole job: match a week's payments to invoices in one brief | The New Way of Working, Tour of the Apps | 🚧 Written, in testing | [Quiz 3](https://panaversity.github.io/learn-ai-at-work/practice/step-03.html) |
+| 4 | [`step-04-three-deliverables/`](step-04-three-deliverables/) | Turn one job into a sheet, a memo and five slides | Build Something | 🚧 Written, in testing | [Quiz 4](https://panaversity.github.io/learn-ai-at-work/practice/step-04.html) |
+| 5 | [`step-05-behind-the-screen/`](step-05-behind-the-screen/) | Set up a safe place for the work: a project, its limits, a second signature and a scheduled run | Behind the Screen | 🚧 Written, in testing | [Quiz 5](https://panaversity.github.io/learn-ai-at-work/practice/step-05.html) |
+| 6 | [`step-06-second-opinion/`](step-06-second-opinion/) | Let Claude draft and grade a memo for the bank, get a second AI's opinion, and check every figure yourself | Case 1 | 🚧 Written, in testing | [Quiz 6](https://panaversity.github.io/learn-ai-at-work/practice/step-06.html) |
+| 7 | [`step-07-overnight-client-job/`](step-07-overnight-client-job/) | Run a bigger job overnight, then check every statement and reminder in the morning | Case 2 | 🚧 Written, in testing | [Quiz 7](https://panaversity.github.io/learn-ai-at-work/practice/step-07.html) |
+| 8 | [`step-08-shared-worker/`](step-08-shared-worker/) | Share one AI worker in a team safely: who can cause a send, and who approves a skill | Case 3 | 🚧 Written, in testing | [Quiz 8](https://panaversity.github.io/learn-ai-at-work/practice/step-08.html) |
+| 9 | [`step-09-month-end-setup/`](step-09-month-end-setup/) | Build one setup for the month-end report, and run it for October | Case 4 | 🚧 Written, in testing | [Quiz 9](https://panaversity.github.io/learn-ai-at-work/practice/step-09.html) |
+| 10 | [`step-10-the-big-picture/`](step-10-the-big-picture/) | See the big picture: one job done three ways, and a one-page briefing on where AI work is going | The Five Horizons, Preface, How to Use This Book, Roadmaps, The FDE 2027 Master Plan, From Skills to Income | 🚧 Written, in testing | [Quiz 10](https://panaversity.github.io/learn-ai-at-work/practice/step-10.html) |
+| 11 | [`step-11-ai-fluency/`](step-11-ai-fluency/) | Plan a job with the 4Ds before you run it | Chapter 0.3 | 🚧 Written, in testing | [Quiz 11](https://panaversity.github.io/learn-ai-at-work/practice/step-11.html) |
+| 12 | [`step-12-critical-thinking/`](step-12-critical-thinking/) | Write a decision note you can defend, and sit the first practice exam | Chapter 0.4 | 🚧 Written, in testing | [Quiz 12](https://panaversity.github.io/learn-ai-at-work/practice/step-12.html) |
+| 13 | [`step-13-chatbots-to-ai-workers/`](step-13-chatbots-to-ai-workers/) | See which jobs an AI can really take, write five checked briefs and hand one task off | Chapter 1 | 🚧 Written, in testing | [Quiz 13](https://panaversity.github.io/learn-ai-at-work/practice/step-13.html) |
+| 14 | [`step-14-role-contract/`](step-14-role-contract/) | Write the Role Contract, the job description of Copperleaf's Receivables Worker | Chapter 2 | 🚧 Written, in testing | [Quiz 14](https://panaversity.github.io/learn-ai-at-work/practice/step-14.html) |
+| 15 | [`step-15-operating-rhythm/`](step-15-operating-rhythm/) | Run a job in three parts: set it up, let it work, check it | Chapter 3 | 🚧 Written, in testing | [Quiz 15](https://panaversity.github.io/learn-ai-at-work/practice/step-15.html) |
+| 16 | [`step-16-architecture/`](step-16-architecture/) | Draw the worker's parts, and decide what Copperleaf rents and what it must own | Chapter 4 | 🚧 Written, in testing | [Quiz 16](https://panaversity.github.io/learn-ai-at-work/practice/step-16.html) |
+| 17 | [`step-17-four-part-brief/`](step-17-four-part-brief/) | Write the Four-Part Brief for the weekly job | Chapter 5 | 🚧 Written, in testing | [Quiz 17](https://panaversity.github.io/learn-ai-at-work/practice/step-17.html) |
+| 18 | [`step-18-review-contract/`](step-18-review-contract/) | Write the checks before the job runs, then trace every claim | Chapter 6 | 🚧 Written, in testing | [Quiz 18](https://panaversity.github.io/learn-ai-at-work/practice/step-18.html) |
+| 19 | [`step-19-authority-envelope/`](step-19-authority-envelope/) | Set exactly what the worker may do, and stop it acting on a fake email | Chapter 7 | 🚧 Written, in testing | [Quiz 19](https://panaversity.github.io/learn-ai-at-work/practice/step-19.html) |
+| 20 | [`step-20-knowledge-and-state/`](step-20-knowledge-and-state/) | Give the worker one official source of Copperleaf's rules | Chapter 8 | 🚧 Written, in testing | [Quiz 20](https://panaversity.github.io/learn-ai-at-work/practice/step-20.html) |
+| 21 | [`step-21-recurring-work/`](step-21-recurring-work/) | Set up work that runs without you, and decide who still checks it | Chapter 9 | 🚧 Written, in testing | [Quiz 21](https://panaversity.github.io/learn-ai-at-work/practice/step-21.html) |
+| 22 | [`step-22-governance/`](step-22-governance/) | Write the rules for safe and responsible AI use, and a policy for the bank | Chapter 10 | 🚧 Written, in testing | [Quiz 22](https://panaversity.github.io/learn-ai-at-work/practice/step-22.html) |
+| 23 | [`step-23-when-it-goes-wrong/`](step-23-when-it-goes-wrong/) | Find out why a run went wrong from its record, fix it, and stop it happening again; then use the same method on a job from another field | Chapter 11 | 🚧 Written, in testing | [Quiz 23](https://panaversity.github.io/learn-ai-at-work/practice/step-23.html) |
+| 24 | [`step-24-capstone/`](step-24-capstone/) | Capstone: prove one complete delegated job, from brief to checked result | Part II capstone | 🚧 Written, in testing | [Quiz 24](https://panaversity.github.io/learn-ai-at-work/practice/step-24.html) |
+| 25 | [`step-25-know-the-exam/`](step-25-know-the-exam/) | Know the exam: PCAO-F and CCAO-F, the guide's practice tasks in Claude, how the questions think, and a first timed sitting of both sample exams | Appendix C, both sample exams | 🚧 Written, in testing | [Quiz 25](https://panaversity.github.io/learn-ai-at-work/practice/step-25.html) |
+| 26 | [`step-26-revise-weak-domains/`](step-26-revise-weak-domains/) | Revise your weakest domains skill by skill, write practice questions and check their keys, drill the exam's pace, and use Claude's features live | Appendix C, the 21-skill map | 🚧 Written, in testing | [Quiz 26](https://panaversity.github.io/learn-ai-at-work/practice/step-26.html) |
+| 27 | [`step-27-timed-practice/`](step-27-timed-practice/) | Sit the timed sample exam and check it against its readiness gate, sit two CCAO-F 1.1 mocks on unseen questions, then decide which exam to book | PCAO-F sample exam, the CCAO-F 1.1 guide | 🚧 Written, in testing | [Quiz 27](https://panaversity.github.io/learn-ai-at-work/practice/step-27.html) |
+
+The **Practice** column opens each step's practice questions on their own page, where a case stays on the screen beside its questions. Answer them after you finish the step. The two mocks, [Mock A](https://panaversity.github.io/learn-ai-at-work/practice/mock-a.html) and [Mock B](https://panaversity.github.io/learn-ai-at-work/practice/mock-b.html), wait until step 27.
 
 ### Milestones and pacing
 
@@ -411,7 +454,7 @@ Write `Fast track` and your first-round scores at the top of each step's `NOTES.
 
 This bootcamp is hands-on preparation, not a copy of the exam. Use [Appendix C](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/) and Anthropic's official [CCAO-F exam guide, version 1.1](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) (effective 7 December 2026) for the exam itself, and this map to find where you practised each of its six areas, called domains. The **[skill-by-skill map](docs/ccao-f-skills-map.md)** goes further: for each of the guide's 21 skills, the step and instruction where you practise it, the file that proves it, and how it is assessed.
 
-Doing the work and passing a timed exam are two different skills, so the bootcamp trains both. Every step from 1 to 27 ends with **practice questions** written in the CCAO-F 1.1 style (10 to 17 a step, enough to cover what the step teaches, 350 in all, spread across the six domains in about the exam's weights), each with its answer, its exam domain and the book section to read if you miss it. Every step from 1 to 23 except step 10 asks you to do the book's **Check yourself** round on your own and record your score in each domain. Three exam-preparation steps then work through the book's [Appendix C](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/) and its two sample exams. [Step 25](step-25-know-the-exam/) teaches the exams and how their questions think, checks you have done each practice task the guide asks for in Claude, and measures your starting point with the [Basic Concepts sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/basic-sample-exam/) and a first sitting of the [PCAO-F sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/sample-exam/). [Step 26](step-26-revise-weak-domains/) revises your weakest domains skill by skill, with practice questions whose keys you check against the book, a timed pace drill, and a live drill of Claude's features (choosing the right one for a job, and finding which layer of a project changed an answer). [Step 27](step-27-timed-practice/) has you sit the sample exam and check your sittings against its readiness gate (two sittings in a row at 85 percent or better, with no domain under 75 percent). Because those sittings reuse the same questions, it ends with two 70-question mocks built to the CCAO-F 1.1 guide's own domains and weights, on questions you have never seen, before you decide which exam to book.
+Doing the work and passing a timed exam are two different skills, so the bootcamp trains both. Every step from 1 to 27 ends with **practice questions** written in the CCAO-F 1.1 style (10 to 17 a step, enough to cover what the step teaches, 350 in all, spread across the six domains in about the exam's weights), each with its answer, its exam domain and the book section to read if you miss it. About half of them are on shared cases: one longer case, then several questions about it. Every step from 1 to 23 except step 10 asks you to do the book's **Check yourself** round on your own and record your score in each domain. Three exam-preparation steps then work through the book's [Appendix C](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/) and its two sample exams. [Step 25](step-25-know-the-exam/) teaches the exams and how their questions think, checks you have done each practice task the guide asks for in Claude, and measures your starting point with the [Basic Concepts sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/basic-sample-exam/) and a first sitting of the [PCAO-F sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/sample-exam/). [Step 26](step-26-revise-weak-domains/) revises your weakest domains skill by skill, with practice questions whose keys you check against the book, a timed pace drill, and a live drill of Claude's features (choosing the right one for a job, and finding which layer of a project changed an answer). [Step 27](step-27-timed-practice/) has you sit the sample exam and check your sittings against its readiness gate (two sittings in a row at 85 percent or better, with no domain under 75 percent). Because those sittings reuse the same questions, it ends with two 70-question mocks built to the CCAO-F 1.1 guide's own domains and weights, on questions you have never seen, before you decide which exam to book.
 
 | CCAO-F domain | Weight | Main steps | Also in |
 | --- | --- | --- | --- |
@@ -448,11 +491,11 @@ These are four different things. Finishing the bootcamp doesn't give you any cer
 
 ### How each step works
 
-1. **Read first.** Each step starts with a short **Learn first** list of book lessons. Read them before you begin. It ends with the book's **Check yourself** page for that section: do it on your own when you finish the step, record your score in each domain in `NOTES.md` (the checklist asks for it), and go back to any domain where you score low.
-2. **Open your Claude project's main chat** for the step, and read Copperleaf's ask.
-3. **Do the job with Claude**, pasting the step's prompts one at a time. Read what Claude plans before you let it start.
+1. **Open your Claude project's main chat** and type `Start a thread for step 05 and teach me the step there` (with your step's number). In the Code tab or in OpenCode, type `Teach me step 05`. Claude reads the step's page for you, tells you about Copperleaf's ask, and teaches you one piece at a time.
+2. **Read in the book when Claude points you to it.** Each step starts with a short **Learn first** list of book lessons. It ends with the book's **Check yourself** page for that section: do it on your own when you finish the step, record your score in each domain in `NOTES.md` (the checklist asks for it), and go back to any domain where you score low.
+3. **Do the job with Claude**, one prompt of the step at a time. Claude explains each one before it carries it out, or you paste it yourself. Read what Claude plans before you let it start.
 4. **Check the result** before you keep it, using the step's checks.
-5. **Answer the practice questions:** 10 to 17 short work scenarios in the style of the CCAO-F 1.1 exam. Answer each one on your own before you see its answer: the [practice-questions skill](docs/practice-questions.md) shows them one at a time, gives no help until you answer, then explains the answer and takes your questions (or answer them all on paper, then open the answers at the end). Each answer names the book section to read for a miss.
+5. **Answer the practice questions:** 10 to 17 short work scenarios in the style of the CCAO-F 1.1 exam. Answer each one on your own before you see its answer: the [practice-questions skill](docs/practice-questions.md) shows them one at a time, gives no help until you answer, then explains the answer and takes your questions (or answer them without any AI, on [the step's own page](https://panaversity.github.io/learn-ai-at-work/practice/), where a case stays on the screen beside its questions, or on paper). Each answer names the book section to read for a miss.
 6. **Optional: repeat it in ChatGPT** and compare the two. Skip it if you are working only in Claude, as we recommend.
 7. **Keep it:** read the changes in GitHub Desktop, then commit and push them yourself (and tag the end of each milestone). Claude never does this for you.
 

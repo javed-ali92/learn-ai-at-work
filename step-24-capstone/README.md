@@ -1,5 +1,7 @@
 # Step 24: Capstone: A Delegated Job You Can Prove
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 24` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Bring everything together on one real job, the way the book's Part II capstone does. For Copperleaf's receivables work (or a task from your own role, rebuilt with made-up data), you write the Four-Part Brief, answer from your own KSoR, keep the worker inside its Authority Envelope, and write the review contract before you delegate. You run the job in Claude (and, if you like, in ChatGPT), review the result against the contract and trace every claim. Steps 25 to 27 then get you ready for the exam. This is your evidence for the book's portfolio milestone A, Manager.
@@ -172,104 +174,130 @@ These examples are made up and show no Copperleaf figures. Compare your own `aud
 | ⚠️ Weak | "Evidence: Meets (2). Everything was checked carefully." | No evidence to look at, so a grader can't agree |
 | ❌ Failed | "Evidence: Exceeds (3)." while `review.md` marks figures confirmed that were never recomputed | A grader who finds that scores evidence Not yet (1), and one Not yet fails the capstone, because every criterion needs at least Meets |
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play Rosa. Ask me how I know that the result is right, what the worker was not allowed to do and what I would change next time. Don't accept "I checked it" without the evidence. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 24 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all ten on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 24.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 24.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-24.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A consultant wants an auditor to check a delegated job without having watched it. What should she hand over? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Ten questions, written like the exam's: each says how many answers to choose. The first five are on one shared case: read the case, and look for the fact or the constraint that decides each question. The other five stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 24 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all ten on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 24.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 24.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** An audit pack: brief, knowledge, envelope, contract, record, guide
-- **B.** The final output, with a short note on how she produced it and checked it
-- **C.** A screenshot of the chat in which the job was run, with its timestamps
-- **D.** A written account of the job, prepared from her own notes at the time
+#### Case 1: Fuel claims for 140 drivers
 
-**2.** How can a manager prove the review contract was written before the run, not after? *Choose one.*
+> Sohan Carriers in Multan, Pakistan, has 140 truck drivers. They pay for fuel and claim the money back each week. Zoya, the office manager, has set up an AI Worker for this. It compares each receipt with the trip log, marks the claim "pay" or "hold", and drafts a message to each driver on hold. The fuel rules are in five approved files.
+>
+> The worker runs on Tuesday night.
+>
+> Zoya first tested it on three old weeks. A fast, low-cost model read most receipts as well as the strongest one. But in claims over 100,000 rupees, it misread some long bills at every effort level. The strongest read them all. This first live week ran on the fast one: 131 claims are marked "pay" and 9 "hold".
+>
+> **Constraints**
+>
+> 1. Bilal, the finance manager, owns the fuel rules and the worker's limits. The worker may only read and draft.
+> 2. Bilal signs the list on Wednesday at noon, and the bank pays at once. Money paid by mistake can't be taken back. A claim on hold can still be paid the next day.
+> 3. From next Monday, and until further notice, the company pays up to 290 rupees a litre, in every claim that is paid from that day on.
 
-- **A.** By the date written at the top of the review contract file
-- **B.** By a note from the manager stating the order she worked in
-- **C.** By asking the worker which file it was given first
-- **D.** By the order of the commits in its version history
+**1.** On Wednesday morning, Zoya has 40 minutes for a closer look at single claims. The totals are already checked. Where should those minutes go? *Choose one.*
 
-**3.** A firm wants its worker to run the same on another vendor's app. What makes that possible? *Choose one.*
+- **A.** Into every tenth claim on the list, whatever its mark
+- **B.** Into the nine draft messages, as the drivers will read them
+- **C.** Into the largest claims marked "pay", against the receipts
+- **D.** Into the nine claims on hold, each against the fuel rules
 
-- **A.** Using the same model on both apps, set to the same effort
-- **B.** Exporting the full chat history and loading it into the new app
-- **C.** Keeping the brief, knowledge, envelope and checks in owned files
-- **D.** Turn memory on in the new app and review it so it records old habits
+**2.** Each week, Zoya copies the word "pay" or "hold" from the list into the claims sheet. A colleague suggests that the worker fill that column itself, as a wrong word is easy to correct. What should Zoya do? *Choose one.*
 
-**4.** In a capstone run, which order of work is right? *Choose one.*
+- **A.** Allow it from next week on, and note the date and the reason
+- **B.** Turn it down, as only a person may change a company sheet
+- **C.** Take the idea to Bilal, with the results of the four weeks
+- **D.** Try it next Tuesday, and check each word the next morning
 
-- **A.** Run first to see what is possible, then write the brief and checks
-- **B.** Brief, knowledge, envelope and checks first; then run; then review
-- **C.** Brief first, then the run, then review and write the checks to match
-- **D.** Run and review together, writing the brief as the work goes along
+**3.** One of the five files still gives the old price limit. Where should the new limit go? *Choose one.*
 
-**5.** For a capstone job, a learner writes the brief after running the worker, to match what it did. What's wrong? *Choose one.*
+- **A.** Into next Tuesday's brief, next to the date of the run
+- **B.** Into that file, once Bilal has approved the new text
+- **C.** Into the skill that holds the steps for checking a claim
+- **D.** Into the standing instructions, so that each run loads it
 
-- **A.** The brief must come first, so the result is judged against it
-- **B.** Nothing, as long as the brief describes the result accurately
-- **C.** The worker should have written the brief: it knows the job
-- **D.** A colleague should have written the brief, not the learner
+**4.** Next Tuesday's run will also read receipts for fuel that drivers bought before Monday. What should the brief say about these receipts? *Choose one.*
 
-**6.** A capstone job has three parts: collect data, calculate totals, and draft a letter. Which approach fits best? *Choose one.*
+- **A.** "Check them against the new limit, like all the others."
+- **B.** "Work out both amounts, and show the difference to me."
+- **C.** "Mark them as hold, and put them on a list for Bilal to decide."
+- **D.** "Check them against the limit that held on the day of purchase."
 
-- **A.** One detailed prompt for all three parts, with a review at the end
-- **B.** Draft the letter first, then fill in the totals once known
-- **C.** Let the letter estimate the totals, to save a separate step
-- **D.** Three steps, each with its own input, output and check
+**5.** "This is about money," says a colleague. "Use the strongest model for the receipts." What is Zoya's best answer? *Choose one.*
 
-**7.** A job needs exact sums over 2,000 rows. Which capability fits best? *Choose one.*
+- **A.** "No, but we'll set the fast one to its highest effort, to be on the safe side."
+- **B.** "No, the fast one is enough. Reading a receipt is simple work for it."
+- **C.** "Yes, but only for the largest claims. The fast one does the rest."
+- **D.** "Yes, for all of them. A wrong payment can't be taken back."
 
-- **A.** Code execution or a spreadsheet, so the sums are computed
-- **B.** A capable model at high effort, adding up in the chat
-- **C.** A web search for a calculator that handles large lists
-- **D.** Project knowledge holding the rows, so the model reads them
+#### Single questions
 
-**8.** A learner rebuilds a capstone from their own job. Which data is acceptable? *Choose one.*
+**6.** A buyer's brief for comparing cleaning firms lists 20 steps. The company's buying rules demand two of them. Claude follows every step, but misses that two of the firms belong to the same owner, as no step asked for this. How should the buyer change the brief? *Choose one.*
 
-- **A.** Real client data with every name changed
-- **B.** A colleague's spreadsheet, with their permission
-- **C.** Data made up from scratch for the exercise
-- **D.** Last year's real figures, with totals rounded
+- **A.** Describe the finished result, and leave out all of the 20 steps
+- **B.** Keep the 20 steps, and add one about the owners
+- **C.** Describe the finished result, and keep the two required steps
+- **D.** Keep the 20 steps, and give a reason for each one
 
-**9.** Which TWO belong in the capstone's audit pack? *Choose two.*
+**7.** An AI Worker prepared a cost report. In six months, an auditor will ask if the company checked it properly. Which two records will help the auditor most? *Choose two.*
 
-- **A.** Links to the brief, knowledge, envelope and contract
-- **B.** The worker's own grade of its finished work
-- **C.** Who signs the result before it is used
-- **D.** A note from the learner that the output looked right
+- **A.** The worker's own summary of the checks that it made
+- **B.** The list of checks, with proof that it was saved before the run
+- **C.** The full chat of the run, with every message and its time
+- **D.** The review notes, with the source and the checker of each figure
 
-**10.** The capstone worker hits a step needing a quick search and a long careful report. Which model choice fits best? *Choose one.*
+**8.** A museum's board will decide on free entry for teachers. It wants to know which other museums offer this, and what came of it. Nobody on the team has a source yet, and each claim must be easy to check. How should the team use Claude? *Choose one.*
 
-- **A.** The fastest model for both steps, so the job finishes sooner
-- **B.** The most capable model for the quick search: it comes first
-- **C.** Whichever model is the app's default, to keep the setup simple
-- **D.** A capable model for the report, a lighter one for a separate search
+- **A.** Set up a project with the museum's own visitor files in it
+- **B.** Ask the most capable model, and let it think for longer
+- **C.** Start a research task that reads many sources and cites them
+- **D.** Ask for a quick web search, and use the first good page that it finds
+
+**9.** A tax adviser's Claude project answers from twelve approved rule files. One file says, "Review by 1 December." It is now 10 December, and nobody has looked at the file. No change of the rule is known. What should happen? *Choose one.*
+
+- **A.** The file's owner reads it today, and confirms or changes it
+- **B.** Claude compares it with the law on the web, and then updates it
+- **C.** The file stays as it is until somebody hears of a change
+- **D.** The file is deleted, because its review date has passed
+
+**10.** A bookkeeper wants to show an AI job on a public page, to find new work. The job sorts the late invoices of 25 real clients. Which files may go on the page? *Choose one.*
+
+- **A.** The real files, with no names and with every amount rounded
+- **B.** The real files, on a page that opens only with a password
+- **C.** New files with invented clients, dates and amounts
+- **D.** The real files, with a code in the place of each client's name
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all ten</summary>
 
-**1. A.** An audit pack (the brief, knowledge, envelope, review contract, run record and a one-page guide) lets someone who wasn't there check from brief to result. The output alone (B), a screenshot (C) or an account (D) can't be checked step by step. *Domain 2: Output Evaluation and Quality Control. Read:* [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone)
+**1. C.** A wrong "pay" can't be taken back, and a wrong "hold" costs one day (constraint 2). This week's run used the fast model, and the test showed that it misreads some of the largest claims. So the short time goes there first. (A) is a fair way to learn how often the worker is wrong. It gives small claims and holds as much time as the large payments. (B) helps the drivers, but a message can wait until the afternoon. The payment leaves at noon. (D) is right when a wrong hold does the most harm. Here a held claim can be paid the next day. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
 
-**2. D.** The commit history proves the order of work. A typed date (A) and a note (B) can be written later, and the worker (C) isn't a record. *Domain 2: Output Evaluation and Quality Control. Read:* [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone)
+**2. C.** Writing into the sheet is more than reading and drafting, and only Bilal can widen the limits (constraint 1). The colleague's reason is good, so Bilal should hear it with the evidence. (A) is how the owner of the limits would do it. Zoya isn't the owner. (B) goes too far. A step that is easy to undo may be given to the worker, once there is good evidence. (D) is a careful trial, but even a trial goes past "read and draft", and nobody with that right has agreed to it. *Domain 4: Workflow Design and Integration. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
 
-**3. C.** Portability comes from owned files that any runtime can read. The model (A) is rented, and chat history (B) and memory, even reviewed (D), aren't a definition of the work. *Domain 5: Configuration and Knowledge Management. Read:* [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone)
+**3. B.** The new limit is a lasting rule (constraint 3), and the rules live in the approved files. One changed file, approved by its owner, keeps the rule in one place. (A) is the place for a detail of one run. This limit stays, so somebody would have to repeat it every week. (C) puts a number into the steps. The skill should point to the file, so that the rule isn't kept twice. (D) would reach every run, but the old limit would still stand in the file. Then two sources disagree. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
-**4. B.** Set up first, then run, then review against the agreed checks. Writing the brief or checks after the run starts (A, C, D) lets them fit the result. *Domain 4: Workflow Design and Integration. Read:* [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone)
+**4. A.** The new limit holds for every claim that is paid from Monday on, whenever the fuel was bought (constraint 3). The brief must say so, because Claude could just as well go by the date on the receipt. (B) gives Zoya more to read before noon, though only one of the two amounts counts. (C) asks Bilal for a decision that is already made, and these drivers would wait for their money. (D) is the usual way when a price changes. Here the company goes by the day of payment. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
-**5. A.** The order is the evidence: a brief written after the run is fitted to it. An accurate description (B) isn't a brief, and the worker (C) or a colleague (D) doesn't fix the order. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**5. C.** The test showed a difference only on the long bills of the largest claims. There the stronger model is worth its price, and on the other receipts it brings nothing more. (A) is a good first step when a model reasons badly. Here the test tried every effort level, and the mistakes stayed. (B) would be right if the test had shown no difference. On the largest claims it did. (D) pays more for every receipt, though the fast model read the usual ones just as well. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
-**6. D.** Decomposing gives each part a check. One prompt with a final review (A) mixes them, drafting first (B) is out of order, and estimating (C) invents figures. *Domain 1: Task Definition and Prompting. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
+**6. C.** A long list of steps limits Claude to what the buyer has thought of. A clear result leaves room to notice other things, and the two required steps are rules, so they stay. (A) is right when no rule asks for a certain way of working. Here two steps are required. (B) cures this one miss. The next surprise will again be something that no step asks for. (D) helps Claude to understand the steps. It would still do only these 20 things. *Domain 1: Task Definition and Prompting. Read:* [5.1 The Four-Part Brief, "Outcome: what done looks like"](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/#outcome-what-done-looks-like)
 
-**7. A.** Exact arithmetic should be computed, not predicted (B). A web search (C) is the wrong tool, and project knowledge (D) lets the model read the rows, not add them up. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
+**7. B, D.** The auditor must see what the company wanted to check, and what a person then did check. The first record shows that the list wasn't fitted to the result, and the second leads from each figure to its source. (A) is the worker's word about its own work. It can point to a problem, but it isn't an independent check. (C) shows how the report was made. It doesn't show that a person compared the figures with the sources. *Domain 2: Output Evaluation and Quality Control. Read:* [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone)
 
-**8. C.** Only made-up data is safe here. Renaming (A), a colleague's file (B) and rounded real figures (D) still expose real people and businesses. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
+**8. C.** The question needs many sources, and the board must be able to check each claim. A research task looks for the sources and links every claim to one of them. (A) is good for questions about this museum's visitors. Its files say nothing about the others. (B) helps with hard reasoning, but thinking longer brings no source for a claim about other museums. (D) suits one quick fact. One page can't show what many museums have learned. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model, "Tell close choices apart"](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/#tell-close-choices-apart)
 
-**9. A, C.** An auditor needs the files and the signer. The worker's grade (B) and a note that it looked right (D) are not evidence. *Domain 5: Configuration and Knowledge Management. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
+**9. A.** A review date asks the owner for a new decision. The owner can keep the rule, change it or retire it, and the answers then rest on a rule that somebody stands behind. (B) can help the owner to prepare. But Claude can't approve a rule that customers will rely on. (C) trusts that news will arrive by itself. The date was set because it may not. (D) may remove a rule that is still right, and customers' questions about it would then get no answer. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record, "Change once, refresh every copy"](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/#monday-november-9-change-once-refresh-every-copy)
 
-**10. D.** Match the model to each job. The fastest model (A) under-powers the report, the strongest on the search (B) is wasted, and the default (C) isn't a choice. *Domain 3: Capability, Model, and Context Selection. Read:* [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
+**10. C.** Dates, amounts and other details can point to a real client even without a name. Invented files show the same skill and give nobody away. (A) is better than the raw file, yet dates and unusual invoices are still real. (B) limits who sees the files, but strangers with the password would still read the clients' real data. (D) is useful inside the firm for some work. A code hides the name, but the other details can still point to the client. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
 
 </details>
 

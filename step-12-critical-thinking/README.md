@@ -1,5 +1,7 @@
 # Step 12: Critical Thinking and Judgment
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 12` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Practise the judgment that stays yours when AI writes the first draft. Harbourline Hotels Group has invoices more than 70 days overdue and asks Copperleaf to keep delivering. With the AI's help, you write Rosa and Amira a decision note: the recommendation, its evidence and assumptions, the traps you checked for, what would change the answer, and who decides. This step ends the milestone that PCAO-F's first exam tests, so you also sit the book's Basic Concepts sample exam.
@@ -207,131 +209,170 @@ A defensible note recommends the hold now, with a route to lift it once a writte
 
 </details>
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play Harbourline's manager and push me to keep delivering. Then ask me which part of my note is evidence, which part is an assumption and what would change my mind. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 12 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all thirteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 12.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 12.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-12.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** Claude recommends switching suppliers because "Supplier B is 15% cheaper." Before acting, what should the buyer ask first? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen questions, written like the exam's: each says how many answers to choose. The first seven are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other six stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 12 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all thirteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 12.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 12.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** Whether a second model, asked separately, reaches the same 15% figure
-- **B.** What is claimed, its basis, its assumptions, what would change it
-- **C.** How confident Claude is in the 15%, on a scale from one to ten
-- **D.** Which supplier the team's analysis recommended this time last year
+#### Case 1: A cheaper courier
 
-**2.** An analyst only looked at the reviews that supported Claude's conclusion and skipped the ones that didn't. Which reasoning trap is this? *Choose one.*
+> Lindiwe runs operations for nine pharmacies in Durban. A courier brings medicine to patients at home, for 62 rand a parcel of any weight. There were 41,000 parcels last year, and the number hardly changes from year to year.
+>
+> Another courier, Umoya, has sent a signed offer that is good for a year: 45 rand up to 2 kg, and 57 rand above that. Lindiwe gave Claude the offer and the file of last year's deliveries, which has dates and addresses. Claude's memo says: "Half of the parcels weigh under 2 kg. Switch to Umoya, and save about 450,000 rand a year."
+>
+> One parcel in ten is insulin, which must stay cold. The offer promises a fridge in every van. Lindiwe has read a health inspector's report from this month: all of Umoya's vans have a fridge, and each one kept the right temperature. The offer says nothing about how fast Umoya delivers.
+>
+> **Constraints**
+>
+> 1. The owner, Pieter, chooses the suppliers. Lindiwe prepares a one-page note.
+> 2. The present contract goes on for another year unless Pieter ends it by 30 April. Today is 22 April.
+> 3. Insulin must reach the patient within four hours.
 
-- **A.** Trusting a source's confident tone
-- **B.** Anchoring on the first number seen
-- **C.** Seeing only agreeing evidence
-- **D.** Taking a small sample as the whole
+**1.** Lindiwe has one hour to test the saving of 450,000 rand. Where does that hour help most? *Choose one.*
 
-**3.** A manager accepts Claude's recommendation to deny a customer's credit extension without checking it, because "the AI knows best." What has gone wrong? *Choose one.*
+- **A.** In counting the parcels of this year's first months
+- **B.** In weighing a day's parcels at one of the pharmacies
+- **C.** In adding up last year's bills from the present courier
+- **D.** In asking Umoya how long it will keep to its prices
 
-- **A.** Surrender: she handed over the judgment, not just the work
-- **B.** Delegation: she handed over the work, which is the point of AI
-- **C.** Automation: she let a described task run without a person in it
-- **D.** Augmentation: she worked with Claude, then took its view as final
+**2.** Umoya hasn't answered Lindiwe's question about speed yet. What should the note ask Pieter to decide today? *Choose one.*
 
-**4.** Claude's analysis says average order value rose 8%. What is the best way to check the figure? *Choose one.*
+- **A.** To switch if Umoya promises the four hours before 30 April
+- **B.** To stay for one more year, as the speed isn't known
+- **C.** To wait with the choice until Umoya's answer on speed is there
+- **D.** To switch now, and to ask Umoya for the four hours later
 
-- **A.** Ask a fresh chat to check the figure again
-- **B.** Recompute it from the data file, with code or by hand
-- **C.** Ask Claude to explain step by step how it arrived at the 8% figure
-- **D.** Accept it if it is close to what the sales team expected this quarter
+**3.** Pieter reads the draft and asks, "Can Umoya keep the insulin cold?" Which answer belongs in the note today? *Choose one.*
 
-**5.** Claude's analysis assumes all customers pay within 30 days. The decision depends on it. What should the decision note do? *Choose one.*
+- **A.** "Not known yet. We have asked Umoya, and wait for the answer."
+- **B.** "Very likely. A courier for pharmacies needs vans with a fridge."
+- **C.** "Yes. The offer says so, and the inspector's report confirms it."
+- **D.** "Only in part. First we should send some test parcels in summer."
 
-- **A.** Drop the recommendation: it rests on an unproven assumption
-- **B.** Keep the assumption out, so the note's recommendation stays clear
-- **C.** Ask Claude to redo the analysis without making any assumptions
-- **D.** State the assumption plainly, and what would change the decision
+#### Case 2: Three fairs a year
 
-**6.** A team asks a second AI to check the first AI's market estimate. Both agree. What have they learned? *Choose one.*
+> Somchai plans craft fairs for an event company in Chiang Mai. They take place in February, May and November. Last November, visitors rose from 4,000 to 5,200. It was the first fair with large street posters, and the first with free entry. On the same weekend, the company's small fair in Lamphun also had free entry for the first time, but no posters. Its visitors stayed at 2,000. Machines at the gates count them.
+>
+> Somchai typed, "Confirm that the posters worked." Claude's memo says: "The posters brought 1,200 more visitors. Use them for every fair. Rent the larger hall too, as the fairs will go on growing."
+>
+> Posters for the fair on 14 February cost 9,000 baht, and the printer needs the order this week. The larger hall costs 400,000 baht a year. The contract runs for three years, and can't be ended early. The hall's owner wants an answer by 31 January. The sellers' rents must pay for the hall. In November all 80 stalls were taken, and nobody has asked who else wants one.
+>
+> **Constraints**
+>
+> 1. Today is 12 January. From February on, entry costs 40 baht again.
+> 2. Somchai decides on sums up to 20,000 baht. Malee, the owner, decides on anything larger.
 
-- **A.** Only that two models agree; check the estimate against real data
-- **B.** That the estimate is right: two independent models agree
-- **C.** That the estimate is probably right within a reasonable margin
-- **D.** Nothing useful; a second AI check is a waste of time and money
+**4.** Which sentence about November can Somchai defend best? *Choose one.*
 
-**7.** Which TWO are parts of the checkpoint before acting on an output? *Choose two.*
+- **A.** "Posters and free entry each brought 600 more visitors."
+- **B.** "Visitors rose by 30 percent, and the posters explain it best."
+- **C.** "Visitors rose by 30 percent, and nobody can say why yet."
+- **D.** "Visitors rose by 30 percent, and free entry explains it best."
 
-- **A.** How many sources the output cites
-- **B.** What is assumed, and what would change it
-- **C.** How confident the output sounds overall
-- **D.** What exactly is claimed, and what it rests on
+**5.** What should Somchai do about posters for the February fair? *Choose one.*
 
-**8.** A manager trusts an output because it is written fluently and confidently. Which trap is this? *Choose one.*
+- **A.** Ask Malee to decide, with a note on both views
+- **B.** Leave them out until the cause of the rise is certain
+- **C.** Order them now, and see what the gate counts then
+- **D.** Order for all three fairs, to save work
 
-- **A.** Seeing only the evidence that agrees
-- **B.** Trusting a confident tone
-- **C.** Treating agreement as proof
-- **D.** Anchoring on the first answer
+**6.** What should Somchai recommend to Malee about the larger hall? *Choose one.*
 
-**9.** Why does judgment become more important, not less, when AI does more of the work? *Choose one.*
+- **A.** Sign the contract, as the posters have brought more people
+- **B.** Sign the contract, and give the hall back if visitors stay away
+- **C.** Wait for the February count, and give the answer then
+- **D.** Refuse the offer, as one good fair proves too little
 
-- **A.** Because AI makes more mistakes on larger tasks
-- **B.** Because AI needs a person to rewrite its drafts before use
-- **C.** Because someone must decide what to trust, check and do
-- **D.** Because regulators require a human to read every AI output
+**7.** Claude's advice on the hall rests on things that it doesn't say. Which of them most needs a test? *Choose one.*
 
-**10.** Claude recommends Option A. Which item must a one-page decision note include? *Choose one.*
+- **A.** That the posters can be printed before February
+- **B.** That the visitors in November were counted well
+- **C.** That as many people come when they have to pay
+- **D.** That there are enough sellers for a larger hall
 
-- **A.** Who decides, the options, the evidence, the assumptions
-- **B.** Claude's confidence score, and the model version on record
-- **C.** The full analysis, so readers can follow every step of it
-- **D.** The recommendation and a summary of why Claude made it
+#### Single questions
 
-**11.** An AI memo says "Paying suppliers 20 days early costs us nothing," but the treasury note says early payments will draw on a credit line at 9%. What is the claim's evidence status? *Choose one.*
+**8.** Claude backs a claim about the market with a link to an industry report. The claim goes into a bid that is sent tomorrow. What should the analyst do with it first? *Choose one.*
 
-- **A.** Supported: the memo states it plainly and cites the payment schedule
-- **B.** Not supported: no evidence has been given yet
-- **C.** Contradicted: the evidence says otherwise, so don't use it as is
-- **D.** Uncertain: the evidence can't decide it, so name the check that would
+- **A.** Check that the link leads to a well-known research firm
+- **B.** Open the report, and find the claim and its date there
+- **C.** Ask Claude to quote the sentence that supports the claim
+- **D.** Look for a second report that makes the same claim
 
-**12.** Claude backs a market claim with a citation to an industry report. What should the analyst do before relying on it? *Choose one.*
+**9.** The manager of a hospital kitchen likes a new supplier, and wants an honest view from Claude before the choice. Which request helps most? *Choose one.*
 
-- **A.** Nothing more: a citation shows the report exists and makes the claim reliable
-- **B.** Ask Claude to quote the exact sentence from the report that supports the claim
-- **C.** Check the link's domain belongs to a known research firm
-- **D.** Open the report, check it says this, and check the date it was true for
+- **A.** "Give me the ten strongest reasons to change to the new supplier."
+- **B.** "Confirm that the new supplier is cheaper, and show the full proof for this."
+- **C.** "Compare both suppliers on price and delivery, and say what is unknown."
+- **D.** "I think the new supplier is better. Be honest, am I right about it?"
 
-**13.** A manager asks Claude to "confirm that the new supplier is cheaper." Claude agrees. What is the main problem? *Choose one.*
+**10.** Claude writes that the average order rose by 8 percent this year. The figure will stand in the yearly report. The manager has the file with all orders. What is the best check? *Choose one.*
 
-- **A.** The request was too short for Claude to understand which supplier was meant
-- **B.** The question assumes the answer, and models tend to agree with the asker
-- **C.** Claude can't compare prices unless both price lists are in a spreadsheet
-- **D.** The manager should have asked a second AI to confirm the same thing again
+- **A.** Have code work it out from the file, and check some of its rows
+- **B.** Ask Claude to explain in clear steps how it came to the 8 percent
+- **C.** Ask another AI whether 8 percent is normal for a company like this
+- **D.** Ask the sales team whether 8 percent fits with what they have seen
+
+**11.** A credit manager follows Claude's advice on 40 requests a day, and it has mostly been right. A customer asks why their request was refused, and the manager can't say. What should change first? *Choose one.*
+
+- **A.** The manager works through all of the 40 requests again without using AI
+- **B.** A second AI looks at each refusal, and the manager follows both of them
+- **C.** The customer gets Claude's reasons, which are saved with each request
+- **D.** The manager writes their own reason for each refusal before it goes out
+
+**12.** A new contract pays off only if customers pay within 30 days. Nobody has checked whether they do. The director decides tomorrow from a one-page note. Which two things belong on the page? *Choose two.*
+
+- **A.** The 30 days, marked as an assumption nobody has checked
+- **B.** A clear yes, with the open point kept for a talk after the decision
+- **C.** The whole talk with Claude, so that every step can be followed
+- **D.** What the contract earns if the customers pay later than that
+
+**13.** A planner asks two AI apps how many people will use a new bus line. One says 1,200 a day, and the other says 1,250. Both had the same report from 2019. What should the planner do next? *Choose one.*
+
+- **A.** Check the 2019 number against a new count on the lines nearby
+- **B.** Use the higher figure, so that the buses are never too small
+- **C.** Ask a third AI app, and use the figure that most of them support
+- **D.** Use 1,225, as the middle of two close figures is the safest one
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all thirteen</summary>
 
-**1. B.** The checkpoint's four questions separate claim, evidence and assumptions. Agreement (A) and confidence (C) aren't evidence, and a past recommendation (D) doesn't test this claim. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.2 The checkpoint](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/the-checkpoint/)
+**1. B.** The saving rests on the claim that half of the parcels are under 2 kg, and neither file holds a weight. So this is an assumption, and only real parcels can test it. (A) is right when the number of parcels may have changed. Here it hardly changes from year to year. (C) would show what the courier really cost, but the price is the same for every parcel. (D) matters for a loose quote. This offer is signed, and is good for a year. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.3 Claims, evidence and assumptions](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/claims-evidence-assumptions/)
 
-**2. C.** Looking only at the evidence that agrees is confirmation bias. The analyst didn't rely on a source's tone (A), a first number (B) or a small sample (D); she skipped the reviews that disagreed. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.4 Reasoning traps, and using AI to check AI](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/reasoning-traps/)
+**2. A.** The date is close (constraint 2), and one missing fact decides the matter (constraint 3). A condition with a date lets Pieter act in time, whatever the answer is. (B) gives up the saving for a year, while one answer within eight days could settle the question. (C) is right when a later choice costs nothing. Here the contract runs on for a year if nobody acts by 30 April. (D) puts patients at risk if Umoya can't do it. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.5 Deciding, and explaining why](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/deciding-and-explaining-why/)
 
-**3. A.** Delegating work is fine; surrendering the judgment is not, and a person still decides and owns the decision. B calls it ordinary delegation, and C and D name ways of working, not what went wrong. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.4.6 Delegate the work, keep the judgment](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/delegate-not-surrender/)
+**3. C.** The offer promises a fridge in every van, and an inspector has found that each fridge works. The claim has evidence, so the note can say yes and name both sources. (A) is right for the speed, on which the offer is silent. For the cold, the evidence is already there. (B) comes to nearly the same answer by a guess, though Lindiwe has real evidence. (D) sounds careful, but it calls a supported claim doubtful, and Pieter must act by 30 April. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.3 Claims, evidence and assumptions](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/claims-evidence-assumptions/)
 
-**4. B.** Recompute from the source with tools. A fresh chat's check (A) is another guess, an explanation (C) isn't a check, and matching expectations (D) is a trap. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.7 Check an answer with your app's tools](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/both-ai-vendors/)
+**4. B.** Two things changed in Chiang Mai, but in Lamphun only the entry changed, and the visitors stayed at 2,000. So the posters are the better explanation. "Best" also says that one fair is no final proof. (A) splits the rise into two equal parts that nobody has measured. (C) is right when two changes come together and nothing separates them. Here the fair in Lamphun does. (D) sounds likely to many people, but free entry alone brought nobody new in Lamphun. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.4 Reasoning traps, and using AI to check AI](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/reasoning-traps/)
 
-**5. D.** A decision note shows its assumptions and what would change it. Dropping the recommendation (A) goes too far, hiding the assumption (B) misleads, and analysis without assumptions (C) isn't possible. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.5 Deciding, and explaining why](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/deciding-and-explaining-why/)
+**5. C.** The sum is small and within Somchai's limit (constraint 2), and November speaks for the posters. A fair with posters and paid entry will show more. (A) is right for a sum above 20,000 baht. This one is 9,000. (B) sounds careful, but without posters the February fair can't show whether they work. (D) costs 27,000 baht, which is above Somchai's limit, and spends it before the next count is in. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.5 Deciding, and explaining why](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/deciding-and-explaining-why/)
 
-**6. A.** AI checking AI can surface problems, but agreement isn't evidence. B and C treat agreement as proof, and D throws away a useful check. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.4 Reasoning traps, and using AI to check AI](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/reasoning-traps/)
+**6. D.** The contract would tie the company to 1.2 million baht, after one good fair. The owner wants the answer before the next fair opens, so more evidence can't come in time. (A) rests a choice for three years on one count. That is enough for posters at 9,000 baht, not for this. (B) isn't possible. The contract can't be ended early. (C) is the best way when the offer stays open. This one ends on 31 January, two weeks before the fair. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.5 Deciding, and explaining why](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/deciding-and-explaining-why/)
 
-**7. B, D.** The checkpoint asks about claim, evidence, assumptions and what would change it. A count of sources (A) and tone (C) aren't part of it. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.2 The checkpoint](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/the-checkpoint/)
+**7. D.** The sellers' rents must pay for the hall, and nobody has asked if more sellers want a stall. If they don't, the hall loses money even with more visitors. (A) matters for one fair. The hall is a choice for three years. (B) matters for every number here. Machines count at the gates, so there is little doubt. (C) matters too, as entry costs 40 baht again. But in Lamphun free entry brought nobody new, so paying is less likely to keep people away. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.3 Claims, evidence and assumptions](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/claims-evidence-assumptions/)
 
-**8. B.** Fluent, confident writing is not evidence, and trusting it is a named trap. The manager didn't filter evidence (A), compare answers (C) or anchor on a number (D). *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.4 Reasoning traps, and using AI to check AI](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/reasoning-traps/)
+**8. B.** A link makes two claims: that the report exists, and that it says this. Opening it tests both, and shows whether the figure is still current. (A) shows who published the report, but not what it says. (C) asks the source of the possible mistake to check itself, and a quote can be invented too. (D) is a good second step for an important claim. It doesn't show whether this link supports it. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.3 Claims, evidence and assumptions](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/claims-evidence-assumptions/)
 
-**9. C.** When production is delegated, judgment is the job: deciding what to trust, what to check and what to do stays human. The others give reasons the book doesn't. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.4.1 Why judgment is the job](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/why-judgment-is-the-job/)
+**9. C.** It asks for the comparison without showing which answer the manager hopes for. It also leaves room for "we don't know". (A) is useful beside the ten reasons against. Alone, it shows one side. (B) asks for a yes, and AI models tend to agree with the person who asks. (D) asks for honesty, but shows the wish first, and that can pull the answer towards it. *Domain 1: Task Definition and Prompting. Read:* [0.4.3 Claims, evidence and assumptions](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/claims-evidence-assumptions/)
 
-**10. A.** A decision note lays out who decides, the options, the evidence and the assumptions. Confidence (B) isn't evidence, the full analysis (C) isn't a one-page note, and Claude's reasons (D) leave out the other options and who decides. *Domain 1: Task Definition and Prompting. Read:* [0.4.5 Deciding, and explaining why](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/deciding-and-explaining-why/)
+**10. A.** The orders are in the file, so the figure can be worked out again from its source. The rows show whether the right orders were used. (B) shows how the figure may have been made, but each step can still be wrong. (C) tells something about other companies, and nothing about these orders. (D) can bring a doubt to light. A figure that fits what people expect can still be wrong. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.7 Check an answer with your app's tools](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/both-ai-vendors/)
 
-**11. C.** When the evidence says something different, the claim is contradicted: say what the evidence shows instead. Stating it plainly (A) isn't support, and here evidence exists (B) and it decides the question (D). *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.3 Claims, evidence and assumptions](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/claims-evidence-assumptions/)
+**11. D.** The manager answers for a refusal, so they must be able to explain it. Writing the reason makes them look at the case where a mistake hurts the customer. (A) gives the judgment back, but it also gives up all the help. The work can stay with the AI, if the decision doesn't. (B) may find some mistakes. Still no person has judged the refusal. (C) tells the customer something, but the manager still hasn't judged whether it is right. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.4.6 Delegate the work, keep the judgment](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/delegate-not-surrender/)
 
-**12. D.** A citation makes two claims, that the source exists and that it says this, so open it and check both, and its date. A (trusting it), B (asking the AI again) and C (judging by the domain) skip opening the source. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.3 Claims, evidence and assumptions](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/claims-evidence-assumptions/)
+**12. A, D.** The director must see what the advice rests on, and what happens if that isn't true. Then they can decide knowing the risk. (B) is easy to read, but the director learns about the weak point too late. (C) is far too long for one page. It can go into extra pages for a reader who wants it. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.5 Deciding, and explaining why](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/deciding-and-explaining-why/)
 
-**13. B.** Assumptions hide in questions too: "confirm" invites agreement (sycophancy), so ask neutrally and check the figures. Length (A) and file format (C) aren't the issue, and a second AI asked to confirm (D) inherits the same framing. *Domain 1: Task Definition and Prompting. Read:* [0.4.3 Claims, evidence and assumptions](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/claims-evidence-assumptions/)
+**13. A.** Both answers rest on the same old report, so they can share its mistake. Only a new count shows whether the number still holds. (B) can be wise for the size of a bus. It doesn't show how many people will come. (C) adds one more reader of the same report, and no new fact. (D) makes one figure out of two, but both come from the same old source. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.4 Reasoning traps, and using AI to check AI](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/reasoning-traps/)
 
 </details>
 

@@ -1,5 +1,7 @@
 # Step 02: Markdown: One Page, Checked
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 02` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Learn the simple language AI reads and writes. You turn Copperleaf's credit policy into one Markdown page, prove it matches the policy, and teach your Worker to write every summary that way.
@@ -193,102 +195,135 @@ The usual mistakes are dropping "or 10 percent over the limit", quoting an Appen
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 02 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all ten on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 02.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 02.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-02.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** Claude turns a 12-page HR policy into a one-page Markdown summary of the leave rules. Before the team uses it, what is the best check? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Ten questions, written like the exam's: each says how many answers to choose. The first five are on one shared case: read the case, and look for the fact or the constraint that decides each question. The other five stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 02 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all ten on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 02.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 02.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** Check the headings and table render properly when pasted into the wiki
-- **B.** Compare each line with its policy section and mark it right or wrong
-- **C.** Ask Claude to reread the policy and list anything the summary left out
-- **D.** Have a colleague read it once to see whether it matches their memory
+#### Case 1: Skis, boots and bikes
 
-**2.** A summary of travel rules includes a meal allowance that the policy replaced last year. How could the summary have made this easy to spot? *Choose one.*
+> Zuzana leads the counter of Sneh a Pedál, a shop in Slovakia that rents out skis in winter and bikes in summer. The owner's rules are nine pages long. A sheet of 1 December has new deposits. It replaces section 3, but the nine pages were never changed.
+>
+> From the nine pages, Claude made one page in Markdown, which is plain text with marks such as ## for a heading. Each rule on it ends with its section number, such as (3.2). Zuzana keeps the page as a file, and is checking it now.
+>
+> The staff will read a copy at the till, the computer where customers pay. It has a box for notes, which shows plain text only.
+>
+> **Constraints**
+>
+> 1. Six new people start on Saturday, for the winter only. The bikes stay locked away until April.
+> 2. The new people get this one page. For anything that isn't on it, they phone Zuzana.
 
-- **A.** By writing the source section next to each rule, so it can be traced
-- **B.** By putting the rules in a table, with one row and one column per rule
-- **C.** By making the summary shorter, so each rule stands out to the reader
-- **D.** By marking every amount in bold so a reviewer can check them quickly
+**1.** Zuzana asks Claude for the copy that the staff will read. Which form should they ask for? *Choose one.*
 
-**3.** A project manager wants Claude's checklist to come back so it can be pasted into the team's wiki with headings and a table intact. What should the request specify? *Choose one.*
+- **A.** A table, with one row for each of the rules
+- **B.** A web page, with the fees in bold letters
+- **C.** Markdown, with a heading for each topic
+- **D.** Short lines, with no marks and no table
 
-- **A.** Plain text, so nothing breaks when the checklist is pasted anywhere
-- **B.** A screenshot of the checklist, so the layout can't change in transit
-- **C.** Markdown, with the headings, a bulleted list and a table
-- **D.** Rich text copied from the chat window
+**2.** Zuzana asks Claude which important rules the page leaves out. This is the answer, with the most important rule first.
 
-**4.** A team wants an approved summary page to be the one version everyone uses. What should they do with it? *Choose one.*
+```text
+1. A lost bike costs 400 euros. (7.2)
+2. A child gets a bike only with a parent. (7.5)
+3. Skis that come back after 6 p.m. cost one more day. (4.6)
+```
 
-- **A.** Save it as a file in the project, with its source and its date
-- **B.** Pin the chat thread it was made in so everyone can find it there
-- **C.** Ask each person to regenerate it from the same prompt when needed
-- **D.** Save it to Claude's memory so every chat can recall the approved text
+What should Zuzana add to the page now? *Choose one.*
 
-**5.** A manager pastes a Claude summary into an email and sees # and ** symbols everywhere. What happened? *Choose one.*
+- **A.** None of them, to keep it short
+- **B.** Rule 7.2, the first in the list
+- **C.** All of the three rules in the list
+- **D.** Rule 4.6, but not 7.2 or 7.5
 
-- **A.** Claude added formatting errors, so the summary should be regenerated
-- **B.** The email app corrupted the text, so it should be sent as an attachment instead
-- **C.** The summary was too long for the email, so the formatting broke apart
-- **D.** Markdown doesn't render in email; ask for plain text or paste elsewhere
+**3.** Zuzana looks at one line again: "The deposit for skis is 60 euros (3.2)." Section 3.2 has exactly these words. What should Zuzana note about the line? *Choose one.*
 
-**6.** A team wants a policy summary they can check rule by rule. Which request is best? *Choose one.*
+- **A.** "Open. Ask the owner which deposit is meant."
+- **B.** "Right. It says the same as section 3.2."
+- **C.** "Wrong. This deposit is no longer in force."
+- **D.** "Right, but add the date of the nine pages."
 
-- **A.** "Summarise the policy clearly and accurately, covering every single rule in it."
-- **B.** "List each rule as a bullet with its section number; omit superseded rules."
-- **C.** "Summarise the policy in a table, with the most important rules first."
-- **D.** "Make a short summary that a new starter could read in five minutes."
+**4.** In January, the owner raises the fee for lost ski poles. The staff must see the new fee at the till. What should Zuzana change first? *Choose one.*
 
-**7.** Which TWO help a reviewer check a summary page against its source quickly? *Choose two.*
+- **A.** The text at the till, as the staff read it there
+- **B.** The Markdown file, and then the copy at the till
+- **C.** Claude's instructions, with the new fee in them
+- **D.** The nine pages, and then let Claude make a new page
 
-- **A.** A source section next to each line
-- **B.** A one-line overall verdict from Claude at the top
-- **C.** A status for each line after checking: confirmed or wrong
-- **D.** Each line rewritten in plain words, without the policy's terms
+**5.** Zuzana also wants the new people to be able to ask Claude, with only this page attached. In a test, Zuzana asks: "May I change skis for a snowboard?" Claude says, "Yes, once a day." The page doesn't say this. What should Zuzana change in the request that the staff will use? *Choose one.*
 
-**8.** A summary table has one row per rule. Two rows contradict each other. What should the reviewer do? *Choose one.*
+- **A.** Attach the nine pages too, and ask for the section
+- **B.** Add: "If the page doesn't say it, answer: phone Zuzana."
+- **C.** Add: "Search the web for what is usual in ski shops."
+- **D.** Add: "Think about it carefully before you answer."
 
-- **A.** Check both against the source policy and keep only the current rule
-- **B.** Ask Claude to check which of the two rows is right, and delete the other
-- **C.** Keep both rows, with a note telling readers they seem to conflict
-- **D.** Keep the row that appears first: tables list rules in order
+#### Single questions
 
-**9.** Why give Claude a reference document in Markdown rather than as a screenshot? *Choose one.*
+**6.** A hostel has 14 pages of house rules. Its manager asks Claude for one page, and wants to check it against the 14 pages in a few minutes. Which two lines in the request help with this check? *Choose two.*
 
-- **A.** Markdown files are smaller, so more of the document fits in the chat
-- **B.** Claude can't read text in screenshots, so the details would be lost
-- **C.** Markdown is text Claude reads directly, with structure it can follow
-- **D.** Screenshots are stored by the vendor, while Markdown files are not
+- **A.** "End each rule with its section number."
+- **B.** "Copy each number and each condition exactly."
+- **C.** "Say at the end how sure you are of the page."
+- **D.** "Put each rule in simpler words for guests."
 
-**10.** A rule in the summary was replaced last year, and the replacement is listed in the policy's appendix. What should the page do? *Choose one.*
+**7.** Claude made a one-page summary of a hospital kitchen's staff handbook. One line says, "Order new shoes by the 10th (5.1)." Another says, "Order new shoes by the 15th (5.4)." What should the kitchen's manager do? *Choose one.*
 
-- **A.** Include both rules, with the old one marked as replaced
-- **B.** Leave the topic out until the appendix is merged in
-- **C.** Keep the old rule: it is the one staff already know
-- **D.** Use only the current rule, and leave superseded ones out
+- **A.** Read sections 5.1 and 5.4 in the handbook
+- **B.** Ask Claude to compare the lines and pick one
+- **C.** Keep the 10th, as it is safe in both cases
+- **D.** Keep the 15th, as it stands later in the book
+
+**8.** A language school checks a summary against its rules.
+
+```text
+Rules, 6.2:  A student gets the money back if the school cancels
+             the class, or if the student is ill and has a doctor's note.
+Summary:     Money back if the school cancels the class (6.2)
+```
+
+What should the school note about the summary's line? *Choose one.*
+
+- **A.** "Right. The section number leads to the rule."
+- **B.** "Wrong. It doesn't use the school's words."
+- **C.** "Right. What it says is true, and it's short."
+- **D.** "Wrong. Half of the rule is missing."
+
+**9.** A cleaner's plan for 40 rooms is a wide table in a spreadsheet. The office gave Claude a screenshot of it, with very small print. Three room numbers came back wrong. What helps most? *Choose one.*
+
+- **A.** Give Claude the table itself, as rows of text
+- **B.** Give Claude two larger screenshots of it
+- **C.** Ask Claude to read the picture twice
+- **D.** Choose a stronger model for the picture
+
+**10.** The five people of a flower shop's office share a Claude project. The owner has approved a one-page summary of the delivery rules. All five should use the same text, in every new chat. How should the office keep it? *Choose one.*
+
+- **A.** As a saved prompt, so that each person can make it
+- **B.** As a file in the project, with its source and date
+- **C.** As the chat in which the page was made, for all to open
+- **D.** As a note in Claude's memory, which one person adds
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all ten</summary>
 
-**1. B.** A line-by-line check against the source is how a copy is verified. Rendering (A) isn't content, Claude's own review (C) isn't independent, and a colleague's memory (D) isn't the source. *Domain 2: Output Evaluation and Quality Control. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
+**1. D.** The box at the till shows plain text only. Marks such as ## and | would stand between the words, so short plain lines are easier to read there. (A) is good for comparing fees on a screen. In the box, the columns would not line up. (B) is easy to read on a screen, but the box can't show a web page. (C) is right for an app that turns the marks into a neat page, or for an AI. The box would show the marks. *Domain 1: Task Definition and Prompting. Read:* [0.2.2 What comes back, "What do you get when you copy a reply?"](https://agentfactory.panaversity.org/how-ai-works/markdown/what-comes-back/#what-do-you-get-when-you-copy-a-reply)
 
-**2. A.** A source mark on each rule lets a reader trace it and see that it was replaced. A table (B), a shorter page (C) or bold for a reviewer (D) doesn't show where a rule came from. *Domain 2: Output Evaluation and Quality Control. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
+**2. D.** The new people work in winter only, and the bikes are locked away (constraint 1). They need the rule about late skis, and the two bike rules can wait until April. (A) keeps the page short. But skis come back late all winter, and each time the staff would have to phone. (B) follows Claude's order. But Claude ranked the rules without knowing what the staff will do this winter. (C) leaves nothing out, but nobody can use two of the rules before April. They only make the page longer. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, start to finish, "What does the brief say?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/#what-does-the-brief-say)
 
-**3. C.** Specify the format the next reader needs; Markdown keeps its structure when pasted. Plain text (A) and a screenshot (B) lose it, and copied rich text (D) can bring styling the wiki doesn't keep. *Domain 1: Task Definition and Prompting. Read:* [0.2.1 Markdown going in](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/)
+**3. C.** The line is a true copy of a rule that is no longer in force. The sheet of 1 December has replaced section 3. (A) is right when nothing settles the matter. Here the sheet settles it. (B) is how a line is usually checked. It works only when the source itself is still in force. (D) tells the staff how old the rule is, but they would still ask for the old deposit. *Domain 2: Output Evaluation and Quality Control. Read:* [0.2.3 A copy you can check, "What does one morning with the notes look like?"](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/#what-does-one-morning-with-the-notes-look-like)
 
-**4. A.** Keep the approved page as a file in a known place. A pinned chat (B) scatters copies, regenerating (C) creates different versions, and memory (D) isn't a document store. *Domain 5: Configuration and Knowledge Management. Read:* [0.2.4 Keep a page as a file in your app](https://agentfactory.panaversity.org/how-ai-works/markdown/both-ai-vendors/)
+**4. B.** The till's text is only a copy of the page. When the page is changed first and the copy is made again, both say the same thing. (A) is the fastest way. But the page would keep the old fee, and the next copy would bring it back. (C) helps Claude in new chats. The staff read the till, and nothing would change there. (D) sounds thorough. But the nine pages still have the old deposits, so a new page would bring them back. *Domain 5: Configuration and Knowledge Management. Read:* [0.2.2 What comes back, "When a fact changes, which file do you change?"](https://agentfactory.panaversity.org/how-ai-works/markdown/what-comes-back/#when-a-fact-changes-which-file-do-you-change)
 
-**5. D.** Markdown shows its marks where it isn't rendered, so ask for the format the destination needs. Nothing was wrong with the content (A), the email app (B) or the length (C). *Domain 1: Task Definition and Prompting. Read:* [0.2.2 What comes back](https://agentfactory.panaversity.org/how-ai-works/markdown/what-comes-back/)
+**5. B.** The page is the only source for the new people, and they phone for the rest (constraint 2). The request should let Claude say that the page is silent. (A) gives Claude more to look in, and often that is best. But the nine pages still have the old deposits. (C) finds the habits of other shops. A guess would only get a better sound. (D) gives Claude more time, but no rule about snowboards. The answer would still be a guess about this shop. *Domain 1: Task Definition and Prompting. Read:* [0.2.1 Markdown going in, "Does a neat page make the answer right?"](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/#does-a-neat-page-make-the-answer-right)
 
-**6. B.** Asking for a source mark on each rule, and leaving out superseded ones, makes the copy checkable. The others ask for a summary but give a reader no way to trace a rule. *Domain 1: Task Definition and Prompting. Read:* [0.2.1 Markdown going in](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/)
+**6. A, B.** The section number shows where to look. The exact numbers and conditions can then be compared word for word. (C) gives a feeling about the whole page. It doesn't show which line to doubt. (D) is kind to the guests, but new words make each line harder to compare with its source. *Domain 1: Task Definition and Prompting. Read:* [0.2.1 Markdown going in, "Which shape fits your notes?"](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/#which-shape-fits-your-notes-and-what-does-each-one-let-you-check)
 
-**7. A, C.** Source marks and a per-line status make checking fast. Claude's own verdict (B) isn't a check, and rewording away from the policy (D) makes lines harder to match to the source. *Domain 2: Output Evaluation and Quality Control. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
+**7. A.** Both lines name their section, so the manager can look at the source. It may show that one rule was replaced, or that the two are for different people. (B) is quick, but Claude's pick is one more answer to check. The handbook has to settle it. (C) avoids a late order. But the page would then give a rule that may not be in force. (D) chooses the 15th only because it comes later in the book. A later section isn't always a newer rule. *Domain 2: Output Evaluation and Quality Control. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
 
-**8. A.** Go back to the source; don't let the AI pick (B). A note (C) leaves readers to guess, and table order (D) says nothing about which rule is current. *Domain 2: Output Evaluation and Quality Control. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
+**8. D.** The rule has two reasons for getting the money back, and the line gives one. A student who is ill would be told that there is no money back. (A) helps the reader who looks the rule up. Most people will read only the summary, and miss the second reason. (B) asks too much. A summary may use shorter words, as long as the rule stays the same. (C) checks only that the line says nothing false. A copy must also keep each condition of the rule. *Domain 2: Output Evaluation and Quality Control. Read:* [0.2.2 What comes back, "When a fact changes, which file do you change?"](https://agentfactory.panaversity.org/how-ai-works/markdown/what-comes-back/#when-a-fact-changes-which-file-do-you-change)
 
-**9. C.** Text with structure is easier to read, follow and quote back accurately. Claude can read screenshots (B), just less reliably, and size (A) and storage (D) aren't the reason. *Domain 3: Capability, Model, and Context Selection. Read:* [0.2.1 Markdown going in](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/)
+**9. A.** Small print in a picture is hard for a model to read. In a text table, Claude gets each number as text, in its own row and column. (B) is a good way when only a picture exists. Here the spreadsheet exists, so nothing has to be read from a picture. (C) may find a slip, but the print stays as small as before. (D) may read a little better, but it still has to read small print that the office could give as text. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.2 Why it behaves the way it does, "What are tokens, and what do they measure?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/#what-are-tokens-and-what-do-they-measure)
 
-**10. D.** Superseded rules must not be used. Listing the old one (A) invites mistakes, leaving the topic out (B) loses a live rule, and familiarity (C) doesn't make a rule current. *Domain 5: Configuration and Knowledge Management. Read:* [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)
+**10. B.** A file in the shared project keeps one approved text, and each chat there can read it. The source and the date show later if it is still in force. (A) is handy for a page that changes each week. But each run can give other words, and nobody has approved them. (C) is easy to find, but it also holds the older drafts. A new chat doesn't start with that text. (D) helps with small facts. A note can shorten the page, and the approved words must stay as they are. *Domain 5: Configuration and Knowledge Management. Read:* [Work in a project, "What is in a project?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/work-in-a-project/#what-is-in-a-project)
 
 </details>
 

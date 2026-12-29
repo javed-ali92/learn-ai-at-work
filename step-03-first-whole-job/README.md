@@ -1,5 +1,7 @@
 # Step 03: Your First Whole Job
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 03` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Hand Claude a whole job in one brief instead of asking one question at a time. You match a week of Copperleaf's payments against its open invoices, list the ones that don't match, and write a one-page summary for Rosa. Then you check the result yourself, because what goes to Rosa is still your responsibility.
@@ -222,147 +224,179 @@ These examples use a made-up payment, `PAY-9900` from "Example Deli", that is **
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 03 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all fifteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 03.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 03.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-03.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A team lead asks Claude to "sort out the notes from yesterday's planning meeting." Claude returns a tidy summary, but she wanted an action list with owners and dates, and an email to the team. What should she change first? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen questions, written like the exam's: each says how many answers to choose. The first seven are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other eight stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 03 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all fifteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 03.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 03.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** Ask Claude to redo it with more care: the summary was too thin to act on
-- **B.** Paste the notes again in smaller parts so Claude can read every line closely
-- **C.** Name the finished result: an action list with owners and dates, and a team email
-- **D.** Ask Claude to check its summary line by line against the notes before she reads it
+#### Case 1: Pay for the riders
 
-**2.** Claude reports: "All 40 payments matched; total received 18,250.00." A finance assistant must forward the figure to the controller within the hour. What should he do before forwarding it? *Choose one.*
+> Yolanda pays the riders of Rueda Clara, a bicycle courier firm in Bogotá. A phone app saves each trip with a trip number, the rider and the part of the city. The price of a trip depends on the part of the city. Sometimes the app loses a whole trip. The people on the phone desk write the number of every trip in the order book, but nothing more.
+>
+> Every Monday, Claude uses code to turn last week's trip file into a pay sheet. Its folder holds this one trip file and two price lists, from March and from October.
+>
+> The riders also send about 150 short notes a day, such as "nobody home". Claude sorts them into four groups.
+>
+> **Constraints**
+>
+> 1. The pay leaves on Monday at noon. A trip that isn't clear by then can be paid on Tuesday.
+> 2. The riders are on the road until 6 p.m., and don't answer before that.
+> 3. The firm often reaches the limit of its Claude plan by Thursday.
 
-- **A.** Forward it: Claude listed each matched payment and showed how it reached the total
-- **B.** Recompute the total from the payments file, by hand or with code, and compare
-- **C.** Ask Claude in the same chat to double-check the total and confirm it is correct
-- **D.** Run the same prompt in a new chat and forward the figure if both totals agree
+**1.** Claude's pay sheet has 1,214 trips, and the trip file has 1,214 too. Which check helps Yolanda most now? *Choose one.*
 
-**3.** A consultant hands Claude a whole job: turn a client's survey export into a one-page findings memo. Which TWO things stay her responsibility, however good the memo looks? *Choose two.*
+- **A.** Compare ten trips with the trip file
+- **B.** Look for a trip number that comes twice
+- **C.** Compare the trip numbers with the order book
+- **D.** Add up the pay again with a calculator
 
-- **A.** Re-running the whole job in a second AI app to see whether it agrees
-- **B.** Checking that each figure in the memo matches the survey export
-- **C.** Deciding whether the memo is ready to go to the client
-- **D.** Rewriting every paragraph herself so the memo reads in her own voice
+**2.** It is Monday, 10 a.m. For nine trips, the app didn't save the part of the city, so they have no price. What should Yolanda do? *Choose one.*
 
-**4.** An office manager needs a quick rewrite of a two-line reminder to staff about the kitchen rota. Which choice best fits this job? *Choose one.*
+- **A.** Pay the other trips today, and leave the nine open
+- **B.** Pay the nine trips at the lowest price for now
+- **C.** Let Claude fill in the most likely part of the city
+- **D.** Ask the riders first, and then pay all trips together
 
-- **A.** A fast, everyday model at normal effort; the job is short and low-risk
-- **B.** The most capable model at the highest effort, because all staff will read it
-- **C.** A research run first, to see how other offices word their rota reminders
-- **D.** A scheduled task that rewrites and posts the reminder every week
+**3.** Yolanda's brief says: "Make last week's pay sheet from the files in the folder." The sheet looks good, but every rider's pay is wrong. What should the brief add? *Choose one.*
 
-**5.** A project manager asks Claude for "a quick status update" and gets three paragraphs when she needed five bullets for a slide. Which part of her request should she fix? *Choose one.*
+- **A.** Which week's trips Claude must use
+- **B.** Which price list Claude must use
+- **C.** How Claude must round the amounts
+- **D.** How Claude must sort the riders
 
-- **A.** The tone: ask for a brisker, more direct voice suited to a slide
-- **B.** The length: ask Claude to keep the update under 100 words
-- **C.** The source: trim her notes so there is less for Claude to cover
-- **D.** The format: say the result is five bullets for one slide
+**4.** Claude offers several models. Which choice fits the riders' notes best? *Choose one.*
 
-**6.** An analyst wants Claude to turn a messy supplier list into a clean table and a short email to procurement. Which request is the best start? *Choose one.*
+- **A.** The fastest model, with a check of some notes
+- **B.** The model for most work, with medium effort
+- **C.** The strongest model, with a check of all notes
+- **D.** The strongest model, with the highest effort
 
-- **A.** "Clean up this supplier list and write procurement a short email about it. Be thorough and accurate."
-- **B.** "Table the attached list by supplier, contact and terms, then draft a five-line email to procurement on the gaps."
-- **C.** "You are a senior procurement analyst with 20 years' experience. Tidy this list up to a fully professional standard."
-- **D.** "Make the list into a table first. I'll tell you what the email should say once I have seen the table."
+#### Case 2: Two jobs before the play
 
-**7.** A coordinator gets a finished action list from Claude. Which TWO checks should come before she shares it? *Choose two.*
+> Tamsin runs the office of the Lantern Bay Players, a community theatre in Tasmania. In the main chat of a Claude project, Tamsin hands out the work. Claude starts a thread, a separate working session, for each job.
+>
+> Today is Wednesday, and there are two threads. The thread Seats has matched 140 payments to the bookings. The thread Booklet is writing the booklet for the evening. It has stopped, and waits for Tamsin's answer to a question.
+>
+> Of the payments, 134 came by bank, and each shows the number of its booking. The other six were paid in cash. A helper, Jasper, wrote down their names and amounts the next day, from memory. Seven of the families are called Walker or Reid.
+>
+> **Constraints**
+>
+> 1. Every seat costs 25 dollars, so many of the amounts are the same.
+> 2. The actors have approved the texts about themselves. They let Tamsin shorten them, but no fact may change.
+> 3. The print shop takes the booklet on Thursday at 9 a.m.
 
-- **A.** Every owner and date matches the meeting notes
-- **B.** Claude confirms, when asked, that nothing was missed
-- **C.** Nothing decided in the meeting was left off the list
-- **D.** The list reads clearly and is sorted by due date
+**5.** It is 2 p.m., and no new page of the booklet has come since noon. What should Tamsin do first? *Choose one.*
 
-**8.** An assistant must summarise a 40-page tender in an hour and cite page numbers. Which model and effort choice fits? *Choose one.*
+- **A.** Ask in the main chat how far it is
+- **B.** Open its thread, and write there
+- **C.** Start the booklet in a second thread
+- **D.** Let it work on until the evening
 
-- **A.** The fastest model at low effort: an hour is a tight deadline
-- **B.** Any current model: they all read long documents equally well
-- **C.** A capable model with enough effort for a long, detailed document
-- **D.** The fastest model, asked for a summary first and page numbers later
+**6.** The thread Seats says that all 140 payments have found their booking. Tamsin has ten minutes. Which payments are the best ones to check? *Choose one.*
 
-**9.** A team lead does the same job in Claude and in another AI app and gets different totals. What should she do? *Choose one.*
+- **A.** Ten that are picked by chance
+- **B.** The six that were paid in cash
+- **C.** The ten with the largest amounts
+- **D.** The seven from Walker and Reid
 
-- **A.** Recompute the total from the source data to see which is right
-- **B.** Use the app that has been more reliable for her in the past
-- **C.** Run the job a third time in either app and go with the majority answer
-- **D.** Pass both totals to the data's owner to review, with the gap noted
+**7.** It is 5 p.m. To fit the booklet on four pages, Claude has shortened three of the actors' texts. What does Tamsin have to do before the print shop gets it? *Choose one.*
 
-**10.** Claude's summary says "three payments could not be matched." The assistant finds five. What does this show? *Choose one.*
+- **A.** Ask Claude if any fact in the texts has changed
+- **B.** Put the long texts back, in smaller letters
+- **C.** Get a new yes from each of the three actors
+- **D.** Compare the short texts with the long ones
 
-- **A.** Claude's count is the reliable one: it read every line of the file
-- **B.** He should have a second AI verify the count, then record that AI's answer
-- **C.** Claude can't be trusted with matching, so he should do it all by hand
-- **D.** A finished-looking result can be wrong, so check it against the source
+#### Single questions
 
-**11.** A bookkeeper adds three bank files to a project and plans to hand Claude a full month's reconciliation. What is the best quick move before handing over the whole job? *Choose one.*
+**8.** A café owner asks Claude to "sort out the notes from our staff meeting". A correct, short summary comes back. But the staff need to see who does what, and by when. What should the owner say next? *Choose one.*
 
-- **A.** Hand over the whole job now: Claude will ask if anything in the files is unclear
-- **B.** Ask one simple question about the files, such as a row count, and check the answer
-- **C.** Ask Claude to confirm it has read and checked every file before the job begins
-- **D.** Raise the effort setting to its highest, so that Claude reads each file more slowly
+- **A.** "Write it for my staff, in a clear and friendly tone."
+- **B.** "Make a task list, with a name and a date on each line."
+- **C.** "Read the notes again, and tell me what you left out."
+- **D.** "Make the summary shorter, so that it fits on one page."
 
-**12.** After checking Claude's matching against the bank file, an assistant finds two rows matched to the wrong invoices. What is the best way to improve the result? *Choose one.*
+**9.** A hotel manager puts three suppliers' offers for towels in a folder. Each offer gives the price, the quality and the delivery time. Claude will compare them for the hotel's owner. Which two facts does the brief need most? *Choose two.*
 
-- **A.** Ask Claude to try harder and redo the whole job from the start in a new chat
-- **B.** Keep asking for fresh versions until one of them looks right to her at a glance
-- **C.** Name the two rows and what the source shows, ask for one fix, then recheck
-- **D.** Ask Claude to review its own work and confirm that all the other rows are correct
+- **A.** The owner wants half a page to read
+- **B.** The first supplier delivers in ten days
+- **C.** The third supplier has the lowest price
+- **D.** The hotel needs the towels by 1 June
 
-**13.** Claude reports "matched 38 of 40 payments." Which follow-up makes the result easiest to check? *Choose one.*
+**10.** A bakery wants to know how many loaves came back last week. From the same file, Claude says 312, and ChatGPT says 298. What should the baker do? *Choose one.*
 
-- **A.** "List each match with the rows it used, and why the two didn't match"
-- **B.** "Explain in a short paragraph how confident you are that the 38 matches are right"
-- **C.** "Confirm that you checked every line and that the count of 38 is the correct one"
-- **D.** "Bold the 38 and the 40 at the top, so they are easy to find"
+- **A.** Add up the file's column with a formula
+- **B.** Ask each app how it got its number
+- **C.** Ask a third AI, and take the number that two agree on
+- **D.** Use 312, as it is safer to expect more loaves
 
-**14.** A bookkeeper briefs her Claude project's main conversation: "Reconcile October's bank file, and draft a note to the auditor." Two threads start. While they run, she wants to know how both jobs are going. Where should she ask? *Choose one.*
+**11.** Claude compares 40 delivery notes with the orders of a building firm. It reports: "36 match, and 4 don't." The clerk wants to be able to check this quickly. Which two requests help most? *Choose two.*
 
-- **A.** Open a new thread for the question, so the two jobs keep their context clean
-- **B.** Ask inside the reconciliation thread, since it is the bigger of the two jobs
-- **C.** Wait until both threads finish, so the question doesn't interrupt them
-- **D.** Ask in the project conversation, where the coordinator answers it at once
+- **A.** "Say how sure you are of each result."
+- **B.** "Give the reason for each of the 4."
+- **C.** "List the 36 pairs: note number and order number."
+- **D.** "Compare all 40 again, and count them."
 
-**15.** The reconciliation thread stops and asks whether to apply a part payment. The bookkeeper types "go ahead" in the project conversation, and an hour later the thread is still waiting. What went wrong? *Choose one.*
+**12.** Claude has typed 200 handwritten dates into a list for a car repair shop. A clerk checks 20 of them. In two of them, Claude has mixed up the day and the month. What should the clerk do next? *Choose one.*
 
-- **A.** The coordinator needs a second "go ahead" before it passes an approval on
-- **B.** The thread timed out, so she must restart the job with the same brief
-- **C.** Approvals typed in the conversation reach only threads started after them
-- **D.** The approval had to be given inside the thread that was waiting on it
+- **A.** Delete the list, and give the same job to Claude in a new chat
+- **B.** Tell Claude the cause, let it correct all, and check again
+- **C.** Ask Claude to look for mistakes, and to say when it is done
+- **D.** Correct the two dates by hand, as the other 18 are right
+
+**13.** A travel office has 90 scanned hotel bills. Claude will put them into a table tonight, while nobody is there. The clerk isn't sure that Claude can read the scans. What is the best step before they go home? *Choose one.*
+
+- **A.** Let Claude type out two scans, and compare them with the paper
+- **B.** Choose the highest effort, so that Claude reads with more care
+- **C.** Ask Claude if it can read all of the 90 scans in the folder
+- **D.** Start the job now, and compare the whole table tomorrow
+
+**14.** A museum clerk lets Claude compare two contracts of 60 pages. The brief is clear, and the clerk uses the recommended model with medium effort. Claude answers after a few seconds, and misses two of the changes. What should the clerk try first? *Choose one.*
+
+- **A.** The same model, with a longer brief
+- **B.** The fastest model, run three times
+- **C.** The strongest model, with medium effort
+- **D.** The same model, with higher effort
+
+**15.** It is 2:30 p.m. By 5, a shop manager needs three things from a Claude project: a check of the stock list, an order based on the checked list, and a work plan for the staff. Each takes about an hour. Threads can run at the same time. How should the manager hand out the work? *Choose one.*
+
+- **A.** One after the other, and each only when the last one is done
+- **B.** The check and the staff plan now, and the order after the check
+- **C.** The check and the order now, and the staff plan after both
+- **D.** All three now, each in a thread of its own, to save time
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all fifteen</summary>
 
-**1. C.** The summary missed because the request never said what finished looks like, so name the result, the source and the format. More care (A), smaller pieces (B) or having Claude check its own summary against the notes (D) still leave Claude guessing what she wanted. *Domain 1: Task Definition and Prompting. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
+**1. C.** The app sometimes loses a trip. Then the trip is missing in the file and in the sheet, and both still show the same number of trips. Only the order book has every trip. (A) finds trips that were copied wrongly. But a lost trip is in neither of the two, so nothing would look wrong. (B) is right when an app saves some trips twice. This app has another fault: it loses them. (D) is wise when the sum was made without code. Here code made it, and a lost trip would still be missing. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
-**2. B.** Check the work, not the claim: recompute the figure someone will act on from the source. Visible working (A) is not evidence the numbers are right, and asking again (C) or rerunning (D) checks the AI against itself. *Domain 2: Output Evaluation and Quality Control. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
+**2. A.** The riders can't answer before 6 p.m. (constraint 2), and the pay leaves at noon. The nine trips can wait for one day (constraint 1), so nobody has to guess, and all other trips are paid on time. (B) sounds fair, but it is still a guess, and the pay must then be corrected. One day later, the right price can be known. (C) turns a guess into a payment. Only the rider knows where the trip went. (D) is right when the riders can answer before noon. Here everyone would get their money late because of nine trips. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, start to finish, "What comes back, and what do you do next?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/#what-comes-back-and-what-do-you-do-next)
 
-**3. B, C.** Handing over a whole job moves the doing, not the accountability: she checks the facts against the source and decides whether it leaves. A second app (A) compares AI with AI, and rewriting in her own voice (D) is optional polish, not a duty. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
+**3. B.** The folder holds two price lists, and the brief doesn't say which one is in force. Claude can't know this from the files, so the brief has to name it. (A) is needed when the folder holds several weeks. Here there is only one trip file. (C) can move a sum by a few pesos. It is worth saying when the prices aren't round, but the wrong list changes every trip. (D) makes the sheet easier to read, but the amounts stay the same. *Domain 1: Task Definition and Prompting. Read:* [One job, start to finish, "What does the brief say?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/#what-does-the-brief-say)
 
-**4. A.** Match the model and effort to the job: a two-line, low-risk rewrite doesn't need the strongest model at the highest effort (B). Research (C) and scheduling (D) solve problems this one-off job doesn't have. *Domain 3: Capability, Model, and Context Selection. Read:* [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
+**4. A.** 150 notes of a few words each are a simple job that repeats often. The fastest model can do it, and it uses less of a plan that often runs out (constraint 3). A checked sample shows if the groups are right. (B) is a good start for most jobs. But for 150 tiny notes a day, a smaller model is enough, and the plan is short. (C) is safe, but a person would then read all 150 notes, and that is the work Claude should take over. (D) is for the hardest work. Here it would use up the plan even sooner, for notes of two words. *Domain 3: Capability, Model, and Context Selection. Read:* [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
 
-**5. D.** She got the right content in the wrong shape, so name the format. A word limit (B) could still come back as a paragraph, and the tone (A) or shorter notes (C) don't change the shape. *Domain 1: Task Definition and Prompting. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
+**5. B.** The thread Booklet has stopped with a question. A thread that waits for an answer gets it only inside that thread, so Tamsin has to answer there. (A) is good for news about the whole project. But an answer in the main chat doesn't reach a thread that waits. (C) would begin a second session on the booklet, while the first one still waits. (D) is right for a thread that is still working. This one does nothing until it has its answer. *Domain 4: Workflow Design and Integration. Read:* [Work in a project](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/work-in-a-project/#where-do-you-talk-in-the-conversation-or-in-the-thread)
 
-**6. B.** The best start names the outcome, the source, the form and what to report. A leaves the table and email undefined, C adds a persona but names no result, and D splits one job in two and leaves the email unbriefed. *Domain 1: Task Definition and Prompting. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
+**6. B.** A payment by bank shows the number of its booking, so there is nothing to guess. For the cash there are only names and amounts that Jasper wrote from memory, and many amounts are the same (constraint 1). Mistakes hide there. (A) is a good check of the whole list, but it can miss the few payments where Claude had to guess. (C) is wise when a large payment is as hard to match as a small one. Here most of them show their booking. (D) is right when a payment shows only a name. Here the payments by bank also show the booking, so two families called Walker aren't mixed up. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
-**7. A, C.** Check facts and completeness against the source. Claude's own confirmation (B) isn't evidence, and clear sorting (D) is presentation, not correctness. *Domain 2: Output Evaluation and Quality Control. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
+**7. D.** The actors have allowed shorter texts, as long as the facts stay (constraint 2). So their yes still holds, and it is Tamsin's part to see that no fact has changed. (A) asks the writer to judge its own work. It can help, but a person must decide if the texts can be printed. (B) avoids the question, but it isn't needed, and small letters are hard to read in a theatre. (C) is right when the actors have allowed no changes. Here they have, and waiting for three answers could cost the date at the print shop. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
 
-**8. C.** A long document that needs accurate citations deserves a capable model and enough effort. Speed-first settings (A, D) risk misses and invented page numbers, and models differ (B). *Domain 3: Capability, Model, and Context Selection. Read:* [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
+**8. B.** The first request never named the finished result. Now it does: a task list, with the two things that the staff look for. (A) names the readers, and that helps. But Claude still has to guess that they need names and dates. (C) is useful when something is missing. Here the summary is correct, but it has the wrong form. (D) changes the length, but the summary is short already. It still isn't a list of tasks. *Domain 1: Task Definition and Prompting. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
 
-**9. A.** Two different answers call for a check against the source. Past trust (B) and a majority vote (C) still compare AI with AI, and passing both to the owner to review (D) hands the check to someone else. *Domain 2: Output Evaluation and Quality Control. Read:* [The two apps side by side](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/the-two-apps/)
+**9. A, D.** A brief should say what the files can't tell. No offer says when the hotel needs the towels, or what the owner wants to read. (B) is true and important, but Claude can read it in the offer. (C) is part of the comparison that Claude will make from the three offers. *Domain 1: Task Definition and Prompting. Read:* [One job, start to finish, "What does the brief say?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/#what-does-the-brief-say)
 
-**10. D.** The lesson is to check a result against the source before using it. Trusting the AI's count (A), a second AI's review (B) or giving up on the tool (C) all miss that. *Domain 2: Output Evaluation and Quality Control. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
+**10. A.** The answer is in the file. A formula adds up the real numbers, and shows which app is right, or that both are wrong. (B) may show where they differ. But a good explanation can still belong to a wrong number. (C) sounds fair, but two AIs can make the same mistake. A vote isn't proof. (D) is a fair way to plan when a number can't be known. Here it can be known in a minute. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.4 Reasoning traps, and using AI to check AI](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/reasoning-traps/)
 
-**11. B.** A short question you can check against the files shows whether Claude can see and read them before the big job depends on it. Claude may not ask when something is unclear (A), its own confirmation (C) is not evidence, and effort (D) doesn't show whether it read the right files. *Domain 3: Capability, Model, and Context Selection. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
+**11. B, C.** The clerk needs something to look up. The pairs show which papers belong together, and the reasons show what to look for in the other four. (A) gives a feeling, not evidence. Claude can be sure and wrong. (D) may find a slip, but the clerk gets one more number that they can't check. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, start to finish, "What comes back, and what do you do next?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/#what-comes-back-and-what-do-you-do-next)
 
-**12. C.** One round that names the exact error and its evidence gives Claude what it needs, and her check afterwards closes the loop. Starting over (A) or rerolling (B) throws away what was right without fixing the cause, and Claude confirming itself (D) is not a check. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
+**12. B.** Two wrong dates in 20 mean that there are probably more in the other 180. The clerk knows the cause, so Claude can look for exactly this mistake. A new check shows if it worked. (A) throws away the dates that are right, and the same mistake can come back. (C) doesn't say what is wrong, and "done" is only Claude's word. (D) is enough when all 200 dates have been checked. Here 180 of them haven't been seen. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
-**13. A.** Ask for evidence you can open, not reassurance: the rows behind each match and the reasons for the misses. A confidence statement (B) and a self-confirmation (C) are claims, not evidence, and bold totals (D) change the look, not the checkability. *Domain 2: Output Evaluation and Quality Control. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
+**13. A.** Two scans take a few minutes, and the paper shows if Claude has read them well. If not, the clerk can act today and not lose the night. (B) can help with a hard job. It doesn't show if the scans are clear enough. (C) is quick, but a yes is only a claim. The clerk needs to see what Claude reads. (D) is needed in any case. But if the scans can't be read, the night is lost. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.3 From predictor to worker, "Is the model the whole product?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/#is-the-model-the-whole-product)
 
-**14. D.** A question about the work as a whole goes to the project conversation: the coordinator started both threads and answers without starting another. A new thread (A) costs a whole working session for one answer, asking inside one job's thread (B) reaches only that job and mixes the question into its work, and waiting (C) is needless: the threads work on their own. *Domain 4: Workflow Design and Integration. Read:* [Work in a project](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/work-in-a-project/#where-do-you-talk-in-the-conversation-or-in-the-thread)
+**14. D.** The brief is good, and the job is long and full of details. The answer came very fast for such a job. With more effort, the same model takes more time for the details. This often helps more than another model, and it is the smaller change. (A) is right when the brief leaves something open. Here it is clear already. (B) is made for short, simple jobs. Three quick readings can miss the same change three times. (C) is the next step if higher effort also fails. It uses up the plan's limits much faster. *Domain 3: Capability, Model, and Context Selection. Read:* [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
 
-**15. D.** A thread waiting for an approval keeps waiting until it is answered in the thread itself; saying it in the conversation doesn't reach it. A second message (A) or a restart (B) changes nothing, and no rule about newer threads (C) exists. *Checked against Anthropic's projects documentation in December 2026.* *Domain 4: Workflow Design and Integration. Read:* [Work in a project](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/work-in-a-project/#where-do-you-talk-in-the-conversation-or-in-the-thread)
+**15. B.** The order needs the checked list, so it must wait. The staff plan needs neither, so it can run beside the check. Everything is ready at about 4:30. (A) is safe, but three hours from 2:30 end at 5:30, and that is too late. (C) starts the order before the list has been checked, and keeps back the one job that could run now. (D) is right when no job needs another one. Here the order would start from a list that nobody has checked. *Domain 4: Workflow Design and Integration. Read:* [Work in a project](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/work-in-a-project/#how-does-work-flow-through-a-project)
 
 </details>
 

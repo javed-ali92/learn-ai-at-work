@@ -1,5 +1,7 @@
 # Step 17: The Four-Part Brief
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 17` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Brief the Receivables Worker the way Part II teaches: by its outcome, context, format and constraints, naming only the steps that must be followed. You write the brief for the weekly receivables run, name the governed source in its context, break the job into stages with a check between them, fix a weak result by changing only the part of the brief that failed, and run it again in a fresh chat to prove the brief stands on its own.
@@ -191,131 +193,171 @@ These examples are made up. Compare your own `brief.md` with them before you tic
 | ⚠️ Weak | "Use the latest data." | "Latest" is the worker's guess, and a file's date doesn't make it official |
 | ❌ Failed | "Use whatever files are in the folder." | Every file in the folder now counts as true, including old ones |
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what the worker would have to guess if I took one part out of my brief. Then ask me which part I changed to fix the weak result, and how I knew that it was that one. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 17 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all thirteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 17.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 17.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-17.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A brief says: "Summarise our customer complaints." The result is vague. Which part of the brief is most likely missing? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen questions, written like the exam's: each says how many answers to choose. The first seven are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other six stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 17 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all thirteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 17.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 17.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** Context: the complaint files and which period they cover
-- **B.** Format: whether the summary is a table, bullets or prose
-- **C.** Outcome: what exists when it's done, with a "done when" line
-- **D.** Constraints: what the summary must leave out or keep private
+#### Case 1: New texts for the course page
 
-**2.** Claude's market summary used an old price list instead of this year's. What should change in the brief? *Choose one.*
+> Farhana looks after the course page of Meghna Private College in Dhaka, and writes a brief for Claude. Claude must turn the lecturers' outlines into short texts for the page.
+>
+> There are 48 outlines. Three of them describe two courses each. The registrar's fee sheet lists all 51 courses, with their codes and fees. Some outlines leave out what a student needs in order to join the course.
+>
+> The brief shows three good texts from different subjects, all in a calm style. One of its constraints says, "Make each course sound exciting to young people." Claude does the job on Tuesday. Farhana travels from Monday to Wednesday, and can't be reached.
+>
+> **Constraints**
+>
+> 1. The page's import program takes a spreadsheet with four columns: code, title, text and conditions. It stops if a field is empty, or if the file holds anything else.
+> 2. The import runs on Thursday at 8:00, into a hidden page. Farhana reads the texts there before students see them. A course can be added later.
+> 3. Each course on the page needs its own text.
 
-- **A.** Context: name which source is the authority when they disagree
-- **B.** Constraints: add "check every figure and verify each price" as a rule
-- **C.** Outcome: add "done when every price in the summary is correct"
-- **D.** Format: ask for a table that shows the date beside each price
+**1.** Which "done when" line should Farhana write? *Choose one.*
 
-**3.** A brief produced the right content in the wrong shape (a long essay instead of a table). What is the best next step? *Choose one.*
+- **A.** "Done when each lecturer's outline has one text."
+- **B.** "Done when the page shows each text without an error."
+- **C.** "Done when each code in the fee sheet has one text."
+- **D.** "Done when each text is clear and right for students."
 
-- **A.** Add more context, so Claude better understands what the essay covers
-- **B.** Rewrite the whole brief so every part is clearer than before
-- **C.** Switch to a stronger model, which is better at following formats
-- **D.** Change only the part that failed, which here is the format
+**2.** What should the brief say about an outline that doesn't tell who can join the course? *Choose one.*
 
-**4.** A complex request asks Claude to clean data, analyse it and write recommendations in one go, and errors in the cleaning spoil the rest. What does the book recommend? *Choose one.*
+- **A.** "Use the conditions of the course that is most like it."
+- **B.** "Put the course in a second file, for me to finish later."
+- **C.** "Leave the field empty, and mark the course for me."
+- **D.** "Stop at this course, and ask me what the conditions are."
 
-- **A.** Split it into stages, with a check between each
-- **B.** Put it all in one bigger, more detailed prompt
-- **C.** Raise the effort so the cleaning gets more care
-- **D.** Ask Claude to double-check its cleaning at the end
+**3.** Claude will also have remarks on some of the outlines. Which form should the brief ask for? *Choose one.*
 
-**5.** A brief says "Write a summary of Q3 sales." Which addition gives it a clear outcome? *Choose one.*
+- **A.** A spreadsheet with the texts, and the remarks in its top rows
+- **B.** A spreadsheet with the texts, and a fifth column for remarks
+- **C.** A spreadsheet with the texts, and the remarks in the chat
+- **D.** A document with a page for each course, and its remarks below
 
-- **A.** "Done when it reads well and covers all the key points of Q3 sales."
-- **B.** "Done when it is clear, accurate and professional, and no longer than it needs to be."
-- **C.** "Done when: one page with total sales, top three products and change from Q2."
-- **D.** "Done when the sales manager has read it and is happy to sign it off for the board."
+**4.** In a first test, the texts for law and for nursing read like adverts. The facts in them are right. What should Farhana change? *Choose one.*
 
-**6.** A brief must keep personal data out of a report. Which part of the brief holds that rule? *Choose one.*
+- **A.** The outlines, by asking the lecturers for new ones
+- **B.** The outcome, by saying again what a text must be
+- **C.** The constraints, by taking out one of the lines
+- **D.** The examples, by adding texts from more subjects
 
-- **A.** Outcome
-- **B.** Constraints
-- **C.** Context
-- **D.** Format
+#### Case 2: Forty-four teachers at sea
 
-**7.** Policy requires that a manager approves any discount above 10%. How should the brief treat this? *Choose one.*
+> Nikos works at Pelion Blue, a travel agency in Volos, Greece. A teachers' union wants a five-day trip for 44 members, on one of three islands. Nikos will brief Claude to do three things. It compares the islands, plans the days, and drafts the price letter.
+>
+> Nine hotels have sent offers by email. Eight of them give a price per person. Hotel Asteria gives a price per room for two people. All nine prices include the same meals. Claude works out all the sums in code.
+>
+> Four of the members use a wheelchair. The union's secretary answers emails within an hour, and for small points wants one ready proposal, to say yes or no to. The head of the agency looks at new work once a day, at 17:00.
+>
+> **Constraints**
+>
+> 1. The secretary chooses the island. The plan and the price depend on it.
+> 2. The hotels hold their rooms for 48 hours from this morning.
+> 3. The head of the agency signs the price letter.
 
-- **A.** Name it in the brief as a control the work must include
-- **B.** Leave it to the worker's method: it knows the policy
-- **C.** Mention it in the review afterwards, if a discount is large
-- **D.** Put it in the format section, as a column for approvals
+**5.** Nikos wants one brief for the whole job. Where should Claude stop and wait for a person during the work? *Choose one.*
 
-**8.** A result had the right format but used the wrong source. Which TWO steps are best? *Choose two.*
+- **A.** After the islands, for the secretary
+- **B.** After the price letter, for the head
+- **C.** After each of the offers, for Nikos
+- **D.** After each of the parts, for the head
 
-- **A.** Change the context to name the authoritative source
-- **B.** Rewrite the outcome and format too, to be on the safe side
-- **C.** Switch to a different app and run it there
-- **D.** Keep the rest of the brief as is, and rerun
+**6.** In the comparison, Hotel Asteria costs almost twice as much as hotels of the same class. A second run gives the same result. What should Nikos do? *Choose one.*
 
-**9.** A big job is split into stages: gather data, analyse, write. Where should checks go? *Choose one.*
+- **A.** Take the hotel out, and compare the eight others
+- **B.** Ask the hotel for a lower price within the 48 hours
+- **C.** Say in the brief that its price is for two people
+- **D.** Say in the brief that its price includes more meals
 
-- **A.** Only at the end, when the final report can be checked as a whole
-- **B.** Between stages, so errors are caught before they spread
-- **C.** Only at the start, by checking the data before it is gathered
-- **D.** At the end of each day, whatever stage the work has reached
+**7.** The secretary has chosen Skyros, and asks for something to do there on a free afternoon. What should Nikos ask Claude for? *Choose one.*
 
-**10.** A team runs the same brief in two apps and gets different results. What is the most useful next step? *Choose one.*
+- **A.** "One plan that most visitors to Skyros like, with times and price"
+- **B.** "A list of all that is open to a wheelchair on that afternoon"
+- **C.** "Five ideas of different kinds, all possible with a wheelchair"
+- **D.** "One plan that works with a wheelchair, with times and price"
 
-- **A.** Use the result from the app the team trusts more for this work
-- **B.** Pick the more detailed result: it covers more ground
-- **C.** Compare both against the brief's outcome and the source files
-- **D.** Merge the two after a person checks the parts where they agree
+#### Single questions
 
-**11.** Which line belongs in a brief, as a control rather than a method? *Choose one.*
+**8.** Every month, a manager asks Claude for "an update to our client about the project". The updates are polite, but could go to any client. What should the manager add first? *Choose one.*
 
-- **A.** "First open the file, then sort it by date, then total each month"
-- **B.** "Hold any invoice over 5,000 for the finance manager's approval"
-- **C.** "Think step by step, and take your time before you answer me"
-- **D.** "You are an expert accounts clerk with twenty years of experience"
+- **A.** What was promised last month, and what has changed since then
+- **B.** A line that says, "Be concrete, and avoid empty sentences"
+- **C.** A role, such as, "You are an experienced project manager"
+- **D.** A good update that was written for another client last year
 
-**12.** A brief worked well in a long chat. Why test it again in a fresh chat? *Choose one.*
+**9.** A bus operator runs one brief in two apps, to count the late buses in May. One app reports 114, and the other 131. The brief says what "late" means. What should the planner do? *Choose one.*
 
-- **A.** A fresh chat uses a newer model, so its result is a fairer test
-- **B.** A fresh chat is faster, so the brief can be tested many more times
-- **C.** A fresh chat has more room, so the brief can be made longer there
-- **D.** To show the brief carries all it needs, not the earlier turns
+- **A.** Run both apps again, and use the number that comes twice
+- **B.** Report 131, because it is safer to show too many than too few
+- **C.** Take the rows that differ, and test them against the brief
+- **D.** Ask each app how it counted, and use the better explanation
 
-**13.** A prompt for a client update keeps producing generic advice that could apply to anyone. What is the most likely cause? *Choose one.*
+**10.** A brief works well for its author, who built it in a long chat. A colleague runs it in a new chat with the same files, and gets a weak result. What should the author do first? *Choose one.*
 
-- **A.** It gives too little context about the situation, data and reader
-- **B.** The model's effort setting is too low for a client-facing piece of work
-- **C.** It lacks a line telling Claude to avoid being generic in its answer
-- **D.** The chat is too long, so the model has stopped reading the prompt
+- **A.** Move the brief to a stronger model, which needs fewer details
+- **B.** Give the colleague the whole old chat, to read before the next run
+- **C.** Ask the colleague to run it again, because results can differ
+- **D.** Look for what was only said in the chat, and add it to the brief
+
+**11.** A brief says, "Name every risk of the project" and "Write at most half a page". The director reads only half a page. Some results are too long, and others leave out a large risk. What is the best change? *Choose one.*
+
+- **A.** "Name every risk in half a page, and tell me which rule you broke."
+- **B.** "Name the five risks that could cost the most, in half a page."
+- **C.** "You MUST name every risk, and you MUST stay under half a page."
+- **D.** "Name every risk, and use as much space as you need for them."
+
+**12.** Claude must copy 200 scanned order forms into a sheet. Another program reads the sheet at once. It accepts empty fields, and has a column for remarks. Some forms are hard to read. Which two lines does the brief need most? *Choose two.*
+
+- **A.** "Use the columns and the names that suit these forms best."
+- **B.** "Write each date like 2026-05-31, and each amount like 120.00."
+- **C.** "If a field can't be read, leave it empty and mark the row."
+- **D.** "If a field can't be read, use the value that fits best."
+
+**13.** Claude will sum up 1,900 old contracts with a new set of rules. A lawyer must read each summary, and can read 100 a day. How should the job be run? *Choose one.*
+
+- **A.** All in one night, and the lawyer then reads 100 of them a day
+- **B.** 100 at a time, and the next 100 after the lawyer's corrections
+- **C.** 100 at a time, and the lawyer starts when the last group is done
+- **D.** All in one night, with ten helpers that take 190 contracts each
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all thirteen</summary>
 
-**1. C.** A vague result usually means the outcome wasn't defined. Context (A), format (B) and constraints (D) matter, but without a "done when" sentence Claude doesn't know what finished looks like. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**1. C.** The page needs a text for each course (constraint 3). Only the fee sheet lists all 51, and anyone can count the codes. (A) gives 48 texts, because three outlines describe two courses each. Three courses would be missing. (B) tests the import on Thursday. Claude's work ends before that, on Tuesday. (D) names a good wish, but two readers can disagree about it, and Claude can't test it. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part, "Outcome: what done looks like"](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/#outcome-what-done-looks-like)
 
-**2. A.** When sources conflict, the brief's context must name the authority. A checking rule (B) or a "done when" (C) doesn't say which source, and showing dates (D) displays the problem without fixing it. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**2. B.** The import stops at an empty field (constraint 1), but a course can be added later (constraint 2). A second file keeps the text safe, and the other courses go on. (A) fills the gap with a guess that looks like a fact. Farhana may not see it on the hidden page. (C) is the usual advice, and right when a person reads the file, or a program that takes gaps. Here one empty field stops the import. (D) is right when Farhana is near. Here nobody answers on Tuesday, and on Thursday there would be nothing to import. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part, "Constraints: the rules, and how far it may go"](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/#constraints-the-rules-and-how-far-it-may-go)
 
-**3. D.** Iterate by changing the part that failed. More context (A), a full rewrite (B) or a model change (C) doesn't target the cause. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
+**3. C.** A program reads the spreadsheet next, and it stops at anything beyond the four columns (constraint 1). The remarks are for a person, so they go to another place. (A) is handy for a person, but the import stops at the first row. (B) keeps each remark beside its text, which helps a person. For the program, a fifth column is one too many. (D) is good for a reader who checks course by course. The program can't take it. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part, "Format: the shape its next reader needs"](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/#format-the-shape-its-next-reader-needs)
 
-**4. A.** Decompose into stages with a check between them, so early errors are caught. A bigger prompt (B), more effort (C) or a check at the end (D) keeps the single-shot risk. *Domain 1: Task Definition and Prompting. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
+**4. C.** One constraint asks Claude to make each course sound exciting, and Claude does so. The line that causes the fault is the part to change. (A) is right when the outlines are wrong. The facts are right, and only the tone isn't. (B) is right when Claude makes the wrong thing. It knows that it must write course texts, and it does. (D) is right when the examples are all alike and Claude copies them. Here they already come from different subjects, in a calm style. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
 
-**5. C.** A "done when" sentence defines the outcome with things you can check. "Reads well" (A), "clear and accurate" (B) and "the manager is happy" (D) can't be checked before review. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**5. A.** The secretary's choice changes everything that follows (constraint 1), and the answer comes within an hour. A plan made before it could be for the wrong island. (B) must happen too, but as the only stop it comes too late. The days could be planned for an island that nobody chose. (C) asks Nikos to follow each step. No decision depends on a single offer. (D) waits for 17:00 each time. Three such waits take longer than the 48 hours, and the head doesn't choose the island. *Domain 1: Task Definition and Prompting. Read:* [5.3 Decompose complex requests, "Three ways to split it"](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/#three-ways-to-split-it)
 
-**6. B.** Content rules and limits are constraints. The outcome (A), context (C) and format (D) don't hold what must be left out. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**6. C.** Asteria's price is for a room with two people, and the others are for one person. The brief doesn't say this, so Claude compares two different things. (A) ends the problem quickly, but the union loses a good offer because of a price that was read wrongly. (B) is right when a hotel is really too expensive. For one person, Asteria costs about the same as the others. (D) is right when one hotel offers more than the others. Here all nine prices include the same meals. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate, "Every failure has a part"](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/#every-failure-has-a-part)
 
-**7. A.** Steps that policy or law requires are controls the brief names. Leaving it to the method (B) or the review (C) lets it be missed, and a column (D) records an approval without requiring one. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**7. D.** For a small point like this, the secretary wants one ready proposal. Four members use a wheelchair, so this limit must be in the request from the start. (A) has the right form, but it leaves out the four members. The plan may then need to be made again. (B) is useful for a guide on the island. Here it hands the work of choosing to the secretary. (C) is the best request when somebody wants to choose. This secretary wants to say yes or no. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate, "Set each part as tight as the task needs"](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/#set-each-part-as-tight-as-the-task-needs)
 
-**8. A, D.** Change the part that failed and rerun; don't change everything (B). A different app (C) doesn't fix the brief. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
+**8. A.** The updates are general because Claude has no facts about this client. Only the facts can make them concrete. (B) asks for facts that Claude doesn't have. It can then only make them up. (C) can change the voice. It brings no fact about the project. (D) shows a good form, and is a fine second step. Its facts belong to somebody else. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part, "Context: who it is for, and which source wins"](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/#context-who-it-is-for-and-which-source-wins)
 
-**9. B.** Decompose with a check between stages. A check only at the end (A) lets early errors spread, the start (C) comes before there is anything to check, and a daily check (D) isn't tied to the stages. *Domain 4: Workflow Design and Integration. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
+**9. C.** The brief gives the rule and the file gives the times, so each doubtful row can be decided. Seventeen rows or a few more are quick to check. (A) measures which app repeats itself. A repeated mistake is still a mistake. (B) is a choice about risk, and not a count. The operator would report buses that weren't late. (D) helps to find the cause, but a clear explanation can describe a wrong count. *Domain 2: Output Evaluation and Quality Control. Read:* [5.4 Run the brief in your own app, "What stays the same"](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/both-ai-vendors/#what-stays-the-same)
 
-**10. C.** Judge both against the brief and the sources. Trust (A), detail (B) and agreement, even when a person checks it (D), aren't evidence. *Domain 2: Output Evaluation and Quality Control. Read:* [5.4 Run the brief in your own app](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/both-ai-vendors/)
+**10. D.** The old chat gave Claude facts that the brief doesn't hold. In a new chat they are missing, and Claude has to guess. (A) may guess better, but it still has to guess. (B) passes on the facts, but the colleague must find them, and the next person has the same problem. (C) is worth a try for a small difference. It doesn't bring the missing facts back. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate, "Iterate, restart or change approach"](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/#iterate-restart-or-change-approach)
 
-**11. B.** A brief states controls (limits, approvals, what never happens) and leaves the method to the worker. Step-by-step instructions (A) are method, and a thinking request (C) or a persona (D) doesn't control anything. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**11. B.** The two rules pull against each other. The new line says which risks count, so both can be followed. (A) shows the conflict each time, but doesn't end it. (C) makes both rules louder, and they still can't be followed together. (D) ends the conflict, but the director won't read a longer text. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part, "Where an instruction goes"](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/#where-an-instruction-goes)
 
-**12. D.** In a long chat, earlier turns may be doing work the brief should do; a fresh chat proves the brief stands alone. The model (A), speed (B) and room (C) aren't the reason. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
+**12. B, C.** Copying facts leaves nothing open. A gap must look like a gap, and the program needs the same form in each row. (A) is good when Claude explores new data. Here the program expects columns that are already fixed. (D) fills the sheet, but a guess looks just like a real value. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate, "Set each part as tight as the task needs"](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/#set-each-part-as-tight-as-the-task-needs)
 
-**13. A.** Generic output usually means generic input: name the situation, the source data and the reader. Effort (B) doesn't add facts, a request not to be generic (C) still gives none, and a long chat (D) isn't the usual cause. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**13. B.** The rules are new, so the first group will show what is wrong with them. Each correction then improves all the groups after it. (A) saves nothing, because the lawyer's reading sets the speed. A mistake in the rules would be in all 1,900. (C) has the right size of group, but nobody learns from one group before the next. (D) is faster, but it spreads a mistake in the rules in the same way. *Domain 4: Workflow Design and Integration. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
 
 </details>
 

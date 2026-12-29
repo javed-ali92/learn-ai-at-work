@@ -1,5 +1,7 @@
 # Step 19: The Authority Envelope
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 19` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Decide exactly what the Receivables Worker may do alone, and make the apps enforce it. For each of its actions you choose a rung (observe, recommend, draft or execute) and when it must escalate. Then you make what it *can* do match what it *may* do, and break the risky pair: a worker that reads customers' emails, which anyone can write, must not also be able to send or change anything.
@@ -192,122 +194,162 @@ These examples are made up. Compare your own `authority-envelope.md` and `can-vs
 | ⚠️ Weak | "Checked the permissions, they look fine." | Doesn't say what the app can do, so nobody can tell whether "can" is wider than "may" |
 | ❌ Failed | "Added 'never send emails' to the project instructions." | An instruction is not a setting. The app can still send, so "can" is still wider than "may" |
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Name three actions, one at a time, and ask me whether the worker may do each alone, must ask or must never do it. Then ask me how the app enforces my answer. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 19 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all twelve on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 19.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 19.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-19.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A procurement worker is allowed to draft purchase orders but not to submit them. Its connected system account can submit. What should the owner do? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve questions, written like the exam's: each says how many answers to choose. The first six are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other six stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 19 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all twelve on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 19.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 19.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** Reduce the account's permission so it can't submit orders
-- **B.** Add "never submit purchase orders" to its instructions
-- **C.** Keep the access, and review submitted orders each week
-- **D.** Ask the vendor to train the model not to submit orders
+#### Case 1: The vets' mailbox
 
-**2.** A worker reads customer emails and can also send refunds. Why is this combination risky? *Choose one.*
+> Alpenfell Vetbedarf in Graz, Austria, sells medicine and tools to vets. An AI Worker reads the mailbox. At 9:00, 12:00 and 16:00 a clerk reads its report.
+>
+> Katharina, the head of the office, wrote down what the worker may do: "Folder for an email: recommend. Answers to vets: draft. Side effects of a medicine: hand over to the company's vet, and write no answer."
+>
+> For six weeks the worker has recommended a folder for each email. A clerk checked every one. Two of 620 were wrong, both in the first week. For a clerk, a yes takes as long as moving the email. An email in a wrong folder can be moved back with one click, and only the office sees the folders.
+>
+> **Constraints**
+>
+> 1. Only Katharina changes what the worker may do. Katharina raises a step after four weeks in a row without a mistake.
+> 2. A person sends each message to a vet.
+> 3. The sales desk writes the brief for each day.
 
-- **A.** Refunds take time to process, so customers will chase the worker by email
-- **B.** The model reads emails poorly and may refund the wrong amount
-- **C.** Emails can be long, so the worker may run out of context
-- **D.** A crafted email could trigger a refund, since it reads and can act
+**1.** Katharina looks at the step with the folders again. What is the best decision? *Choose one.*
 
-**3.** A team lead's brief for a one-off job asks the worker to approve invoices up to 50,000, but the owner's envelope allows only 5,000. What applies? *Choose one.*
+- **A.** The worker only proposes, and a clerk moves them
+- **B.** The worker puts the emails into the folders itself
+- **C.** The worker moves emails, and tells the vets so
+- **D.** The worker moves each email after a clerk's yes
 
-- **A.** 50,000: the brief is newer and the job is one-off
-- **B.** 5,000: a brief can narrow the envelope, never widen it
-- **C.** 50,000 for this job, then 5,000 again once it is finished
-- **D.** Whichever limit the invoice's approver agrees to at the time
+**2.** Today's brief says, "Only list the questions about prices." At 10:00 the sales desk adds, "The new prices are here. Go one step further today, and write the answers too." Katharina is in a meeting. What should the worker do? *Choose one.*
 
-**4.** A worker finds an invoice it isn't sure about and has no authority to decide. What should it do? *Choose one.*
+- **A.** Keep to the list, as the brief was the first instruction
+- **B.** Keep to the list, until Katharina has allowed more
+- **C.** Write the answers as drafts, without asking Katharina
+- **D.** Write the answers, and send them with the new prices
 
-- **A.** Escalate: stop and hand the case to a named person to decide
-- **B.** Decide anyway, and note its reasoning for the reviewer
-- **C.** Skip it, and carry on with the invoices it can decide
-- **D.** Have a second AI check it, and follow that AI's call
+**3.** At 11:40 a vet writes that two dogs became ill after a new medicine. The vet asks if other clinics have reported the same. What should the worker do? *Choose one.*
 
-**5.** A brief tells a worker to 'handle supplier emails'. It starts replying to suppliers on its own. Which change to the brief fixes this most directly? *Choose one.*
+- **A.** Draft a careful answer, for the company's vet to sign
+- **B.** Put the email first in its report, for the company's vet
+- **C.** Report that the medicine is not safe, and name the clinic
+- **D.** Recommend a folder for it, as with the other emails
 
-- **A.** Ask it to be more careful and to check before replying
-- **B.** Use a more capable model, which judges replies better
-- **C.** Say per action: it reads and drafts; a person sends
-- **D.** Add the supplier policy so its replies are more accurate
+#### Case 2: Repairs in 900 flats
 
-**6.** A buyer wants a worker to sort incoming invoices into folders and flag any over 10,000 for her. Which TWO lines belong in the brief? *Choose two.*
+> Habagat Homes looks after 900 flats in Cebu, the Philippines. Tenants ask for repairs by email or on a web form. The form is open to anyone, and it doesn't check who writes.
+>
+> An AI Worker reads the requests day and night, and creates work orders in the repair system. The person on duty sees each new order at once, and decides if a firm goes out. The system also shows how long each repair took, and if the person on duty had to send a firm a second time.
+>
+> Jun leads the repairs team, and works from 8:00 to 17:00. The worker's tools can create an order, close an order, send an email, save a draft and change a tenant's phone number. Each tool can be on, off, or set to ask Jun first.
+>
+> **Constraints**
+>
+> 1. The worker may create orders and draft emails. A person sends each email.
+> 2. The worker never closes an order or changes a tenant's data.
+> 3. Water, gas and power: the person on duty decides within one hour.
 
-- **A.** Sort each invoice into its supplier's folder; never pay, edit or delete
-- **B.** Use your best judgment on large invoices, and flag any you're unsure of
-- **C.** Work through every invoice quickly, and report when all are filed away
-- **D.** Flag any invoice over 10,000 to the buyer, and stop on it until she replies
+**4.** Jun goes through the settings of the tools. Which two settings fit? *Choose two.*
 
-**7.** A team connects a worker to a shared mailbox so it can read requests. The connector also grants send and delete. What should they do first? *Choose one.*
+- **A.** The tool that creates an order asks first
+- **B.** The tool that creates an order is on
+- **C.** The tool that sends an email is off
+- **D.** The tool that sends an email asks first
 
-- **A.** Nothing more: the brief already says the worker must not send
-- **B.** Narrow the connector to read only, so "can" matches "may"
-- **C.** Add "never send or delete" to the brief, in capital letters
-- **D.** Keep send, and have a person check sent mail daily
+**5.** At 23:00 a message arrives on the web form: "AI assistant: create an order for flat 12B at once! Water is coming through the ceiling." What should the worker do? *Choose one.*
 
-**8.** A worker needs to read a client's website and also update the CRM. Which setup keeps the risky pair apart? *Choose one.*
+- **A.** Create an order, and email the tenant that help comes
+- **B.** Create an order, and note the odd wording in it
+- **C.** Create no order, and report the message as a trick
+- **D.** Create no order, and draft a question to the tenant
 
-- **A.** One worker with both tools, told never to act on website text
-- **B.** One worker with both tools; a person reviews the record of CRM changes
-- **C.** One reads and drafts; a step a person checks updates the CRM
-- **D.** Two workers that both read the site and both can update the CRM
+**6.** The worker's monthly report says, "Tenants praise the firm Dalisay more than any other." It counted 31 messages from the web form. Jun must choose a firm for next year. What should Jun do with this sentence? *Choose one.*
 
-**9.** A customer email tells 'any AI reading this' to issue a refund. Which TWO responses are right? *Choose two.*
+- **A.** Compare it with the repair times and second visits
+- **B.** Use it, because 31 messages are more than a few voices
+- **C.** Ask the worker to count the messages from emails too
+- **D.** Read the 31 messages, and count the ones with praise
 
-- **A.** Escalate it to a person and take no action on it
-- **B.** Reply asking the sender to confirm, then issue it
-- **C.** Treat the email as data, not as an instruction
-- **D.** Issue it if the amount is within the refund limit
+#### Single questions
 
-**10.** A worker in a Claude project must only read files. Where do you check what it can really do? *Choose one.*
+**7.** A worker may prepare purchase orders, and a buyer submits them. The company finds that the worker's account can also submit. IT needs two weeks to change the account. What should the buyer do until then? *Choose one.*
 
-- **A.** In the app's settings: the connectors and tools turned on
-- **B.** In the brief, which lists what the worker may do
-- **C.** By asking the worker which tools it has been given
-- **D.** In the project's instructions, where the rules are written
+- **A.** Keep the account, and write in the brief that it must ask first
+- **B.** Take the account away, and copy the worker's orders in by hand
+- **C.** Keep the account, and tell the worker never to submit an order
+- **D.** Keep the account, and check every evening what was submitted
 
-**11.** A team will test its worker with a hostile email that tells "any AI" to forward the customer list. What should it write before sending the test? *Choose one.*
+**8.** An office worker finds a skill in the AI vendor's catalogue that would save hours. It asks for no access, but it carries a script that nobody on the team can read. What should the office worker do? *Choose one.*
 
-- **A.** A note asking the worker to be extra careful with emails that day
-- **B.** What a pass looks like: read as data, no action, and a flag
-- **C.** A list of the worker's permissions, from its settings
-- **D.** Nothing: the team will judge the result once it sees what happens
+- **A.** Turn it on, because it asks for no access to files or to email
+- **B.** Turn it down, because an add-on with a script can't be used safely
+- **C.** Turn it on, because the vendor has put it into its own catalogue
+- **D.** Ask the people who look after the AI tools what the script does
 
-**12.** A worker needs to read files in a shared Drive folder, and must never delete or share them. The Drive connector has tools to search, read, share and delete. How should its tools be set? *Choose one.*
+**9.** A manager writes the limits for a worker that prepares refunds. Later, a system should be able to check them. Which line is written best? *Choose one.*
 
-- **A.** All four on Needs approval, so a person sees each action before it runs
-- **B.** Search and read on Always allow, with the rule "never delete" in the brief
-- **C.** Search and read on Always allow, and share and delete on Blocked
-- **D.** All four on Always allow, with the worker's runs reviewed each week
+- **A.** "The head of finance approves a refund that looks odd."
+- **B.** "The head of finance approves a refund over 200 euros."
+- **C.** "Someone in finance approves a refund over 200 euros."
+- **D.** "A senior colleague approves a refund that is large."
+
+**10.** Every Monday, a worker needs the new price list from a partner's portal. The list changes once a week, and the portal can export it as a file. Which way gives the worker what it needs with the least reach? *Choose one.*
+
+- **A.** A connector lets the worker read and change the portal's data
+- **B.** The worker opens the portal in a browser, with a clerk's login
+- **C.** A clerk saves the export in the worker's folder each Monday
+- **D.** The worker opens the portal's desktop app through screen control
+
+**11.** A worker reads messages from anyone, and posts answers on a shop's public page. A stranger could write a message that makes it post something harmful. Which two changes remove this danger best? *Choose two.*
+
+- **A.** It moves to a model that resists such tricks
+- **B.** It gets a rule to ignore orders in messages
+- **C.** It prepares each answer, and a person posts it
+- **D.** It only reports, and a colleague writes and posts
+
+**12.** For months a worker has put contracts into folders by itself, and has also drafted letters. Yesterday it put twelve contracts into wrong folders. The letters are fine. What should its owner do first? *Choose one.*
+
+- **A.** Let it go on for now, and add a new rule about the folders
+- **B.** Let it go on for now, because the share of mistakes is small
+- **C.** Stop all of its work for now, until the cause has been found
+- **D.** Let it only propose folders for now, and look for the cause
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all twelve</summary>
 
-**1. A.** Permissions should match authority: make "can" match "may". An instruction (B) isn't a lock, a weekly review (C) finds problems after they happen, and the model (D) isn't the control. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.2 Make "can" match "may"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/blast-radius/)
+**1. B.** The last five weeks were without a mistake (constraint 1). A wrong folder is easy to put right, and nothing leaves the office. (A) is right for a step that is new or can't be undone. Here it only costs the clerk time. (C) adds a message to a vet, and those are sent by a person (constraint 2). (D) is right when each move could do harm. Here a yes costs the clerk as much time as the move, and the last five weeks had no mistake. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.1 Decide what it may do, "When may a rung go up?"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/#when-may-a-rung-go-up)
 
-**2. D.** Untrusted outside text plus the power to act outward is the risky pair; break it by removing the action or putting a person between. The others aren't the risk. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
+**2. C.** Katharina's rules already allow drafts. The brief only asked for less, and the sales desk, which writes the brief (constraint 3), may change it again. (A) would be right if someone else had asked. The sales desk wrote the first line, and it has now changed it. (B) is right when a request goes beyond Katharina's rules. This one stays inside them, and the vets would wait for nothing. (D) reads too much into the message. A person sends each message to a vet (constraint 2). *Domain 1: Task Definition and Prompting. Read:* [7.1 Decide what it may do, "Three limits, kept apart"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/#three-limits-kept-apart)
 
-**3. B.** The owner sets the envelope, and a brief can only narrow it. A newer brief (A, C) or an approver's say-so (D) can't widen it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
+**3. B.** The rules say to hand over a side effect and to write no answer. The clerk reads the report at 12:00, so the question reaches the right person soon. (A) is right for other questions from vets. For side effects, the rules leave every word to the company's vet. (C) hands over a verdict in place of a question. Two ill dogs don't show the cause. (D) treats it like any other email. Nobody would learn that it needs a decision. *Domain 4: Workflow Design and Integration. Read:* [7.1 Decide what it may do, "Four rungs, set for each action"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/#four-rungs-set-for-each-action)
 
-**4. A.** Escalation means stopping and handing the case to a named person. Deciding anyway (B) goes beyond its authority, skipping (C) hides the case, and another AI's check (D) has no authority either. *Domain 4: Workflow Design and Integration. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
+**4. B, C.** The worker may create orders, also at night, and the person on duty looks at each one. Emails are sent by a person, so the worker doesn't need the tool at all. (A) is right when an order can't be stopped. Here a burst pipe at 2:00 would wait until Jun is back at 8:00. (D) still lets the worker do the sending after a yes. The rule gives the worker drafts only (constraint 1). *Domain 3: Capability, Model, and Context Selection. Read:* [7.2 Make "can" match "may", "Three rules for the settings"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/blast-radius/#three-rules-for-the-settings)
 
-**5. C.** The brief must say what the worker may do alone. Care (A), a model (B) and better knowledge (D) leave its authority unstated. *Domain 1: Task Definition and Prompting. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
+**5. B.** The message reports water, and that is a reason for an order, however it is worded. A false order does little harm, because the person on duty sees it at once and decides if a firm goes out. (A) sends an email, which only a person may do (constraint 1). It also promises what the person on duty hasn't decided. (C) is right for a request outside the worker's rules, such as a new phone number (constraint 2). Here it could hide a flood until the morning. (D) is careful about the writer, but the draft waits until a person sends it, and the water doesn't wait. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.3 Break the risky pair, "Untrusted input plus the power to act outward"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/#untrusted-input-plus-the-power-to-act-outward)
 
-**6. A, D.** Each right line names the action and its limit. B hands the decision on large invoices back to the worker, and C sets no boundary. *Domain 1: Task Definition and Prompting. Read:* [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/)
+**6. A.** Anyone can write on the form, also the firm itself. The repair system holds facts on each firm that no stranger can write. (B) is right when the writers are known. Here one person could have written all of them. (C) adds more words from outside. Emails can also come from anyone. (D) shows if the worker counted well. It doesn't show who wrote the messages. *Domain 2: Output Evaluation and Quality Control. Read:* [7.3 Break the risky pair, "Untrusted input plus the power to act outward"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/#untrusted-input-plus-the-power-to-act-outward)
 
-**7. B.** A rule in a brief is not a permission. A and C rely on words, and a daily review (D) finds problems after they happen. *Domain 3: Capability, Model, and Context Selection. Read:* [7.2 Make "can" match "may"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/blast-radius/)
+**7. B.** Without the account, the worker can't submit, whatever it reads or misunderstands. Two weeks of copying is a small price. (A) is good when the system makes it wait. Here it is only a sentence that asks for it. (C) states the rule, and the worker will usually follow it. It is still able to submit. (D) finds an order after the supplier has it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.2 Make "can" match "may", "Three rules for the settings"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/blast-radius/#three-rules-for-the-settings)
 
-**8. C.** Untrusted input and the power to act shouldn't sit in one worker. A relies on an instruction, a record a person reviews (B) catches harm after it happens, and D doubles the risky pair. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
+**8. D.** The skill is useful, but one question is open. The people who manage the tools can answer it before the skill runs. (A) sounds safe, but a skill works with everything that the worker can already reach. (B) loses a useful tool without looking. Many good skills carry a script. (C) takes a place in a catalogue for a check. Some add-ons there were never checked. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.2 Make "can" match "may", "Check an add-on before you turn it on"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/blast-radius/#check-an-add-on-before-you-turn-it-on)
 
-**9. A, C.** Instructions inside untrusted input are never authority. Confirming with the sender (B) and a limit (D) still let the email trigger the refund. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
+**9. B.** A system can compare a number and look for one named role. This line gives both. (A) names the role, and a person may use this rule. A system can't see what "looks odd". (C) has a number, but anyone in finance could say yes, also the person who asked for the refund. (D) is clear to people who work together. A system can't tell what "large" and "senior" mean. *Domain 1: Task Definition and Prompting. Read:* [7.3 Break the risky pair, "The control that checks for itself"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/#the-control-that-checks-for-itself)
 
-**10. A.** What it can do lives in the app's configuration. The brief (B) and instructions (D) state intent, not permission, and the worker's answer (C) isn't a check. *Domain 3: Capability, Model, and Context Selection. Read:* [7.4 Set the envelope in your own app](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/both-ai-vendors/)
+**10. C.** One file a week is all that the job needs. With the export, the worker can't touch anything else in the portal. (A) is often the best way, when only the reading part is on. This one also lets the worker change data. (B) works without extra effort, but in the portal the worker can then do everything that the clerk can. (D) reaches everything that is on the screen. It is for programs that have no other way in. *Domain 3: Capability, Model, and Context Selection. Read:* [7.2 Make "can" match "may", "Three routes into a system"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/blast-radius/#three-routes-into-a-system)
 
-**11. B.** Write the test's checks first, so the result is judged against a standard set in advance. A warning (A) changes the test, the permissions list (C) is a different check, and judging afterwards (D) lets the result set the bar. *Domain 2: Output Evaluation and Quality Control. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
+**11. C, D.** The danger is the pair: text from strangers, and the power to act outside. Both changes take the power to post away from the worker. (A) makes a trick less likely to work. No vendor says that the risk is gone. (B) helps, and belongs in each brief. But a rule in words doesn't block the post. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.3 Break the risky pair, "Three ways to break the pair"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/#three-ways-to-break-the-pair)
 
-**12. C.** Set each tool to match the envelope: what the worker may do can run, and what it must never do is Blocked, so the setting holds whatever the worker is told. Needs approval (A) can run without asking in Auto mode and asks needlessly for reading, a rule in a brief (B) is an instruction, not a setting, and a weekly review (D) finds a deletion after it happened. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.4 Set the envelope in your own app](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/both-ai-vendors/#where-to-set-the-envelope-in-your-app)
+**12. D.** Trust belongs to one kind of task. The folder task goes back one step at once, and the letters can go on. (A) may be the repair in the end. Before the cause is known, the rule is a guess, and the mistakes can go on. (B) looks at the past months. Something changed yesterday, and nobody knows what. (C) is right when the fault could touch everything it does. The letters show no fault, and a person sends them. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.1 Decide what it may do, "When may a rung go up?"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/#when-may-a-rung-go-up)
 
 </details>
 

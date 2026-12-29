@@ -42,7 +42,7 @@ You don't need every part of the method on day one. In [Step 00](../step-00-read
 
 1. Read Copperleaf's ask and say in one sentence what "done" means.
 2. Fork and clone the repo, and link the folder to a Claude project that is told never to commit or push.
-3. In the project's main chat, paste the step's prompt: it is your brief. The coordinator starts a thread for the job and reports back; open the thread to read its full result.
+3. In the project's main chat, ask Claude to teach you the step, and go through its prompt together: it is your brief. The coordinator starts a thread for the job and reports back; open the thread to read its full result.
 4. Check the result yourself, as the step's **Check it** section shows.
 5. Read the changes in GitHub Desktop, then commit and push them yourself (and tag the end of each milestone).
 

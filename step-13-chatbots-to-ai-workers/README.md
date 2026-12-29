@@ -1,5 +1,7 @@
 # Step 13: From Chatbots to AI Workers
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 13` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 See Copperleaf's receivables work the way Part I of the book sees it. You place each receivables job on the ladder of interaction, from a single answer to a role held every week, then write five short briefs for jobs on the ladder, run each one, check it, and hand one real task off to run on its own in your app.
@@ -206,122 +208,164 @@ For the briefs with one right answer: the credit limits in `customers.csv` add u
 
 </details>
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Name four jobs from Copperleaf, one at a time, and ask me where each belongs on the ladder. Then ask me why more freedom isn't always better. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 13 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all twelve on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 13.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 13.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-13.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A team wants Claude to reconcile a bank statement every week, keep a record of what it found, and pick up next week where it left off. What is this asking for? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve questions, written like the exam's: each says how many answers to choose. The first six are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other six stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 13 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all twelve on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 13.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 13.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** Continuity, execution and persistence from one week to the next
-- **B.** A single, very detailed query that covers every week's reconciliation at once
-- **C.** A larger context window, so last week's chat stays in view
-- **D.** A better prompt, saved and pasted into a new chat at the start of each week
+#### Case 1: The thirty-day list
 
-**2.** A product announcement says a new AI "works autonomously." A manager wants to know what that means for her team. What is the best question to ask about it? *Choose one.*
+> An insurance broker in Cluj looks after the policies of 900 small companies. A policy is a contract with an insurer, mostly for one year.
+>
+> Ioana set up an AI task in the cloud. Every night at 2 a.m., it reads the table of policies on the firm's cloud drive, and lists the policies that end within 30 days. The table has no names of persons in it, and new policies enter it only on the first working day of a month. The list arrives in the task's conversation, in Ioana's account.
+>
+> Three advisers work in this table all day, and phone the companies whose policies end soon. In November, new clients send in old contracts, some with 300 pages. They land in a folder on the cloud drive. One or two come nearly every day, often after 6 p.m., when Ioana has gone home.
+>
+> **Constraints**
+>
+> 1. The advisers start at 8 a.m. They can open the cloud drive, but not Ioana's account, and have no AI account of their own.
+> 2. The office computers are switched off from 6 p.m. to 8 a.m.
+> 3. The task at 2 a.m. may read everything on the cloud drive. It may write only in one column of the table of policies.
 
-- **A.** How many parameters does the model have, compared with last year's?
-- **B.** Has an independent reviewer checked its scores on the public benchmarks?
-- **C.** Is it built on the newest model the vendor has released this year?
-- **D.** Where does it run, what does it keep, and who approves its actions?
+**1.** The advisers want the list each morning without asking Ioana. Where should the task put it from now on? *Choose one.*
 
-**3.** An analyst hands Claude a long task to run on its own and comes back later. What should she check first when she returns? *Choose one.*
+- **A.** In a shared folder on the cloud drive, as a new file
+- **B.** In the table of policies, as a mark beside each one
+- **C.** In the task's conversation, as it does today
+- **D.** In a folder on the advisers' office computer
 
-- **A.** Where the result was saved, and whether it did what she asked
-- **B.** Whether the task ran for the full time she expected it to take
-- **C.** That the chat is still open, so the task's work hasn't been lost
-- **D.** Whether memory was on, so the task kept notes as it went along
+**2.** Ioana will be on holiday from 9 to 15 November. The account is locked for these seven days, so the task can't run. How do the advisers get what they need? *Choose one.*
 
-**4.** The same request ("summarise last quarter's sales") goes to Claude in a chat and to a scheduled job. Why might the results differ? *Choose one.*
+- **A.** The advisers go on with the marks from the last normal run
+- **B.** One adviser gets the password to Ioana's account for the week
+- **C.** The last run before the holiday covers the next 37 days
+- **D.** One adviser runs the saved instructions in their own account
 
-- **A.** Scheduled jobs use a cheaper model, so their summaries are less exact
-- **B.** The chat sees more recent sales data, because it runs in real time
-- **C.** They run in different places, with different files, tools and state
-- **D.** Results always vary between runs, so the difference means nothing
+**3.** Before the first phone call to a new client, an adviser needs a list of the gaps in the old contract. How should Ioana set this up? *Choose one.*
 
-**5.** A team uses web search for a quick fact, a chat to draft an email, a task to check a folder of invoices overnight, and a worker for weekly reviews. Which is highest on the ladder? *Choose one.*
+- **A.** As a single task, which Ioana hands over for a contract
+- **B.** As a second task that runs each night, with its own brief
+- **C.** As a chat, in which the adviser asks about the contract
+- **D.** As a new line in the instructions of the task at 2 a.m.
 
-- **A.** The overnight invoice-checking task
-- **B.** The email-drafting chat
-- **C.** The quick web search
-- **D.** The weekly-review worker
+#### Case 2: Orders on a website
 
-**6.** A long job runs in the cloud while the analyst's laptop is off. Where must its results go? *Choose one.*
+> A dental group in Medellin has five clinics. Each week they type their stock into a sheet on the cloud drive. Four clinics do this late on Wednesday, up to midnight. The fifth does it on Thursday, between 7 and 7:30 a.m. Then Mariela orders what is missing on a supplier's website. The website has no connection for other software, so somebody must sign in and click.
+>
+> Two AI tools could help. The browser tool works on Mariela's computer, with the logins of the browser that it uses. The cloud tool runs at any hour, also on a schedule. It reaches the cloud drive, and any app that has a connection. It needs five minutes to list the missing goods.
+>
+> Mariela's usual browser is also signed in to the patients' records.
+>
+> An order that is sent twice counts as two orders. The website lists new orders only the next morning. The supplier's staff see them at once, and answer the phone all day. What is ordered by noon on Thursday arrives on Friday.
+>
+> **Constraints**
+>
+> 1. Patients' records must be out of reach for every AI tool.
+> 2. Mariela approves each order before it goes to the supplier.
+> 3. Mariela's computer is on from 8 a.m. to 5 p.m.
 
-- **A.** The laptop's downloads folder, synced when it next comes online
-- **B.** A lasting place she can reach later, such as a connected drive
-- **C.** The cloud job's own workspace, where it can be fetched later on
-- **D.** Memory, so the next chat she opens can recall what it produced
+**4.** Which tool should place the order with the supplier, and how? *Choose one.*
 
-**7.** Which TWO questions matter most when reading a new AI product announcement for your team? *Choose two.*
+- **A.** The cloud tool, with the login to the supplier's website in its brief
+- **B.** The cloud tool, through a connection to the supplier's website
+- **C.** The browser tool, in the browser that Mariela uses every day
+- **D.** The browser tool, in a second browser only for this supplier
 
-- **A.** Where does the work run, and what is kept?
-- **B.** Which benchmark scores did the vendor publish?
-- **C.** How many customers already use the product?
-- **D.** What control do you have over what it does?
+**5.** Mariela wants to find the list of missing goods ready at 8 a.m. on Thursday. How should it be made? *Choose one.*
 
-**8.** A user's chat with Claude about a project ended, and she starts a new chat. What carries over automatically? *Choose one.*
+- **A.** By the cloud tool, on Wednesday at 10 p.m.
+- **B.** By the cloud tool, on Thursday at 7:40 a.m.
+- **C.** By the cloud tool, on Thursday at 6 a.m.
+- **D.** By the browser tool, on Thursday at 7:40 a.m.
 
-- **A.** Only what was saved where the new chat can reach it
-- **B.** The whole earlier conversation: it is in the same project
-- **C.** Nothing at all: every chat starts completely empty
-- **D.** Everything, as long as she opens the new chat on the same day
+**6.** On Thursday at 10 a.m., Mariela approves an order. The tool clicks "Send", and the page stops with no answer. What should Mariela do first? *Choose one.*
 
-**9.** A manager wants a task that can run for hours without her watching. What is the key design question? *Choose one.*
+- **A.** Phone the supplier, and ask if the order is there
+- **B.** Let the tool click "Send" on the page once more
+- **C.** Ask the tool if the order was sent or not
+- **D.** Look for the order in the list on the website
 
-- **A.** How to make it run faster, so it finishes before she checks in
-- **B.** Which model is strongest, so it needs no checking at the end
-- **C.** Where it runs, what it may reach, and where it saves its result
-- **D.** How often to check in on it, so she can catch errors as they occur
+#### Single questions
 
-**10.** Why might a vendor's "agent" not be an AI Worker in the book's sense? *Choose one.*
+**7.** A task worked through the night on a list of 212 shop addresses. The new list has 212 rows. Its message says, "Done. All addresses are now correct." What shows best if this is true? *Choose one.*
 
-- **A.** It may do tasks when asked, but hold no role, limits or owner
-- **B.** It can use tools, while an AI Worker works only through chat
-- **C.** It runs on a cheaper model than an AI Worker is allowed to use
-- **D.** It answers questions, while an AI Worker only runs reviewed, approved jobs
+- **A.** Check that each row has a street, a house number and a town in it
+- **B.** Compare some addresses in the new list with the shops' own letters
+- **C.** Read the message to the end, and look at the steps that it describes
+- **D.** Ask the task to go through its list again, and to report any mistake
 
-**11.** A weekly cloud task finished its report on a borrowed machine, but nobody saved it anywhere lasting, and the machine was cleared. The worker still runs next week as usual. Which idea failed? *Choose one.*
+**8.** A firm's rule says that tenants' names may not go to an AI service. A manager connects a folder of rental contracts to an AI app and says, "That's fine, the files stay on our computer." Which reply is right? *Choose one.*
 
-- **A.** Continuity: the worker lost who it is when the machine was cleared
-- **B.** Persistence: the result was never kept somewhere it could be got back
-- **C.** Execution: the task should have run on one machine that stays on
-- **D.** All three, because clearing a machine resets the worker and its results
+- **A.** "What the AI reads usually goes to the cloud, so take the names out."
+- **B.** "That's right, if we delete the conversation on the day the work is finished."
+- **C.** "We should put the folder on a cloud drive with a password before we start."
+- **D.** "That's right, because the app opens the files on our computer and copies none."
 
-**12.** A property agency connects a folder on its office computer to Claude and asks for a summary of 40 leases. The manager says, "Nothing leaves the building, because the files stay on our computer." What is the best reply? *Choose one.*
+**9.** A company announces an AI that "works alone for your team". A team leader must say what it would mean for the team's control. Which two questions should they ask first? *Choose two.*
 
-- **A.** That is right, because a connected folder is only ever read on the computer it is on
-- **B.** That is right, as long as the conversation is deleted once the summary is finished
-- **C.** What Claude reads usually goes to the model in the cloud, so check that is allowed
-- **D.** Every file in the folder is copied to the cloud for good, so never connect a folder
+- **A.** Where are its results kept when a run has ended?
+- **B.** Whose account does it use when it does something?
+- **C.** How many teams like this one use it already?
+- **D.** How much better is it than the version before it?
+
+**10.** A clerk attaches 15 contracts, types "Can you help with these?", and gets one friendly paragraph. The clerk had hoped for a table of end dates, and says, "This app is too weak." What should change first? *Choose one.*
+
+- **A.** The request, so that it names the table and what goes in it
+- **B.** The model, so that a stronger one works out what is needed
+- **C.** The files, so that all of the contracts are in one document
+- **D.** The plan, so that the app has more features for documents
+
+**11.** The same words, "Add up this month's orders", go to a chat and to a nightly task. The chat gives the right sum. The task gives the sum of last month. Where should the team look first? *Choose one.*
+
+- **A.** At the model that each of the two was using
+- **B.** At the time that each of them had for the work
+- **C.** At the wording, which may need more detail
+- **D.** At the file that each of the two could open
+
+**12.** A cloud task handed back a report. The report mentions a table of details, which the task made but never handed over. Its machine has been cleared, and the team needs the table. What should they do? *Choose one.*
+
+- **A.** Ask in the same conversation for the table that it made
+- **B.** Run the job again, and name the table as a result
+- **C.** Copy the figures out of the report into a table by hand
+- **D.** Search the account for the table under the report's date
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all twelve</summary>
 
-**1. A.** Recurring work that carries on needs continuity, somewhere to run and somewhere to keep results. A single query (B) keeps nothing, a bigger context window (C) still ends with the chat, and a saved prompt (D) carries instructions but not last week's findings. *Domain 4: Workflow Design and Integration. Read:* [1.4 Continuity, execution and persistence](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/continuity-execution-persistence/)
+**1. B.** The advisers have the table open all day, and the task may write in one of its columns (constraint 3). So the result is saved where they can reach it. (A) is the usual place for a shared result. This task has no right to save a file there. (C) keeps the list safe, but only Ioana can open that account. (D) is a known place too, but these computers are off when the task runs at 2 a.m. *Domain 4: Workflow Design and Integration. Read:* [1.4 Continuity, execution and persistence](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/continuity-execution-persistence/)
 
-**2. D.** Read product claims through the paradigm: where it runs, what persists and what control exists. Parameters (A), benchmarks, however carefully checked (B), and model age (C) don't tell her how to manage it. *Domain 3: Capability, Model, and Context Selection. Read:* [1.6 The paradigm and the products](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/paradigm-and-products/)
+**2. C.** No new policies enter the table in that week, so everything is known before the holiday. Seven more days in the rule bring in each policy that would have come up while Ioana is away. (A) is easy, but it misses the policies that reach the 30 days during the week. (B) breaks the rule that each account belongs to one person, and the account is locked anyway. (D) is a good plan for a longer absence, but the advisers have no AI account (constraint 1). *Domain 5: Configuration and Knowledge Management. Read:* [1.4 Continuity, execution and persistence](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/continuity-execution-persistence/)
 
-**3. A.** After a hand-off, find the saved result and check it against the request. Run time (B), an open chat (C) and memory (D) don't verify the work. *Domain 2: Output Evaluation and Quality Control. Read:* [1.5 Hand off a task in your own app](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/both-ai-vendors/)
+**3. B.** Such contracts come nearly every day, often when Ioana has gone. Work that keeps coming back should start by itself, and it needs its own brief, rights and place for the lists. (A) is right for a contract now and then. Here Ioana would have to start one nearly every evening from home. (C) is good for a few short questions. The advisers have no AI account, and some contracts have 300 pages. (D) saves a set-up, but that task may write only in one column of the table, and a list of gaps doesn't fit there. *Domain 4: Workflow Design and Integration. Read:* [1.1 The ladder of interaction](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/ladder-of-interaction/)
 
-**4. C.** The same text box can lead to different destinations with different context and tools. A and B assume differences that may not exist, and D dismisses a real difference. *Domain 3: Capability, Model, and Context Selection. Read:* [1.2 The same text box, a different destination](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/same-text-box/)
+**4. D.** The website needs somebody to sign in and click, and the browser tool can do that. A second browser holds no login for the records, so they are out of reach (constraint 1). (A) puts a password into a text, and the tool still can't click on a site without a connection. (B) is the best way into an app that has a connection. This website has none. (C) saves a sign-in, but this browser is also signed in to the patients' records. *Domain 3: Capability, Model, and Context Selection. Read:* [1.3 Where the work runs](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/where-the-work-runs/)
 
-**5. D.** The ladder runs search, chat, task, then AI Worker: the worker holds an ongoing role. The task (A) is one job a person starts, and chat (B) and search (C) are lower rungs. *Domain 4: Workflow Design and Integration. Read:* [1.1 The ladder of interaction](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/ladder-of-interaction/)
+**5. B.** The last clinic types its stock by 7:30 a.m. on Thursday, and the list takes five minutes. The cloud tool can do this before Mariela's computer is on. (A) has the list ready overnight, but some clinics are still typing then. (C) leaves more time if something goes wrong, but the fifth clinic's stock would be missing. (D) has the right time, but Mariela's computer is off until 8 a.m. (constraint 3). *Domain 4: Workflow Design and Integration. Read:* [1.3 Where the work runs](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/where-the-work-runs/)
 
-**6. B.** Cloud runs need results saved somewhere lasting. The laptop is off (A), the job's workspace is cleared when it ends (C), and memory (D) isn't a file store. *Domain 4: Workflow Design and Integration. Read:* [1.4 Continuity, execution and persistence](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/continuity-execution-persistence/)
+**6. A.** The order may have gone through although no answer came back. The supplier's staff can see it at once, so there is still time to order before noon. (B) is quick, but the website would count it as a second order. (C) gives the tool's guess. It saw the same page stop as Mariela did. (D) is the right first look when the list is up to date. This one shows new orders only the next morning, after the time for Friday's delivery. *Domain 4: Workflow Design and Integration. Read:* [1.3 Where the work runs](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/where-the-work-runs/)
 
-**7. A, D.** Read announcements by execution, persistence and control. Benchmarks (B) and adoption (C) don't tell you how to manage it. *Domain 3: Capability, Model, and Context Selection. Read:* [1.6 The paradigm and the products](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/paradigm-and-products/)
+**7. B.** "Done" is only the task's report. A few addresses compared with a source that the task didn't write show whether the work is right. (A) finds rows with gaps. A row can be complete and still give an old address. (C) shows what the task says it did. The list itself can still be wrong. (D) is one more report from the same task, and it can miss the same mistakes. *Domain 2: Output Evaluation and Quality Control. Read:* [1.3 Where the work runs](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/where-the-work-runs/)
 
-**8. A.** Continuity depends on what was saved where the next chat can read it, such as project files, instructions or memory. A project doesn't replay old chats (B), saved material does carry over (C), and timing (D) changes nothing. *Domain 5: Configuration and Knowledge Management. Read:* [1.4 Continuity, execution and persistence](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/continuity-execution-persistence/)
+**8. A.** A file can stay in its folder while its text goes to the model in the cloud. So the rule about names is broken as soon as the AI reads a contract. (B) removes the talk later. The names have already gone out by then. (C) changes who can open the folder. The AI would still read the names. (D) is true for the file, but not for what the AI reads in it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [1.3 Where the work runs](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/where-the-work-runs/)
 
-**9. C.** Where it runs, what it may reach and where results persist decide a hand-off. Speed (A) and a strong model (B) don't make it safe, and frequent check-ins (D) undo the hand-off. *Domain 4: Workflow Design and Integration. Read:* [1.3 Where the work runs](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/where-the-work-runs/)
+**9. A, B.** The account decides what the AI can open and in whose name it acts. The place of the results decides whether the team can find and check them later. (C) shows that others trust it, but not what it may do in this team. (D) helps when a team compares models. It says nothing about control. *Domain 3: Capability, Model, and Context Selection. Read:* [1.6 The paradigm and the products](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/paradigm-and-products/)
 
-**10. A.** A worker holds a role with limits and an owner. Tools (B), the model (C) and schedules or approved jobs (D) don't define a worker. *Domain 4: Workflow Design and Integration. Read:* [1.1 The ladder of interaction](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/ladder-of-interaction/)
+**10. A.** The same box gives an answer or does a whole job, mostly by what a person writes. This request didn't say that a finished table was wanted. (B) may guess better, but it still has to guess. The clerk knows what is needed. (C) changes how the contracts arrive, and not what the clerk asked for. (D) may help later. Nothing here shows yet that the app can't make the table. *Domain 3: Capability, Model, and Context Selection. Read:* [1.2 The same text box, a different destination](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/same-text-box/)
 
-**11. B.** Persistence is where results are kept so you can get them back, and that is what failed. The worker is still the same worker next week, so continuity held (A), a temporary machine is normal (C), and the three ideas change independently (D). *Domain 4: Workflow Design and Integration. Read:* [1.4 Continuity, execution and persistence](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/continuity-execution-persistence/)
+**11. D.** The two run in different places and may reach different files. A clean sum of the wrong month points to an old file, not to weak thinking. (A) can matter for hard work. A weaker model wouldn't bring back last month's orders. (B) can cut a job short. This one was finished, with other data. (C) can cause wrong results, but the same words worked in the chat. *Domain 3: Capability, Model, and Context Selection. Read:* [1.3 Where the work runs](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/where-the-work-runs/)
 
-**12. C.** Even when a file stays on your computer, what the AI reads from it usually goes to the model in the cloud, so ask whether that is allowed for these leases. Where the file is kept doesn't settle it (A), deleting the conversation later doesn't undo what was sent (B), and connecting a folder doesn't copy every file for good (D). *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [1.3 Where the work runs](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/where-the-work-runs/)
+**12. B.** The table lived only on the machine, and that is gone. A new run can make it again, if the brief names it and says where to save it. (A) reaches the talk, which was kept. The file was not, so the AI could only build a new one or guess. (C) gives a table of what the report says, but the details aren't in the report. (D) finds what was handed over. The table never was. *Domain 4: Workflow Design and Integration. Read:* [1.4 Continuity, execution and persistence](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/continuity-execution-persistence/)
 
 </details>
 

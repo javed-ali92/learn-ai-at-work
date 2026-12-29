@@ -81,7 +81,9 @@ Do it in the **chat tab** of Claude Desktop, in your project, with the two skill
 
 **2. No Check yourself round this time.** Step 24 is the capstone, so it has no chapter round of its own and its `NOTES.md` needs no scores. Your defence and self-score take its place.
 
-**3. Practice questions.** Each is shown one at a time; answer first, then Claude tells you if you were right, explains why, and answers your questions.
+**3. Practice questions,** on its own page: [step 24](https://panaversity.github.io/learn-ai-at-work/practice/step-24.html). Answer each one on your own first, then read the answer and the reasons.
+
+Or answer them in the **chat tab** of Claude Desktop with the practice-questions skill, when you want to ask about an answer. Each is shown one at a time; answer first, then Claude tells you if you were right, explains why, and answers your questions.
 
 ```text
 Practice questions for class 13.
@@ -101,6 +103,6 @@ Use the practice-questions skill for the book's questions for step 24.
 Use the work-checker skill to check my step 24 before I commit.
 ```
 
-**6. Then the exam steps,** at home: [step 25](../../step-25-know-the-exam/README.md), [step 26](../../step-26-revise-weak-domains/README.md) and [step 27](../../step-27-timed-practice/README.md), with the same prompts for their practice questions and checks (`Practice questions for step 25.`). Mock A and Mock B run in the same skill: `Use the practice-questions skill to run Mock A.`
+**6. Then the exam steps,** at home: [step 25](../../step-25-know-the-exam/README.md), [step 26](../../step-26-revise-weak-domains/README.md) and [step 27](../../step-27-timed-practice/README.md), with the same prompts for their practice questions and checks (`Practice questions for step 25.`). Mock A and Mock B run in the same skill: `Use the practice-questions skill to run Mock A.` They also have their own pages ([Mock A](https://panaversity.github.io/learn-ai-at-work/practice/mock-a.html), [Mock B](https://panaversity.github.io/learn-ai-at-work/practice/mock-b.html)), which you use with every AI app closed.
 
 **7. Submit milestone 6,** last, after step 27 is done: tag the last commit `milestone-6-done` in GitHub Desktop (**History**, right-click, **Create Tag…**), push, then submit it through the form ([SUBMITTING.md, section 8](../../SUBMITTING.md#8-submit-each-milestone)).

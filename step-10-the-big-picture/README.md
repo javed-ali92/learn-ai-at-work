@@ -1,5 +1,7 @@
 # Step 10: The Big Picture: From Chatbot to AI Worker
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 10` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Step back and see where the work you did in steps 3 to 9 fits in the bigger change the book describes. You redo one piece of Copperleaf's Monday work three ways, the way the Preface shows Maria's invoices: as a chatbot question, as a delegated task, and as a standing responsibility with rules. Then you write Amira a one-page briefing: where Copperleaf stands on the ladder of interaction and the five horizons, what the next rung would ask of it, and which claims about AI products are dated, as the Preface insists. You finish by choosing your own route through the book, the four exams and the ways to earn.
@@ -150,122 +152,165 @@ You logged these as you went, so this is one read of `work/my-checks.md`. Every 
 - [ ] **One page, plain words.** You read it as Amira, and every word she would have asked about is gone or explained.
 - [ ] **Your route is yours** (if you did instruction 6): `NOTES.md` has it in your own words, as you answered.
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me to explain the difference between a question, a task and a responsibility, with one example of each from Copperleaf. Then ask me to defend one claim in my brief to Amira. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 10 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all twelve on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 10.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 10.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-10.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A manager says, "Our AI answers questions when asked, but we want it to own the weekly overdue-accounts review without anyone asking." Where is that on the ladder of interaction? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve questions, written like the exam's: each says how many answers to choose. The first six are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other six stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 10 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all twelve on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 10.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 10.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** A role, held over time and started by its triggers
-- **B.** A task: the review is one job with a clear end
-- **C.** A query, asked each week by whoever happens to need the list
-- **D.** A message, sent by a person to start each review
+#### Case 1: Three jobs in Montevideo
 
-**2.** A colleague's slide says, "Claude's Team plan costs X per seat and includes feature Y." What should the slide also show? *Choose one.*
+> Florencia runs a recruitment agency in Montevideo, and has three jobs that AI could do.
+>
+> The advert list: every Friday, find the job adverts whose paid time on the job sites ends within seven days. For eight weeks, Florencia has handed this over as a task, with the same written instructions. They say which adverts count, and how the list looks. Twice, a site's page didn't open. Both times the AI asked in the chat, and Florencia told it what to do.
+>
+> The survey: put 140 answers from client companies into one table. The agency does this survey once in three years.
+>
+> The pay questions: a client asks what a cook or a driver earns now. Each question is different, and a recruiter talks it through with the client.
+>
+> **Constraints**
+>
+> 1. Florencia is away for five weeks from 1 June. Nobody else in the agency hands work to AI.
+> 2. Nico, a recruiter, has one free hour every Friday, and renews the adverts then.
+> 3. The AI's access to the job sites only lets it read. It can't buy or change an advert.
 
-- **A.** The vendor's name and logo, so readers know which product is meant
-- **B.** A note that the figures were verified by asking Claude to check them
-- **C.** The date the claim was true and its source, since prices change
-- **D.** A footnote saying the price is typical across AI vendors' plans
+**1.** How should the advert list be done in June? *Choose one.*
 
-**3.** A small accounting firm wants to start with AI. Which first move best fits the book's advice to begin where control is easiest? *Choose one.*
+- **A.** As a standing role, with Florencia reading all lists in July
+- **B.** As a standing role, with Nico reading each list on Friday
+- **C.** As a chat question that Nico asks when an advert runs out
+- **D.** As a weekly task that Florencia hands over and then checks
 
-- **A.** Wait until AI makes no mistakes, then hand it whole standing roles
-- **B.** Give a worker authority to pay small supplier bills from day one
-- **C.** A night-time standing role, with a person checking its work each week
-- **D.** Start with whole jobs a person checks, before roles with authority
+**2.** Florencia turns the written instructions for the advert list into the rules of a standing role. Which line has to be added? *Choose one.*
 
-**4.** An operations lead explains why certification, governance and earning are taught together. Which statement fits the book's argument? *Choose one.*
+- **A.** Which adverts belong on the Friday list
+- **B.** What it does when a page can't be read
+- **C.** That it never renews an advert by itself
+- **D.** How the list should look for the reader
 
-- **A.** Clients pay for work they trust; governance earns it, certification shows skill
-- **B.** Earning should come first, and governance can be added once clients pay
-- **C.** Certification alone shows you can be trusted with real client work
-- **D.** Governance slows earning, so it is taught last, after certification
+**3.** A consultant offers to set up the survey and the pay questions as well. What should Florencia order? *Choose one.*
 
-**5.** An operations lead wants to use AI for tasks today and for a standing role next year. What should she add as she moves up? *Choose one.*
+- **A.** The survey as a role, and the pay questions as a chat
+- **B.** The survey as a role, and the pay questions as a role
+- **C.** The survey as a task, and the pay questions as a role
+- **D.** The survey as a task, and the pay questions as a chat
 
-- **A.** Fewer checks: the role will have proven itself on tasks
-- **B.** The same checks and approvals, reviewed by the same named owner
-- **C.** More control: clearer limits, more checks and named approvals
-- **D.** A more capable model, which can be trusted with more alone
+#### Case 2: One page for the director
 
-**6.** A colleague says, "This AI feature costs nothing and has no limits." What should a careful writer do before repeating it? *Choose one.*
+> Rania works at a training institute in Amman that teaches bookkeeping. The director, Tareq, meets the board on Thursday 12 November. The board will buy AI seats for nine teachers that day, or not at all. Tareq has given the board one reason to buy: in a test, each teacher got back three hours a week. The page should hold only what the board needs for this choice.
+>
+> Rania writes the page that Tareq takes to the meeting. Claude drafted it on Monday 9 November. Each price in it has a link, the vendor's exact line and that date, and Rania found each line on the vendor's page. The same page promises the prices until 31 December.
+>
+> The draft also says that the app can mark exercises during the night. A colleague saw this in a video from 2024. Nobody has spoken to the board about it.
+>
+> It says too that the institute "has an AI Worker for marking". Today a teacher gives the AI one pile of exercises at a time, and reads every result.
+>
+> **Constraints**
+>
+> 1. Tareq reads the page alone in the meeting, and can't ask Rania anything.
+> 2. The page goes to the printer on Wednesday 11 November at 10 a.m.
 
-- **A.** Repeat it once a colleague has checked it against their own use
-- **B.** Check the vendor's current page; write it with its date and source
-- **C.** Ask Claude whether the feature is free, and quote its answer
-- **D.** Drop "no limits" but keep "costs nothing", the likelier half
+**4.** It is 9 a.m. on Wednesday. What should Rania do with the prices on the page? *Choose one.*
 
-**7.** A manager uses the same request three ways: a chat answer, a task, and a role. What changes as the same request moves up the ladder? *Choose one.*
+- **A.** Print them as they are, with link and date
+- **B.** Look up each of them again before printing
+- **C.** Ask the vendor to confirm them by email first
+- **D.** Take them out, because prices change often
 
-- **A.** Who starts it, how long it runs and how much control it needs
-- **B.** Only the model used: the words of the request stay exactly the same
-- **C.** Only the price: longer-running work costs more to run
-- **D.** Nothing that matters: the same text box is used each time
+**5.** Which sentence should replace the one about the AI Worker? *Choose one.*
 
-**8.** A learner wants to choose a route through the book and certifications. What should guide the choice? *Choose one.*
+- **A.** "We hand over marking as a task, and check each result."
+- **B.** "We ask AI about marking, and then do the marking alone."
+- **C.** "We manage several workers, and each marks one course."
+- **D.** "We manage a worker that marks under our written rules."
 
-- **A.** The shortest route, so they can start earning as soon as possible
-- **B.** The route most of their friends and classmates have chosen
-- **C.** The work they want to do, matched to the right certification
-- **D.** The cheapest exam first, then whichever comes next in the list
+**6.** By 9.30 on Wednesday, Rania has found nothing from the vendor about marking at night. What should the page say about it? *Choose one.*
 
-**9.** Which TWO are ways the book says these skills can become income? *Choose two.*
+- **A.** That the app does it, with a link to follow
+- **B.** Nothing, as the claim comes out of the page
+- **C.** That a video from 2024 shows how it is done
+- **D.** That it isn't confirmed, as of 11 November
 
-- **A.** Waiting for AI prices to fall before taking paid work
-- **B.** Doing AI-enabled work for clients
-- **C.** Building and selling AI Worker services
-- **D.** Collecting certificates and listing them, without client work
+#### Single questions
 
-**10.** Where does PCAO-F sit relative to CCAO-F in Panaversity's path? *Choose one.*
+**7.** A small accounting office has used AI only for questions in a chat. The owner wants to go further this month, and can check results in the afternoons. Which job is the best next step? *Choose one.*
 
-- **A.** PCAO-F replaces CCAO-F, so learners need to take only one of them
-- **B.** PCAO-F is Panaversity's certification on the same foundations
-- **C.** They test unrelated skills, so learners prepare for each separately
-- **D.** CCAO-F must come first, and PCAO-F is an advanced follow-on to it
+- **A.** Paying supplier bills under 100 dollars, with a report on Fridays
+- **B.** Answering clients' tax questions at night, from a list of old answers
+- **C.** Sorting last month's receipts into a table, checked by the owner
+- **D.** Asking about each receipt in a chat, and typing the table by hand
 
-**11.** The book's ladder says chatbots are prompted and agents are delegated tasks. How does it describe AI Workers and AI Workforces? *Choose one.*
+**8.** A bookkeeper passed an AI certification and looks for a first paying client. The client asks, "Why should I trust your work with AI?" Which two answers help the client most? *Choose two.*
 
-- **A.** AI Workers are trained, and AI Workforces are deployed
-- **B.** AI Workers are prompted, and AI Workforces are scheduled
-- **C.** AI Workers are managed, and AI Workforces are composed
-- **D.** AI Workers are supervised, and AI Workforces are automated
+- **A.** A real task done with AI, and how it was checked
+- **B.** The name of someone who has used the results
+- **C.** A list of the AI apps the bookkeeper uses daily
+- **D.** A second certificate, from another AI company
 
-**12.** Why does the book start with one AI Worker rather than a whole AI workforce? *Choose one.*
+**9.** An importer gives AI two jobs. One drafts replies that staff read and send. The other changes suppliers' bank details in the records. The office has little time for control. How should it use that time? *Choose one.*
 
-- **A.** Managing one worker well is the foundation for coordinating a workforce
-- **B.** No product can run more than one AI Worker at a time for a company
-- **C.** One worker is always cheaper to run than several working on the same job
-- **D.** The vendors sell AI Workers only one at a time, under a single licence
+- **A.** Light checks on both for a month, and stricter ones wherever a mistake shows up
+- **B.** A careful check of every draft, as there are far more drafts than bank changes
+- **C.** A named approval for every change of bank details, and light checks on drafts
+- **D.** The same check for both jobs, so that the staff can learn one simple routine
+
+**10.** With AI, a bookkeeper now closes a client's month in 4 hours, and no longer in 20. The client has no time for new apps, and wants correct books by the fifth of each month. How should the new offer be priced? *Choose one.*
+
+- **A.** A fixed price for each month's books, checked and on time
+- **B.** The usual price per hour, for the hours that are still needed
+- **C.** A share of the 16 hours that the AI saves every month
+- **D.** A monthly fee for the use of the bookkeeper's AI Worker
+
+**11.** A school orders books for eight classes. A clerk pastes each class's list into a new chat and asks for mistakes. Two classes ordered the same expensive atlas, and no chat noticed. What should change first? *Choose one.*
+
+- **A.** Ask each chat to look more carefully for double orders
+- **B.** Use a stronger model for the lists with expensive books
+- **C.** Give AI the role of placing the school's book orders
+- **D.** Hand over all eight lists as one task, to compare them
+
+**12.** A trainer writes a handout about AI that will be used for two years without changes. Which sentence can stay in it without a date? *Choose one.*
+
+- **A.** "Both leading companies now sell AI that works alone."
+- **B.** "The more work you hand over, the more control it needs."
+- **C.** "The free plan is enough for a small office like yours."
+- **D.** "Your app can run a job while your laptop is closed."
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all twelve</summary>
 
-**1. A.** Owning ongoing work that its triggers start is a role, the top rung, and it needs the most control. A query, a message and a task are each started by a person. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
+**1. B.** The list is needed every Friday, and the only person who hands over the task is away (constraint 1). A role starts by itself, and Nico can check it in time. (A) starts the work without Florencia, but a mistake would be found weeks after the adverts have ended. (C) comes too late. The list exists to warn the agency before the paid time ends. (D) has worked for eight weeks, but it needs Florencia there each Friday. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
 
-**2. C.** Product features and prices change, so a claim needs a date and a source. A logo (A), the AI checking itself (B) or a general footnote (D) doesn't make the claim checkable. *Domain 2: Output Evaluation and Quality Control. Read:* [Certification and Portfolio Roadmaps](https://agentfactory.panaversity.org/certification-and-portfolio-roadmaps/)
+**2. B.** Twice, Florencia answered in the chat when a page didn't open. In a role nobody is there to answer, so the rules must say what to do and whom to tell. (A) is needed in every brief, but the written instructions have it already. (C) is a wise rule for a worker that can buy. This one can only read the sites (constraint 3). (D) helps Nico, but the instructions already say how the list looks. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The same box, a different machine behind it"](https://agentfactory.panaversity.org/preface/#the-same-box-a-different-machine-behind-it)
 
-**3. D.** Move up the ladder as control grows: checked jobs before standing roles with authority. Waiting (A) gives up value, and payments (B) or a standing role first (C) skip the rungs where control is easiest. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
+**3. D.** The survey is one job with a clear end. A pay question is a talk that a recruiter shapes, so a chat is enough. Neither is the same work coming back under fixed rules. (A) would build a standing role for work that comes once in three years. (B) gives the most to the AI, but neither job repeats in the same form. (C) gives fixed rules to questions that are different each time, and that a recruiter must talk through. *Domain 4: Workflow Design and Integration. Read:* [1.1 The ladder of interaction](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/ladder-of-interaction/)
 
-**4. A.** The book joins them because trusted, governed work is what clients pay for, and certification is evidence of the skill. B and D put governance after earning, and C treats a certificate as enough. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Preface, "Why certification, governance and earning belong on one path"](https://agentfactory.panaversity.org/preface/#why-certification-governance-and-earning-belong-on-one-path)
+**4. A.** Each price was found at its source on Monday, and the vendor promises it until 31 December. The date and the link let any reader check it later. (B) is right for a price that may have moved. The vendor has fixed these until the end of the year. (C) may take longer than the hour that is left, and the vendor's own page already gives the promise. (D) would leave the board without the cost of what it is asked to buy. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.3 Claims, evidence and assumptions, "Is a citation enough?"](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/claims-evidence-assumptions/#is-a-citation-enough)
 
-**5. C.** Each rung up needs more control, not less (A) or the same checks and approvals as before (B). A stronger model (D) doesn't replace limits and approvals. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
+**5. A.** A teacher hands over one pile and reads every result. That is the agent rung, where the unit is a task. An AI Worker would hold the marking as a role. (B) describes the chatbot rung, but here the AI hands back finished marking. (C) describes a workforce, two steps above what the teachers do today. (D) describes a role. It is right once the AI does all the marking by rules, week after week. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
 
-**6. B.** Dated, sourced claims stay checkable. A colleague's own use (A), the AI's word (C) or a guess about which half is true (D) isn't a source. *Domain 2: Output Evaluation and Quality Control. Read:* [Certification and Portfolio Roadmaps](https://agentfactory.panaversity.org/certification-and-portfolio-roadmaps/)
+**6. B.** The page holds only what the board needs, and marking at night isn't the reason to buy. The board has never heard of it, so nobody will miss a claim that has no source. (A) states as a fact what nobody has found, and the board may rely on it. (C) gives a true source, but an old one. It doesn't show what the app does now. (D) is right for an open point that the board waits for. Here it would raise a new question, and Tareq can't ask Rania about it (constraint 1). *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.3 Claims, evidence and assumptions](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/claims-evidence-assumptions/)
 
-**7. A.** The same text box can lead to different machines with different needs. The model (B) and the price (C) are details, and the box (D) hides the difference. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The same box, a different machine behind it"](https://agentfactory.panaversity.org/preface/#the-same-box-a-different-machine-behind-it)
+**7. C.** One finished task that a person checks is the next rung after a chat. The owner learns to brief and check before the AI gets a role or any authority. (A) gives a role with authority over money, and the owner sees it only afterwards. (B) sends answers to clients that nobody has read. (D) stays on the rung where the office is now. The owner still does the work. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
 
-**8. C.** Match the route to the work you want. Speed (A), friends (B) or price (D) doesn't pick the right skills. *Domain 4: Workflow Design and Integration. Read:* [How to Use This Book](https://agentfactory.panaversity.org/how-to-use-this-book/)
+**8. A, B.** A certificate shows that someone passed a test. Checked work and a person who relied on it show results, and clients pay for those. (C) shows habit, but not that the results were right. (D) adds more of the same evidence. It still shows no real work. *Domain 4: Workflow Design and Integration. Read:* [Preface, "Why certification, governance and earning belong on one path"](https://agentfactory.panaversity.org/preface/#why-certification-governance-and-earning-belong-on-one-path)
 
-**9. B, C.** Client work and selling services are the book's earning routes. Waiting (A) and certificates without work (D) earn nothing on their own. *Domain 4: Workflow Design and Integration. Read:* [From Skills to Income](https://agentfactory.panaversity.org/from-skills-to-income/overview/)
+**9. C.** The control follows what the work can damage. A wrong bank account sends money away, while staff read each draft before it leaves. (A) waits for a mistake. With bank details, the first one may already cost a payment. (B) follows the number of items. A person already reads each draft before it is sent. (D) is easy to remember, but it checks one job too much or the other too little. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Preface, "Why certification, governance and earning belong on one path"](https://agentfactory.panaversity.org/preface/#why-certification-governance-and-earning-belong-on-one-path)
 
-**10. B.** They test the same kind of foundation skills, so preparing for PCAO-F covers what CCAO-F tests. It doesn't replace it (A), they aren't unrelated (C), and it isn't a follow-on (D). *Domain 4: Workflow Design and Integration. Read:* [Certification and Portfolio Roadmaps](https://agentfactory.panaversity.org/certification-and-portfolio-roadmaps/)
+**10. A.** The client buys correct books by a date, so the offer names this result and a person who answers for it. The price then follows the result, and not the hours or the tool. (B) is simple and honest, but the bookkeeper earns less each time the work gets better, and it promises no result. (C) sells a saving inside the bookkeeper's own office. The client can't see it or check it. (D) fits a client who wants to run the work alone. This one has no time for apps. *Domain 4: Workflow Design and Integration. Read:* [Sell the work, not the software](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/)
 
-**11. C.** Chatbots are prompted, agents are delegated tasks, AI Workers are managed and AI Workforces are composed. Training (A), prompting (B) and automation (D) describe other things, not how each rung is run. *Domain 4: Workflow Design and Integration. Read:* [The Five Horizons: From Agent to Autonomous Economy](https://agentfactory.panaversity.org/five-horizons/)
+**11. D.** Each chat saw one list, so none could see that two lists had the same book. One task with all the lists lets the AI compare them. (A) sounds sensible, but the second atlas isn't in that chat. Care can't find what is missing. (B) helps with hard reasoning. A strong model with one list still sees one list. (C) gives away the right to spend, and doesn't say that the lists are compared. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The same box, a different machine behind it"](https://agentfactory.panaversity.org/preface/#the-same-box-a-different-machine-behind-it)
 
-**12. A.** Coordinating many workers builds on managing one well, so the book starts there. The other options are claims about products and prices that the book doesn't make. *Domain 4: Workflow Design and Integration. Read:* [The Five Horizons: From Agent to Autonomous Economy](https://agentfactory.panaversity.org/five-horizons/)
+**12. B.** This is a principle of handing over work, and it holds for any product. The others say what products offer now, so each needs a date and a source. (A) may be true today, but it describes the market at one moment. (C) depends on a plan's limits, and those change often. (D) describes a feature of a product. It needs the date when somebody checked it. *Domain 2: Output Evaluation and Quality Control. Read:* [1.1 The ladder of interaction](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/ladder-of-interaction/)
 
 </details>
 

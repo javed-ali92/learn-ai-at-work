@@ -1,5 +1,7 @@
 # Step 22: Governance and Responsible Use
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 22` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Decide what the Receivables Worker should and should not do, and what may never go into it. You rate each proposed use as appropriate, appropriate with review or inappropriate, checking it against the vendors' usage policies, set the rules for customer and bank data (de-identified before upload), name who owns, approves and removes each piece of knowledge, and mark the points where a person must sign before anything leaves Copperleaf.
@@ -235,140 +237,179 @@ Check two lines of the list yourself: open the file each one names and find the 
 
 **Using your own role?** Instead of the gap list, draft your task's brief and five KSoR concepts in `step-24-capstone/work/`, with the own-role prompt in step 24's instruction 1, and stop there.
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Name one possible use at a time and ask me whether it is appropriate, appropriate with review or inappropriate. Ask me each time for the fact that decides it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Fourteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 22 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all fourteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 22.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 22.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-22.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A clinic wants Claude to draft appointment reminders that a receptionist reviews before sending. Which rating fits? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Fourteen questions, written like the exam's: each says how many answers to choose. The first seven are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other seven stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 22 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all fourteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 22.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 22.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** Appropriate
-- **B.** Appropriate with review
-- **C.** Inappropriate
-- **D.** Not a governance question
+#### Case 1: Deposits at a car rental
 
-**2.** An HR analyst must analyse an employee survey with names, departments and free-text comments. Policy allows AI analysis only on de-identified data. What should she do? *Choose one.*
+> Kowhai Rentals hires out cars in Nelson, New Zealand. Each customer pays a deposit of 500 dollars. When a car comes back, staff write a return report. Claude will read these reports and prepare two things.
+>
+> First, a daily list of customers who get their deposit back at once. Everyone else waits three weeks, and nobody tells them why. Second, drafts of letters to customers. The booking system, which Claude can't reach, adds the name and address to each letter afterwards. Wiremu, the head of service, signs each letter that asks for money. Priya checks and signs all other letters.
+>
+> Each return report holds a booking number, the customer's name and licence number, and a description of any damage.
+>
+> **Constraints**
+>
+> 1. Names, addresses and licence numbers stay out of Claude. Booking numbers may go into the company's Claude workspace.
+> 2. If a forbidden detail gets into Claude by mistake, the person stops, writes down what the file held, and calls Aroha, the owner, at once. Only Aroha decides what is deleted.
+> 3. A deposit that was paid back by mistake can be charged again within 30 days.
 
-- **A.** Remove or code all that identifies a person, free text included
-- **B.** Use a project that only the HR team can open, then upload the file
-- **C.** Upload it in an incognito chat, then check the record is deleted
-- **D.** Upload it and tell Claude not to use names in its analysis
+**1.** What should staff put into the company's workspace for the letters? *Choose one.*
 
-**3.** A pricing rule in the knowledge files turns out to be unlawful and must not be used at all. What is needed? *Choose one.*
+- **A.** Reports with a new code, and a list of the codes that staff keep
+- **B.** Reports with neither a name nor a number, as this is the safest
+- **C.** The full reports, as the company's workspace is an approved route
+- **D.** Reports that keep the booking number, but not the name or licence
 
-- **A.** Deprecate it, and name the rule that replaces it
-- **B.** Ask the model in the instructions never to use it
-- **C.** Add a warning about it in the team's shared memory
-- **D.** Take it down, together with every served copy of it
+**2.** Wiremu has one hour a week to check the daily lists. Where is this hour best spent? *Choose one.*
 
-**4.** A worker drafts a letter refusing a customer's credit. Before it leaves, which TWO things must be settled? *Choose two.*
+- **A.** In a second reading of the notes on the largest damages
+- **B.** In the customers on the lists, before the money goes back
+- **C.** In a sample of the customers who aren't on the lists
+- **D.** In a count of how many customers are on the lists each day
 
-- **A.** Who signs it
-- **B.** Who can open it once sent or stored
-- **C.** Which model drafted the letter
-- **D.** How long the draft took to write
+**3.** A clerk uploads the reports of one day, and then sees that the customers' names are still in them. What should the clerk do first? *Choose one.*
 
-**5.** A team wants a worker to rank job applicants and reject the bottom half automatically. How should this use be rated? *Choose one.*
+- **A.** Leave the file there, note what it held, and call Aroha
+- **B.** Delete the file, note what it held, and call Aroha
+- **C.** Ask Claude to forget the names, and then call Aroha
+- **D.** Upload a clean copy, note the mistake, and call Aroha
 
-- **A.** Appropriate, if the ranking criteria are written down first
-- **B.** Appropriate, if a person reviews a sample of rejections each month
-- **C.** At most appropriate with review: a person decides each one
-- **D.** Appropriate, if the model is tested for bias before use
+**4.** Claude has drafted 30 letters that say, "Your deposit is on its way." Who has to do what before they go out? *Choose one.*
 
-**6.** A file of customer complaints includes names, emails and bank details. The approved route allows de-identified data only. What should go in? *Choose one.*
+- **A.** Priya checks each letter, and Wiremu then signs them all
+- **B.** Wiremu compares each letter with the list, and signs it
+- **C.** Priya compares each letter with the list, and signs it
+- **D.** Nobody, as the list for the letters was made by rules
 
-- **A.** The whole file, uploaded in an incognito chat
-- **B.** The complaints with identifiers removed, checked by opening it
-- **C.** The file, with a note asking the AI to skip names and bank details
-- **D.** The complaints with names removed, emails kept so the owner can check
+#### Case 2: The books of sixty shops
 
-**7.** A worker drafts a letter that will go to a regulator. Which TWO controls fit? *Choose two.*
+> Maktab Bisri in Saida, Lebanon, keeps the books of 60 small shops. Nour owns the office. Claude helps to answer questions about bookkeeping rules and to prepare a monthly report for each shop. Nour signs each report.
+>
+> The office's rules are in a Claude project. Nour approves each new or changed rule. Karim, the senior accountant, may take a rule out of use at any time.
+>
+> Of the 60 shops, 22 sell food. Three of these are bakeries, all in the same street.
+>
+> **Constraints**
+>
+> 1. Each shop has said in writing who may receive its report. Abboud Bakery has named Samir Abboud and Rima Abboud.
+> 2. The contracts let the office use a shop's figures in a comparison, if nobody can tell which shop they come from.
 
-- **A.** The worker sends it, to meet the regulator's deadline
-- **B.** A named person reads and signs it before it leaves
-- **C.** It goes out first, and a person reviews it afterwards
-- **D.** Only the people who need the letter can open it
+**5.** Karim finds that the rule on fuel bills is wrong. Nour is travelling and can't be reached for three days. What should Karim do with the rule? *Choose one.*
 
-**8.** A policy brief to a worker says 'follow our data rules'. What makes it usable? *Choose one.*
+- **A.** Replace it with the correct rule, and record the change
+- **B.** Take it out now, and record who did it and why
+- **C.** Leave it in, and warn the staff until Nour is back
+- **D.** Mark it as old, and add a link to the tax office's site
 
-- **A.** Add "check them carefully" so the worker takes the rules seriously
-- **B.** Add general advice on privacy, so it covers more situations
-- **C.** Name them: what never goes in, the approved route, what to do if met
-- **D.** Nothing more: the worker can look the data rules up for itself
+**6.** The owner of one bakery asks how their sales compare with those of similar shops. What may the office give them? *Choose one.*
 
-**9.** A firm's approved route for client data is an enterprise Claude workspace. A staff member wants to use a personal free account because it's quicker. What is right? *Choose one.*
+- **A.** The average sales of the other bakeries
+- **B.** The other bakeries' sales, without names
+- **C.** The average sales of all the food shops
+- **D.** No figures at all that come from other shops
 
-- **A.** Use the approved workspace, since the route decides what goes in
-- **B.** Use the free account, but delete the chat as soon as it is done
-- **C.** Use the free account for small files, checked by a person for names
-- **D.** Use the free account in incognito mode, so nothing is saved
+**7.** Nour has signed the November report for Abboud Bakery. Rima Abboud writes from the number in the office's file and asks for it. What should the office do? *Choose one.*
 
-**10.** A pricing note in the knowledge base is found to be wrong. Who should be able to take it down, and how? *Choose one.*
+- **A.** Send Rima a link to the working file
+- **B.** Ask Samir first whether Rima may have it
+- **C.** Send it to Samir, who can pass it on
+- **D.** Send Rima a copy that can't be changed
 
-- **A.** Anyone who spots the error, by deleting the note at once
-- **B.** Its named owner, who removes or replaces it and records it
-- **C.** The owner, but only after a recorded review at the next yearly check
-- **D.** The model, which can flag and hide notes it finds are wrong
+#### Single questions
 
-**11.** An employee realizes they uploaded a client file to their personal AI account. What should they do first? *Choose one.*
+**8.** A clerk knows that customer lists must be coded before an upload. The coding tool was broken and a report was due, so the clerk uploaded the plain list. Which two steps deal with the causes? *Choose two.*
 
-- **A.** Delete the chat right away, so nobody else can see what was uploaded
-- **B.** Ask the AI to forget the file, and carry on with the approved tools
-- **C.** Wait until they can explain exactly what happened, then tell the manager
-- **D.** Stop any spread, record the facts, and report it to the incident owner
+- **A.** Write the rule on coding again in simpler words
+- **B.** Repair the tool, and name a person who keeps it running
+- **C.** Block each upload until someone confirms the coding
+- **D.** Train all clerks again in how the coding works
 
-**12.** Staff keep using an unapproved AI tool because the company's approved workspace is slow. What should the manager fix first? *Choose one.*
+**9.** A manager learns that four teams use AI with customer data, each in its own way. The company has no AI policy. The director, who answers for such risks, is back on Monday. What should the manager prepare? *Choose one.*
 
-- **A.** What makes the approved way harder than the unsafe way
-- **B.** The reminder email, sent again with stronger wording
-- **C.** The staff's access, by blocking every outside website
-- **D.** The training, by repeating the data policy to all staff
+- **A.** One page of temporary rules for the director to approve
+- **B.** A request that lawyers write a full policy by next year
+- **C.** A shared page where the four teams collect their own rules
+- **D.** A message to the teams with rules that apply from today
 
-**13.** A staff member knew a clear, workable data rule and skipped it under time pressure. Which kind of gap is this, and what fixes it? *Choose one.*
+**10.** A foundation gets 300 requests for 40 free places in a language course. Staff have removed the names. They want Claude's help, and they are short of time. Which plan keeps the decision with people? *Choose one.*
 
-- **A.** A policy gap: the rule's owner should rewrite the rule more clearly
-- **B.** A training gap: teach the rule again with a worked case, then check
-- **C.** A Diligence lapse: a required step, a record and a named owner
-- **D.** No gap: one skipped step under pressure needs no fix
+- **A.** Claude rejects the weak requests, and staff read the rest
+- **B.** Claude picks the 40, and staff answer each complaint
+- **C.** Claude ranks the requests, and staff check the best 40
+- **D.** Claude sums up each request, and staff decide on each one
 
-**14.** A small firm has no AI policy, and a manager needs one now. What should the manager do? *Choose one.*
+**11.** A company approved its rules for AI a year ago. Since then, nobody has reported a problem. The director wants to know if the teams really follow the rules. Which two steps show this best? *Choose two.*
 
-- **A.** Write a policy and announce it to staff as the firm's official rules
-- **B.** Draft a short interim proposal for the risk owner to approve
-- **C.** Wait for the lawyers to write a full policy next quarter
-- **D.** Copy another company's policy, since most of the rules will be the same
+- **A.** A signed note from each person that they know the rules
+- **B.** A count of the problems that have been reported so far
+- **C.** A look at a small sample of real work from each team
+- **D.** Open talks about when the approved way is too slow, and why
+
+**12.** A market research firm sold a company one report, with a licence for reading. A colleague wants to add the report to the team's Claude project, so that everyone can ask questions about it. What is the right next step? *Choose one.*
+
+- **A.** Add it, as only the team can open the project
+- **B.** Add it, and make Claude name it as the source
+- **C.** Ask the firm if the licence covers this use
+- **D.** Add only a detailed summary made by Claude
+
+**13.** A manager wants to think through three rough ideas for a new team structure with Claude. The policy allows this topic in the company's workspace. None of it should turn up in later answers. Which chat fits? *Choose one.*
+
+- **A.** A new thread in the project that the team shares
+- **B.** An incognito chat in the manager's own account
+- **C.** A normal chat there, which is deleted after use
+- **D.** An incognito chat in the company's workspace
+
+**14.** A brief for a weekly service report says, "Follow our data rules." The last report still listed customers' phone numbers. Which line should take its place? *Choose one.*
+
+- **A.** "Protect personal data, and take great care with customer details."
+- **B.** "Before you finish, check the report for anything against our rules."
+- **C.** "Read our data policy first, and follow every rule that it holds."
+- **D.** "Use no names or phone numbers. If you need one, stop and ask."
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all fourteen</summary>
 
-**1. B.** A defined human check before use makes it appropriate with review. Without that check it isn't simply appropriate (A), nothing makes it inappropriate (C), and it is a governance question (D). *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
+**1. D.** The rules allow the booking number (constraint 1), and the booking system needs it to add the right name and address. Claude needs nothing else about the customer. (A) is right when booking numbers may not go in either. Here it makes a second code by hand, and the booking number already does this job. (B) hides the customer best, but then nobody knows which letter or deposit belongs to whom. (C) forgets that a route is approved for some data only. Names and licence numbers aren't among it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
 
-**2. A.** Protect data before it is shared. A restricted project (B), incognito with a check afterwards (C) and an instruction (D) all share identifiable data first. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
+**2. C.** A mistake on the list can be put right within 30 days (constraint 3). A customer who was left out by mistake waits three weeks, and nobody would notice. (A) looks at cases that Wiremu reads anyway, before signing the letter about the damage. (B) is right when money can't be brought back. Here a wrong payment can be charged again. (D) can show a sudden change, but not whether the right people were left out. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
 
-**3. D.** Takedown removes knowledge and all its copies; deprecation (A) replaces it with a successor. Instructions (B) and memory (C) leave it in place. *Domain 5: Configuration and Knowledge Management. Read:* [10.3 Ownership, approval and takedown of knowledge](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/ownership-and-takedown/)
+**3. A.** The clerk stops, keeps the facts and reports at once, but only Aroha decides about deleting (constraint 2). A deleted file can take away the record that Aroha needs. (B) is right when the rule tells the person to delete at once. Here that decision is Aroha's. (C) is only a request to Claude, and it carries on the chat. The names have already been shared. (D) brings the letters forward, but it goes on with the work before Aroha knows. The names are still there too. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record, "The first hour"](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/#the-first-hour)
 
-**4. A, B.** Before it leaves: who signs and who can open it. The model (C) and drafting time (D) aren't governance controls. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.4 Before it leaves: who signs, and who can open it](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/when-a-human-must-sign/)
+**4. C.** These letters don't ask for money, so they are Priya's to check and sign. One named person who answers for them is enough. (A) sounds safer, but two people for one simple letter leave it unclear who answers for it. (B) is right for letters that ask for money. Here it takes time from the letters that only Wiremu may sign. (D) lets letters leave the company without a person who has read them. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.4 Before it leaves: who signs, and who can open it](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/when-a-human-must-sign/)
 
-**5. C.** Decisions that affect people need a person to decide each one. Written criteria (A), monthly reviews of a sample (B) and bias tests (D) still let the worker reject people on its own. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
+**5. B.** Karim may take a rule out of use, but only Nour approves a new one. Without the wrong rule, Claude can't quote it in the next three days. (A) is right for a person who may approve rules. Karim may not, even with a correct text. (C) lets Claude go on quoting the wrong rule to everyone who missed the warning. (D) is for a rule that has an approved successor. Here there isn't one yet. *Domain 5: Configuration and Knowledge Management. Read:* [10.3 Ownership, approval and takedown of knowledge](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/ownership-and-takedown/)
 
-**6. B.** Only de-identified data goes in, and you check it yourself. Incognito (A), a note (C) and kept emails (D) still send what the route doesn't allow. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
+**6. C.** The figures may be used if no shop can be recognized (constraint 2). An average of 22 shops hides each one of them. (A) is closer to the question, but it covers only two shops in the same street. It would tell this owner almost exactly how these two are doing. (B) takes the names away, but everyone in the street knows who the other two are. (D) is right if the contracts allow no comparison. Here they do, so this refuses a useful answer without need. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)
 
-**7. B, D.** Outward documents need a signature and the right access. A and C let it leave unsigned. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.4 Before it leaves: who signs, and who can open it](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/when-a-human-must-sign/)
+**7. D.** The shop has named Rima in writing (constraint 1), and the report is signed. A fixed copy makes sure that Rima reads exactly what Nour signed. (A) shows a file that may still change, so Rima could read something that Nour never signed. (B) is right for a person whom the shop hasn't named. Here Samir has already answered this question. (C) lets Rima wait for a report that they may receive directly. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.4 Before it leaves: who signs, and who can open it](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/when-a-human-must-sign/)
 
-**8. C.** A brief must state the rules it expects. A, B and D leave them unstated. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+**8. B, C.** Two things went wrong: the approved way was broken, and a known rule was skipped under time pressure. Each cause gets its own repair. (A) is right when a rule is hard to understand. This one was clear. (D) is right when people don't know the rule. This clerk knew it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record, "Policy gap, training gap or Diligence lapse?"](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/#policy-gap-training-gap-or-diligence-lapse)
 
-**9. A.** The route is part of the data rule. Deleting the chat (B), small files a person has checked (C) and incognito (D) still send client data by an unapproved route. *Domain 3: Capability, Model, and Context Selection. Read:* [10.6 Carry out the policy in your own app](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/both-ai-vendors/)
+**9. A.** The teams need rules soon, but only the person who owns the risk can make them official. One page is enough to decide on Monday. (B) may be useful later. Until then, four teams would go on without any rule. (C) shows what the teams do today. It doesn't decide what they may do. (D) is quick, but the manager has no authority to make rules for the company. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record, "The policy"](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/#the-policy)
 
-**10. B.** Takedown belongs to the owner and leaves a record. Anyone deleting it (A), waiting for the yearly review (C) or the model (D) skips ownership or delays the fix. *Domain 5: Configuration and Knowledge Management. Read:* [10.3 Ownership, approval and takedown of knowledge](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/ownership-and-takedown/)
+**10. D.** Each request is a decision about a person. Here Claude saves reading time, but a person sees every request and decides. (A) lets Claude decide against people, and no person ever reads those requests. (B) leaves it to people to find a mistake that they may never notice. (C) looks only at the people on the list. Someone who was ranked too low by mistake is never seen. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.1 Should it do this, and who does it affect?, "Who the list left out"](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/#who-the-list-left-out)
 
-**11. D.** The first hour is: stop the spread, record the facts, report promptly, state the facts plainly, and follow the incident owner's instructions. Deleting (A) can destroy the record and may not remove the data, asking the AI (B) undoes nothing, and waiting (C) can matter legally. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
+**11. C, D.** A sample shows what people really do. Open talks show where they go around the approved way, and what to repair. (A) shows that people have read the rules. It doesn't show that they follow them. (B) stands at zero already. No report can also mean that nobody noticed, or that nobody dared to say it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record, "The Governance Record"](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/#the-governance-record)
 
-**12. A.** Shadow AI grows where the approved way takes more effort, so fix that cause first; it removes more risk than another reminder (B). Blocking everything (C) and retraining (D) don't touch why people chose the other tool. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
+**12. C.** The company may read the report, but that isn't yet a right to load it into an AI tool. The firm that owns it can say. (A) answers who can see the report. The open question is whether this use is allowed at all. (B) is honest about the source, but naming a source isn't the same as having permission. (D) still puts the whole report into Claude first, and then spreads its content. *Domain 5: Configuration and Knowledge Management. Read:* [10.3 Ownership, approval and takedown of knowledge, "May you use any material you have?"](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/ownership-and-takedown/#may-you-use-any-material-you-have)
 
-**13. C.** When someone knew a clear, workable rule and skipped it, the missing piece is care, so add a step the work can't pass without, a record that it was done, and a person accountable. The rule was clear (A) and known (B), and ignoring it (D) invites the next lapse. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
+**13. D.** The company's workspace is the approved route, and nothing from an incognito chat goes into memory. So the rough ideas can't shape later answers. (A) can put the ideas into the project's memory, where the team's later work would use them. (B) keeps the ideas out of memory, but it takes company matters out of the approved route. (C) may leave points in memory before the manager deletes it. *Domain 3: Capability, Model, and Context Selection. Read:* [8.2 Context, memory and the case file, "How do you keep memory in its place?"](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/context-window/#how-do-you-keep-memory-in-its-place)
 
-**14. B.** When there is no policy, don't invent one and call it official (A): write a one-page interim proposal for the risk owner to approve. Waiting (C) leaves people without rules, and a copied policy (D) doesn't fit the firm's routes and data. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
+**14. D.** The new line names what must stay out, and says what to do in an unclear case. Claude can follow it, and the reader can check it. (A) sounds serious, but it still doesn't say which details may not appear. (B) adds a check, but Claude still doesn't know what counts as against the rules. (C) helps only if the policy is attached and says something about this report. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
 </details>
 

@@ -1,5 +1,7 @@
 # Step 04: One Job, Three Deliverables
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 04` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Turn one set of checked figures into the three things a business uses: a sheet, a one-page memo and five slides. You make them as Claude **artifacts**, improve them with Claude, save a copy of each in your folder, and teach your Worker to keep every figure straight.
@@ -251,165 +253,204 @@ The oldest invoice is INV-4141 (Harbourline), **72** days overdue, in the 61 to 
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Seventeen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 04 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all seventeen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 04.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 04.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-04.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A sales director wants the quarter's pipeline as something she can sort and filter, plus a one-page note for the board. Which pair of deliverables fits each reader? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Seventeen questions, written like the exam's: each says how many answers to choose. The first eight are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other nine stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 04 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all seventeen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 04.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 04.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** A sorted table in a long chat reply, which both readers can copy from
-- **B.** One slide deck for both, with the detailed figures in an appendix
-- **C.** A spreadsheet for the director and a short document for the board
-- **D.** A document for the director and a spreadsheet the board can filter
+#### Case 1: May at the tile works
 
-**2.** Claude builds an aged receivables sheet and a memo from it. The memo says 12,400 is over 90 days overdue; the sheet's over-90 column totals 11,900. What should the reviewer do? *Choose one.*
+> Hela looks after the sales figures of Dar Zitoun, a tile maker in Nabeul, Tunisia. On Monday, Hela compared every line of May's sales file with the invoices, and all lines were right. The file holds only sales. Returned tiles are in a file of their own.
+>
+> From the file, Claude has made three things: a sheet for the sales team, a doc for the owner, and five slides for the bank. Each one is an artifact, a page in Hela's Claude account. Hela can change it at any time, and can share it by link.
+>
+> **Constraints**
+>
+> 1. The sales total counts only what was sold. Returned tiles will get a line of their own later. Claude hasn't had their file yet.
+> 2. The owner keeps the doc beside the phone. When a shop calls, the owner looks up how its kind of tile has sold.
+> 3. The bank keeps each month's report in its records, and there it must stay as it was.
 
-- **A.** Trust the memo: it was written after the sheet was checked
-- **B.** Change the sheet's column to 12,400, so the memo and the sheet agree
-- **C.** Ask Claude which figure is right and fix the other one to match
-- **D.** Recompute the over-90 total from the invoices; fix the wrong one
+**1.** The doc and the slides give two different sales totals for May. What should Hela do first? *Choose one.*
 
-**3.** An accountant saved a Word copy of a doc artifact for the auditor, then fixed a wrong total in the artifact. What is true of the Word copy? *Choose one.*
+- **A.** Add up the invoices of May once more
+- **B.** Compare both totals with the sales file
+- **C.** Ask Claude which of the two is right
+- **D.** Change the slides to the doc's total
 
-- **A.** It updated with the artifact, since both are kept in her Claude account
-- **B.** It still shows the old total, so she saves a new copy and replaces it
-- **C.** It updates the next time the auditor opens it from the shared folder
-- **D.** It now shows both totals, with the fix marked as a tracked change
+**2.** Hela adds up all the lines of the sales file, and gets 405,800 dinars. The sheet gives a sales total of 412,000. What should Hela do next? *Choose one.*
 
-**4.** A team wants Claude to answer questions from sales figures that live in a shared Google Drive folder and change daily. What is the better approach? *Choose one.*
+- **A.** Type 405,800 into the sheet as the sales total
+- **B.** Look for sales that the sheet has counted twice
+- **C.** Compare the sales file with the invoices again
+- **D.** See if the returned tiles come to 6,200 dinars
 
-- **A.** Connect the Drive folder, so Claude reads the current files each time
-- **B.** Upload the files to a project once, so every chat can read them
-- **C.** Download the files and upload them to each new chat every morning
-- **D.** Save the key figures to memory and update them at the end of each week
+**3.** The slides are checked, and the owner has signed them. How should they go to the bank? *Choose one.*
 
-**5.** A finance team wants an aged-debt report its CFO can filter and its board can skim. Which request asks for the right deliverables? *Choose one.*
+- **A.** As a link for comments
+- **B.** As a link for reading only
+- **C.** As a PDF by email
+- **D.** As a PowerPoint file
 
-- **A.** "Write a full aged-debt report that suits both the CFO and the board."
-- **B.** "Make a sheet with age bands for the CFO and a one-page memo for the board."
-- **C.** "Make a slide deck on aged debt, with detail slides the CFO can study closely."
-- **D.** "Summarise aged debt in chat, with a table the CFO can copy into a spreadsheet."
+**4.** The doc for the owner lists all 60 kinds of tile on one page, in small letters. The figures are right. What should Hela ask Claude for? *Choose one.*
 
-**6.** Claude's five-slide deck repeats the memo word for word. The audience is a busy board. What should change? *Choose one.*
+- **A.** The same list in larger letters, on two pages
+- **B.** A short text about how the sales went in May
+- **C.** The best and the weakest sellers, with their figures
+- **D.** The same list, with a picture of each kind of tile
 
-- **A.** Switch to a cleaner template so the slides look less like the memo
-- **B.** Add more slides, so each paragraph of the memo gets its own slide and space
-- **C.** Brief the slides for the board: one point each, figures matching the sheet
-- **D.** Remove the figures from the slides so the board can focus on the main message
+#### Case 2: A report for 300 parents
 
-**7.** An analyst asks Claude to compute days overdue for 300 invoices. What makes the result trustworthy? *Choose one.*
+> Adjoa runs the office of the Ankobra Youth League in Ghana, with 24 football teams. Each Saturday, the coaches type the scores into a file in the league's Google Drive. The same Drive holds the phone numbers of the players' parents.
+>
+> With Claude, Adjoa makes a new table of the teams each week. Now Adjoa also makes the yearly report, as a doc in Claude. The treasurer will type the money figures into it. The chair wants to write remarks beside the text, but not change it.
+>
+> On Friday evening, Adjoa shows five slides on a screen to 300 parents. When they come in, each one gets the printed report, with the full table.
+>
+> **Constraints**
+>
+> 1. The league does not allow anyone to connect Claude to its Drive. Single files without private data can be uploaded.
+> 2. The print shop prints on Friday at noon. After that, it takes no changes.
 
-- **A.** Claude computes them with code in a sheet, and she spot-checks a few
-- **B.** Claude works them out in its reply and lists the dates for each invoice
-- **C.** She trusts the totals row: the sheet's formulas were built by Claude
-- **D.** She asks Claude to check its answers twice and review where they differ
+**5.** How should Claude get the scores for the weekly table? *Choose one.*
 
-**8.** A memo built from a sheet says the total overdue is 18,000; the sheet says 17,800. Which TWO steps are right? *Choose two.*
+- **A.** Adjoa uploads the new score file each week
+- **B.** Claude reads the score file in Drive by itself
+- **C.** Claude keeps the scores of each week in its memory
+- **D.** Adjoa uploads the score file once, for all weeks
 
-- **A.** Recompute the total from the source data
-- **B.** Ask Claude which of the two figures is correct
-- **C.** Change the memo to 17,800 to match the sheet
-- **D.** Fix whichever is wrong, then check the other figures they share
+**6.** Adjoa shares the doc of the report. A Viewer can read it, a Commenter can also write comments, and an Editor can also change the text. Which rights fit? *Choose one.*
 
-**9.** A user wants Claude to read figures from a spreadsheet that updates hourly in her company's drive, without uploading it each time. What does she need? *Choose one.*
+- **A.** Treasurer: Commenter. Chair: Viewer
+- **B.** Treasurer: Editor. Chair: Editor
+- **C.** Treasurer: Editor. Chair: Commenter
+- **D.** Treasurer: Commenter. Chair: Commenter
 
-- **A.** A bigger context window, so the whole sheet fits in one chat
-- **B.** A connector to that drive, so Claude reads the current file
-- **C.** Memory turned on, so Claude keeps the figures between chats
-- **D.** A project with the sheet uploaded once as project knowledge
+**7.** Slide 3 shows the points, goals and cards of all 24 teams. All of the figures are right. Which change is best? *Choose one.*
 
-**10.** A memo for the board is ready. Which question best tests whether it is fit for its reader? *Choose one.*
+- **A.** Show the first three teams in large letters
+- **B.** Spread the 24 teams over three slides
+- **C.** Keep the slide, and read the table out
+- **D.** Show the points of all 24 teams as a chart
 
-- **A.** Does it include every figure from the sheet, so nothing is left out?
-- **B.** Does it follow the company's memo template and house style?
-- **C.** Is it at least two pages, so the board sees the full analysis?
-- **D.** Can a board member find the decision and key figure in a minute?
+**8.** It is Friday, 3 p.m. The treasurer finds a wrong sum in the report, and corrects it in the doc. What should Adjoa do about the report on paper? *Choose one.*
 
-**11.** A school office wants a printable one-page notice for parents, in the school's own colors and fonts. Which approach fits best? *Choose one.*
+- **A.** Tell the parents the right sum in the evening
+- **B.** Send a new PDF of the report to the print shop
+- **C.** Put a slip with the right sum into each one
+- **D.** Leave it as it is, as the doc is now right
 
-- **A.** A whiteboard, so the office staff can group their ideas before deciding anything
-- **B.** A spreadsheet with the notice text in its cells and the school colors applied
-- **C.** A long chat answer that describes the layout, for a designer to build later on
-- **D.** Claude Design, using the saved brand, then a check at real size of every word
+#### Single questions
 
-**12.** A team has an approved poster in Claude Design and wants to try a very different layout. What should it do first? *Choose one.*
+**9.** A clothes shop's planner asks Claude: "Turn my memo into five slides." The slides come back with whole paragraphs from the memo. The managers will see them for ten minutes. What should the planner add to the request? *Choose one.*
 
-- **A.** Nothing: Design keeps every earlier version, so the team can restore one later
-- **B.** Export a PDF copy, because Design doesn't keep old versions of a design yet
-- **C.** Leave a comment on the canvas with Send to Claude unticked, as a saved marker
-- **D.** Ask Claude to remember the approved layout in memory before it changes it
+- **A.** "One point on each slide, with its main figure."
+- **B.** "Ten slides, with half as much text on each."
+- **C.** "A modern design, in the colours of our shops."
+- **D.** "Every fact from the memo, and leave nothing out."
 
-**13.** A team is choosing between three ways to run a new returns process and has only rough notes. Which tool fits this stage? *Choose one.*
+**10.** Claude has made a sheet with 30 orders and a total. A clerk types five new orders below the last one. The total doesn't change. What should the clerk look at first? *Choose one.*
 
-- **A.** A slide deck for the managers, so the decision can be presented right away
-- **B.** A spreadsheet that totals the cost of each option from the team's estimates
-- **C.** A whiteboard, to group the ideas, order the steps and show what depends on what
-- **D.** A printable one-page design that shows the chosen option to every member of staff
+- **A.** If Claude gets the same total in the chat
+- **B.** If the five new amounts are typed correctly
+- **C.** Which version of the sheet is the newest
+- **D.** Which rows the total's formula adds up
 
-**14.** A team asks Claude what is missing from its whiteboard, and Claude adds six new risks. What should the team do next? *Choose one.*
+**11.** A flower shop asks Claude for a memo about a supplier. Claude got only this list, made on 30 March.
 
-- **A.** Decide for each of Claude's ideas whether to keep, change or remove it
-- **B.** Keep all six of them, since Claude adds ideas to the board only when asked
-- **C.** Delete the board and start the plan again from scratch in a doc
-- **D.** Ask Claude to label its own ideas as reviewed, then carry on
+```text
+Order   Promised   Arrived
+501     3 March    3 March
+502     10 March   14 March
+503     17 March   24 March
+504     24 March   not yet
+```
 
-**15.** An analyst asks Claude for a spreadsheet, but it answers only with text in the chat. Which setting should she check first? *Choose one.*
+Which two sentences should be deleted from the memo? *Choose two.*
 
-- **A.** That memory is turned on, so Claude remembers it can make files for her
-- **B.** That the chat isn't incognito, since incognito chats can't produce files
-- **C.** That Create and edit files is turned on in Settings, under Capabilities
-- **D.** That Research is turned on, so Claude can look up how to build a sheet
+- **A.** "Two orders came late, by 4 and by 7 days."
+- **B.** "Order 504 is now six days late."
+- **C.** "Order 504 will arrive in early April."
+- **D.** "The supplier has trouble with its vans."
 
-**16.** An analyst's doc artifact has one wrong sentence in a long section. She wants only those words changed, and the rest left exactly as it is. Which way fits best? *Choose one.*
+**12.** Claude has used code to work out how many days late each of a water company's 300 bills is. The clerk can't read code. How can the clerk best find out if the code follows the right rule? *Choose one.*
 
-- **A.** Ask Claude in the chat to rewrite the section with the sentence corrected
-- **B.** Select the sentence, click Ask Claude, and type the change she wants
-- **C.** Export the doc to Word, fix the sentence there, and upload it again
-- **D.** Ask Claude for a new version of the whole doc with the sentence put right
+- **A.** Work out a few bills by hand, with one paid early
+- **B.** Look if all of the 300 results seem to be possible
+- **C.** Let Claude run the code again on all of the 300 bills
+- **D.** Ask Claude if the code follows the company's rule
 
-**17.** A manager wants the board to read a Claude doc before Friday, but not change it. What should she check before sending anyone the link? *Choose one.*
+**13.** Four people in a furniture shop want to change how they handle returned goods. They have loose ideas, no figures, and no agreement on the steps. Which should they ask Claude for first? *Choose one.*
 
-- **A.** That the doc is exported as a PDF first, since any shared link allows editing
-- **B.** Nothing: a doc artifact is shared with the whole company when it is made
-- **C.** That each board member has signed in to Claude once, so the doc appears
-- **D.** What her Share button offers, and that board members get Viewer, not Editor
+- **A.** A whiteboard, to group the ideas and order the steps
+- **B.** A one-page doc that tells the staff the new steps
+- **C.** A sheet, to compare what each of the ideas would cost
+- **D.** Five slides that show the manager the best idea
+
+**14.** A bakery wants a poster for its window. Its colours and letters are saved in Claude. The owner wants to try two layouts, and to move the parts around. What should the owner ask Claude for? *Choose one.*
+
+- **A.** One slide in the bakery's colours, as a picture
+- **B.** A doc, with a big title and a photo on one page
+- **C.** A text that tells a print shop what to make
+- **D.** A design, with two versions next to each other
+
+**15.** A lawyer has approved a long doc in Claude, except for one sentence. A clerk wants Claude to write this sentence again, and nothing else may change. What is the best way? *Choose one.*
+
+- **A.** Copy the doc to a new chat, and ask for the change there
+- **B.** Ask Claude in the chat for a better version of the doc
+- **C.** Ask Claude in the chat to improve that section
+- **D.** Select the sentence, and ask Claude to change it
+
+**16.** On Monday, Claude makes slides about a shop's stock from a file in Google Drive. The staff change this file every day. The manager wants to show Thursday's stock on Thursday. What should happen before the meeting? *Choose one.*
+
+- **A.** Claude reads the file again, and a person checks the new slides
+- **B.** Nothing, as the slides came from the file and follow its changes
+- **C.** A person checks the slides against the file as it was on Monday
+- **D.** A person writes on the first slide that the figures are from Monday
+
+**17.** A team makes its reports in a Claude project, each in a new thread. Every month, Claude rounds the figures, and someone has to put the exact ones back. What should the team change? *Choose one.*
+
+- **A.** Add a rule on exact figures to the project's instructions
+- **B.** Ask for exact figures in the thread of the last report
+- **C.** Write a comment about exact figures on each finished report
+- **D.** Give one person the job of correcting the figures each month
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all seventeen</summary>
 
-**1. C.** Pick the form the next reader uses: a sheet for someone who sorts and filters, a document for a board that reads a note. One form for both (A, B) or the forms swapped (D) ignores the readers. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
+**1. B.** The sales file has already been compared with the invoices, line by line. So it is the source that Hela can trust, and it shows which total is wrong. (A) is right when nobody has checked the file. Here it repeats Monday's work. (C) gets one more claim from the app that made both totals. (D) makes the two agree, but both can then be wrong. Nothing shows that the doc is right. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, three deliverables, "Check before you call it done"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/#check-before-you-call-it-done)
 
-**2. D.** When two outputs disagree, go back to the source and recompute, then fix the one that's wrong. Trusting the later one (A), forcing a match (B) or asking the AI (C) guesses instead of checking. *Domain 2: Output Evaluation and Quality Control. Read:* [Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/)
+**2. B.** The file holds only sales, and Hela has checked every line of it. So the sheet's total is too high by 6,200 dinars, and a sale that is counted twice would explain this. (A) brings the right number, but the mistake stays in the sheet. The lines and the total would no longer agree. (C) was done on Monday, and all lines were right. It can't explain the difference. (D) is right when the returned tiles are in the same file, as minus amounts. Here they are in a file of their own, and Claude hasn't had it yet (constraint 1). *Domain 2: Output Evaluation and Quality Control. Read:* [Data, "How to trust a number"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/#how-to-trust-a-number)
 
-**3. B.** A file saved from an artifact is only a copy: it doesn't change when the artifact does, so after any change you save a new copy. A and C treat the copy as live, and D describes something a copy doesn't do. *Domain 5: Configuration and Knowledge Management. Read:* [Where your work is saved](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/where-your-work-is-saved/)
+**3. C.** The report must stay as it was in the bank's records (constraint 3). A PDF is a fixed copy, so it doesn't change when Hela goes on working on the slides. (A) suits a reader who works on the text with Hela. The bank only keeps the report. (B) is right when the bank should always see the newest state. Here the page behind the link could change later. (D) is also a copy, but it is made to be edited. A PDF is the usual form for something that must stay as it is. *Domain 3: Capability, Model, and Context Selection. Read:* [Build Something, "Artifact, file, connected app or website?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/overview/#artifact-file-connected-app-or-website)
 
-**4. A.** A connector lets Claude read the live source instead of a copy. A one-time upload (B) goes stale as the figures change, daily uploads (C) are slow and drift, and memory (D) isn't for data. *Domain 3: Capability, Model, and Context Selection. Read:* [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/)
+**4. A.** A shop can call about any of the 60 kinds (constraint 2), so all of them have to stay. Larger letters make the right line quick to find while the owner is on the phone. (B) is pleasant to read, but the owner couldn't find one kind of tile in it. (C) is right when the owner wants to choose which tiles to make. Here a shop may ask about a kind that was left out. (D) helps a customer to choose. The owner knows the tiles, and the pictures would make the list much longer. *Domain 1: Task Definition and Prompting. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
 
-**5. B.** Name each deliverable for its reader. One report for both (A), slides (C) or a chat table (D) fit neither a CFO who filters nor a board that skims. *Domain 1: Task Definition and Prompting. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
+**5. A.** The league doesn't allow a connection to Drive, because of the private data in it (constraint 1). An uploaded file is only a copy, and the scores change every week, so each week needs a new one. (B) is the best way for a file that changes often. But it needs a connection to Drive, and the league forbids it. (C) isn't made to hold data. It keeps notes in Claude's own words, and a score could get lost. (D) is enough for a file that never changes. Here the table would soon show old scores. *Domain 3: Capability, Model, and Context Selection. Read:* [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/)
 
-**6. C.** Brief the output for its reader and keep the figures consistent with the source. A template (A) changes looks, more slides (B) keep the copying, and dropping the figures (D) removes what the board needs. *Domain 1: Task Definition and Prompting. Read:* [Slides](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/)
+**6. C.** The treasurer types figures into the doc, and needs to change it. The chair writes remarks, but doesn't change the text. So each gets what the job needs, and no more. (A) gives both too little. The treasurer couldn't type the figures, and the chair couldn't write remarks. (B) is simple, but then the chair could change the text by mistake. (D) is right when the treasurer also only writes remarks. Here Adjoa would have to type the money figures. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/#share-it-and-save-a-copy)
 
-**7. A.** Use code for exact figures and spot-check against the source. Working in a reply (B) is estimation, and an unchecked totals row (C) or Claude checking itself twice (D) is no evidence. *Domain 3: Capability, Model, and Context Selection. Read:* [Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/)
+**7. A.** The parents have the full table on paper in their hands. So the slide can make one point that everyone in the hall can read. (B) is right when the slides are the only place where parents can find their team. Here it repeats the paper. (C) takes long for 24 teams, and the parents can already read all of it on paper. (D) gives a quick picture of all teams, but 24 names on one slide stay too small for a hall. *Domain 2: Output Evaluation and Quality Control. Read:* [Slides, "Check it before you present it"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/#check-it-before-you-present-it)
 
-**8. A, D.** Recompute and fix, then compare the other facts the outputs share. Asking the AI (B) isn't a check, and matching the memo to the sheet (C) assumes the sheet is right. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
+**8. C.** The reports have been printed, and the shop takes no more changes (constraint 2). A copy doesn't follow the doc. A slip brings the right sum to everyone who reads the paper. (A) is honest and quick, but the paper goes home with the wrong sum on it. (B) is right before the shop prints. Now it comes three hours too late. (D) forgets that paper is a copy. The parents would read the wrong sum. *Domain 4: Workflow Design and Integration. Read:* [Where your work is saved](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/where-your-work-is-saved/)
 
-**9. B.** A connector lets Claude read the live source. A context window (A) and memory (C) don't reach the drive, and a one-time upload (D) is stale within the hour. *Domain 3: Capability, Model, and Context Selection. Read:* [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/)
+**9. A.** People in a meeting can't read paragraphs and listen at the same time. One point with its figure is quick to see, and the details stay in the memo. (B) makes each slide lighter, but the managers still get the whole memo to read in ten minutes. (C) makes the slides look better, but the paragraphs stay. (D) is right for the memo itself. On slides, it brings back the long text. *Domain 1: Task Definition and Prompting. Read:* [Slides](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/)
 
-**10. D.** Fit for purpose means the reader can use it. Every figure (A) or a longer memo (C) buries the point, and a template (B) is form, not fitness. *Domain 2: Output Evaluation and Quality Control. Read:* [Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/)
+**10. D.** A formula often stops at the old last row. Then new rows below it don't count, and the total stays the same. (A) gives a number to compare, but the cell in the sheet would stay wrong for the next order too. (B) is worth a look, but even an amount with a typing mistake would move the total. (C) helps when changes have been lost. Here the clerk can see the five orders in the sheet. *Domain 2: Output Evaluation and Quality Control. Read:* [Sheets, "Check it before you share it"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/#check-it-before-you-share-it)
 
-**11. D.** Claude Design makes things people look at, such as posters and handouts, and uses a saved design system for the brand; you still check it at real size and read every word. A whiteboard (A) is for thinking before the answer is known, a sheet (B) is for figures, and a description (C) isn't the notice. *Domain 3: Capability, Model, and Context Selection. Read:* [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/)
+**11. C, D.** The list says nothing about vans, and nothing about April. Claude has added a reason and a promise that its source doesn't give. (A) follows from the list: 10 to 14 March, and 17 to 24 March. (B) follows from the list too: promised for 24 March, and not there on 30 March. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, three deliverables, "Check before you call it done"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/#check-before-you-call-it-done)
 
-**12. B.** Design does not keep old versions yet, so save a PDF before a big change; to go back, you redo the changes. You can also tell Claude "Save what we have and try a completely different approach", and it saves the current design and says where. A (version history) is wrong, a comment (C) saves nothing of the layout, and memory (D) is not a copy of the design. *Domain 4: Workflow Design and Integration. Read:* [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/)
+**12. A.** Code does the same thing for each bill, so a wrong rule makes the same kind of mistake again and again. A few bills worked out by hand show it, and a bill that was paid early tests a special case. (B) finds only the strange ones. A result that is one day too high still looks possible. (C) gives the same 300 numbers again. Code with a wrong rule is wrong in the same way each time. (D) may help to find a mistake, but a yes from Claude is a claim, not a check. *Domain 2: Output Evaluation and Quality Control. Read:* [Data, "How to trust a number"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/#how-to-trust-a-number)
 
-**13. C.** A whiteboard is for thinking before the final answer is known: grouping ideas, ordering steps and drawing dependencies. When the plan is clear, turn the board into a doc or a deck. Slides (A) and a design (D) present an answer not yet reached, and a sheet (B) handles figures, not the options' shape. *Domain 3: Capability, Model, and Context Selection. Read:* [Whiteboard](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/whiteboard/)
+**13. A.** The group is still thinking. On a whiteboard, everyone can add ideas and move them, until the steps are clear. A doc or slides can come after that. (B) is right when the steps are agreed. Now it would fix one version before the group has chosen. (C) is a good next step, but there are no figures to put in yet. (D) needs a best idea, and nobody has chosen one yet. *Domain 3: Capability, Model, and Context Selection. Read:* [Whiteboard](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/whiteboard/)
 
-**14. A.** On the board, Claude's ideas look just like the team's, so a person decides on each one. Keeping them all (B) trusts them unchecked, starting over (C) loses the team's work, and Claude labelling its own ideas (D) is not a review. *Domain 2: Output Evaluation and Quality Control. Read:* [Whiteboard](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/whiteboard/)
+**14. D.** Claude Design is made for things that people look at. It uses the saved colours and letters, shows several versions side by side, and lets the owner move each part. (A) can work for a simple sign. But a slide is part of a talk, and two layouts are easier to compare in a design. (B) is good for a text that people read. It isn't made for moving parts around on a page. (C) leaves the work to others, and the owner can't see or try a layout. *Domain 3: Capability, Model, and Context Selection. Read:* [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/)
 
-**15. C.** Making files and artifacts needs Create and edit files turned on under Settings, Capabilities (on Team and Enterprise plans, an owner turns it on). Memory (A), incognito (B) and Research (D) don't decide whether Claude can create a file. *Domain 3: Capability, Model, and Context Selection. Read:* [Build Something](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/overview/)
+**15. D.** When the clerk selects the words and clicks Ask Claude, Claude changes only those words. The approved text stays as it is. (A) makes a second version of an approved text, and people may mix up the two. (B) is a good way to make a big change. Here it could also change sentences that the lawyer has approved. (C) is closer, but the other sentences of the section could change too. *Domain 3: Capability, Model, and Context Selection. Read:* [Docs, "Change it"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/#change-it)
 
-**16. B.** Selecting words and using Ask Claude changes only those words. Asking in the chat (A) or for a new version (D) invites changes elsewhere, and a Word round trip (C) leaves a copy that no longer matches the artifact. Typing the fix herself would also work for one sentence. *Domain 4: Workflow Design and Integration. Read:* [Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/)
+**16. A.** Slides show what Claude read when it made them. For Thursday's stock, Claude has to read the file on Thursday, and new figures need a new check. (B) would work if slides followed the file. But slides aren't linked to the file, so they keep the old numbers. (C) shows that Monday's figures were right, but the stock has changed since then. (D) is honest, and right when old figures are good enough. The manager wants Thursday's. *Domain 4: Workflow Design and Integration. Read:* [Slides, "Build it from a connected app"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/#build-it-from-a-connected-app)
 
-**17. D.** An artifact starts private, and the owner chooses who sees it and at what level: a Viewer can read, an Editor can also change it. So check what Share offers on her plan and give Viewer. Links don't always allow editing (A), docs aren't shared automatically (B), and an account alone (C) doesn't set the access level. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/#share-it-and-save-a-copy)
+**17. A.** Every new thread starts from the project's instructions. A rule that is written there once reaches all later reports. (B) reaches only that thread. Next month's report starts in a new one. (C) helps with the report that is there, but the next thread doesn't start from it. (D) finds the mistake each time, but it doesn't stop it. *Domain 5: Configuration and Knowledge Management. Read:* [Work in a project, "What is in a project?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/work-in-a-project/#what-is-in-a-project)
 
 </details>
 

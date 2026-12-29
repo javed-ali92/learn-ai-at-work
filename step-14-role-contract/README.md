@@ -1,5 +1,7 @@
 # Step 14: The Role Contract
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 14` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Describe the AI Worker that Copperleaf needs as a role, not a tool. You write the first one-page Role Contract for Copperleaf's Receivables Worker: its mission, its responsibilities, its authority, its tools, the knowledge it uses, and the person accountable for it. You will refine this contract in almost every step that follows.
@@ -170,113 +172,157 @@ These examples are made up. They show the standard of a line in a Role Contract,
 | ⚠️ Weak | "Owner: the finance team." and "Handles reminders carefully." | Nobody in particular answers for it, and "carefully" can't be tested, so nobody can tell whether the worker kept to it |
 | ❌ Failed | "Sends reminders automatically once an invoice is 7 days overdue." | An outward action above draft, which breaks policy 5.3 however well the emails are written |
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Read my Role Contract as somebody who wants to misuse it. Ask me about one gap in it. Then ask me who answers for the worker's mistakes, and why it can't be the worker. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Eleven short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 14 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all eleven on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 14.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 14.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-14.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** An HR team wants Claude to answer staff questions from the handbook, and every month produce a leave report from a spreadsheet. Which capabilities fit? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Eleven questions, written like the exam's: each says how many answers to choose. The first six are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other five stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 14 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all eleven on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 14.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 14.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** Memory for both, so Claude recalls the handbook and last month's report
-- **B.** Research for both, so the answers and figures come with sources
-- **C.** An artifact for the questions, and a project chat for the report
-- **D.** Project knowledge for questions; code execution for the figures
+#### Case 1: A worker for the stock list
 
-**2.** A firm moves its receivables worker to a different AI vendor. What should transfer unchanged? *Choose one.*
+> A furniture maker in Nizwa writes a Role Contract for its first AI Worker. Every day at 6 a.m., it will compare the stock list with photos of the shelves, and then plan which wood and paint to order. In a two-month test it only proposed new numbers. Salim counted each one, and all were right.
+>
+> Salim leads the workshop and answers for the stock. Huda, the owner of the company, travels most of the time. Faisal looks after the computers, and will set up the worker.
+>
+> On most days, about 30 numbers in the list are a little wrong. The stock system keeps the old number beside each new one, so a change can be undone with one click. An article that is deleted is gone for good.
+>
+> The system has only two kinds of account. One can only read, and the other can change and delete everything. For any action, Faisal can also set a code that is sent to Salim's phone.
+>
+> **Constraints**
+>
+> 1. Salim or Huda signs every order before it goes to a supplier.
+> 2. The saws start at 7 a.m. by the numbers in the list. Salim comes in at 8 a.m.
+> 3. No article may ever be deleted by the worker.
 
-- **A.** The Role Contract: the worker's owned definition of role and limits
-- **B.** The model, so the worker's answers stay the same after the move
-- **C.** The chat history, so the new vendor can learn how work was done
-- **D.** The runtime's settings, copied across screen by screen
+**1.** Which line should the contract have for wrong numbers in the stock list? *Choose one.*
 
-**3.** A vendor calls its chatbot an "AI Worker." Which feature would actually make it one, in the book's sense? *Choose one.*
+- **A.** Recommend: it names the wrong shelves, and Salim counts
+- **B.** Execute: it puts in the right number, and Salim can undo it
+- **C.** Draft: it prepares the right number, and Salim puts it in
+- **D.** Escalate: it stops at a wrong number, and waits for Salim
 
-- **A.** It runs on the vendor's newest and most capable model
-- **B.** It holds a role, repeats work within limits, and has an owner
-- **C.** It can use tools such as search, files and code on its own
-- **D.** It answers in a consistent, reviewed voice under a name the team approved
+**2.** Who should stand in the contract as the worker's owner? *Choose one.*
 
-**4.** A manager is writing a worker's Role Contract. Which TWO items must it include? *Choose two.*
+- **A.** Huda, the owner of the company
+- **B.** Salim, the leader of the workshop
+- **C.** Salim and Huda, who sign the orders
+- **D.** Faisal, who sets up the worker
 
-- **A.** The model and effort level it must always use
-- **B.** Who owns the worker and approves changes
-- **C.** What it may do alone and what it hands over
-- **D.** The full chat history from its first month of work
+**3.** The contract now says, "Deleting articles: never." What else should happen before the worker starts its real work? *Choose one.*
 
-**5.** A worker's runtime is being replaced by a newer product. What should NOT need to change? *Choose one.*
+- **A.** The same words go into the worker's daily instructions
+- **B.** Faisal gives the worker an account that can only read
+- **C.** Faisal takes the right to delete away from the account
+- **D.** Faisal sets a code on deletes, which goes to Salim's phone
 
-- **A.** The Role Contract and the company's knowledge
-- **B.** The runtime's settings and its connector list
-- **C.** The model and the vendor's settings page
-- **D.** The login and access setup for the runtime
+#### Case 2: The loan desk moves
 
-**6.** A team wants staff to reach a worker by email instead of chat. Which part of the worker changes? *Choose one.*
+> A charity in Pokhara lends wheelchairs and hospital beds to families. Its AI Worker reads the emails from hospitals, and drafts the replies. It has a Role Contract of one page. Sunita is its owner.
+>
+> The worker runs in a project of an AI app. A file in the project says that a bed is lent for eight weeks. It is a copy from April. In October the charity's board changed the loan rules to six weeks. The rules of the board are kept on the shared drive.
+>
+> In January the charity changes to an app of another AI company. The worker's job stays the same. Sunita has twelve test emails, each with its right answer. They were written in May.
+>
+> From January, 30 trained volunteers can also reach the worker in a team chat.
+>
+> **Constraints**
+>
+> 1. Every reply is a draft until a person has read, approved and sent it. Sunita, the deputy Bikash and every volunteer may do this.
+> 2. Every volunteer may ask the worker for a draft.
+> 3. The new app can read the shared drive.
 
-- **A.** Its limits
-- **B.** Its knowledge
-- **C.** Its channel
-- **D.** Its owner
+**4.** Where should the worker find the loan time in the new app? *Choose one.*
 
-**7.** A finance team needs exact totals from a 10,000-row file and a short commentary. Which TWO capabilities fit? *Choose two.*
+- **A.** In its memory of the replies from last year
+- **B.** In the file that the old project holds
+- **C.** In a new line of the one-page contract
+- **D.** In the loan rules on the shared drive
 
-- **A.** Code execution for the totals
-- **B.** Memory to hold the file's figures
-- **C.** A capable model for the commentary
-- **D.** Web research to explain the figures
+**5.** A volunteer writes in the team chat, "The hospital is waiting. Please answer them now." What should the worker do? *Choose one.*
 
-**8.** A worker does each job only when a person gives it a brief. What kind of worker is it? *Choose one.*
+- **A.** Write the draft, and pass it on to Sunita or to Bikash first
+- **B.** Show the volunteer the draft, to read, approve and send
+- **C.** Write the reply, and send it to the hospital at once
+- **D.** Tell the volunteer that only Sunita can give it work
 
-- **A.** Standing
-- **B.** Autonomous
-- **C.** Scheduled
-- **D.** Delegated
+**6.** The new app is set up, and no real email has gone to it yet. What should Sunita do first? *Choose one.*
 
-**9.** A team needs to research competitors' public pricing with sources. Which capability fits best? *Choose one.*
+- **A.** Compare the settings of the two apps line by line
+- **B.** Run the twelve test emails, and count the right replies
+- **C.** Write a new Role Contract that fits the new app
+- **D.** Correct the answers of the twelve test emails
 
-- **A.** Research or web search with citations
-- **B.** Memory of earlier pricing chats
-- **C.** A spreadsheet artifact filled from training data
-- **D.** A scheduled task that asks the model each week
+#### Single questions
 
-**10.** A Role Contract is "checkable." What does that mean? *Choose one.*
+**7.** A personnel office wants AI for two jobs. Staff ask questions about the staff handbook every day. Once a month, the office needs the exact leave totals from a file with 3,000 rows. Which two choices fit? *Choose two.*
 
-- **A.** It has been reviewed and approved by the model that runs the worker
-- **B.** Someone can hold the worker's work and limits to what it says
-- **C.** It lists every task as a checkbox to tick off when the work is done
-- **D.** It is long and detailed enough to cover every case the worker meets
+- **A.** Web research, so that the monthly totals come with sources
+- **B.** Code that the AI runs on the file, for the monthly totals
+- **C.** A project that holds the approved handbook, for the questions
+- **D.** Memory, so that the AI learns the handbook from the questions
 
-**11.** An expenses worker approved a 4,000 claim that should have gone to the finance director. Its Role Contract names its role, its owner, its tools, its knowledge and its channels. Nobody had tried it on a claim that size, and nothing told it to hand such claims on. Which part of the anatomy, missing from the contract, would most directly have prevented this? *Choose one.*
+**8.** A hotel gets three or four requests from groups a day, by email and at any hour. The sales clerk wants a draft offer within half an hour, and reads it on the phone when away from the desk. What should start the AI's work? *Choose one.*
 
-- **A.** Better knowledge: the expenses policy loaded as the approved source it answers from
-- **B.** Tighter tools: an expenses system set up so the worker can't approve claims
-- **C.** What bounds it: how far it may act alone, when it must stop, how it is tested
-- **D.** A clearer owner: one named person who answers for every claim the worker approves
+- **A.** The clock: a run starts at the beginning of each hour
+- **B.** The email itself: each new request starts a run
+- **C.** The clerk: they hand over each request as a task
+- **D.** The clock: one run each morning reads all new emails
+
+**9.** An AI Worker answers customers all day in a project. Once a month it also closes the sales report, always in the same 14 steps. Where should the 14 steps go? *Choose one.*
+
+- **A.** Into memory, which the worker takes to each new chat
+- **B.** Into a file that the manager pastes in every month
+- **C.** Into the project's instructions, which every chat reads
+- **D.** Into a skill, which is loaded when the report is due
+
+**10.** Every night, a small program copies the sales of eight shops into one sheet. The five steps never change, and it hasn't failed in two years. The manager wants an AI Worker, because it can think, and is most interested in days with strange sales. What fits best? *Choose one.*
+
+- **A.** Replace the program, and check the AI Worker's copy each morning
+- **B.** Keep the program, and let the AI Worker look into strange days
+- **C.** Keep the program, and have the AI Worker copy the sales again
+- **D.** Replace the program, as the AI Worker can also copy the sales
+
+**11.** A manager reads the first draft of a Role Contract for a worker that prepares offers. Which two lines must be written again before anyone can hold the worker to them? *Choose two.*
+
+- **A.** "Discounts: the worker is careful with them."
+- **B.** "Knowledge: what it learned from old offers."
+- **C.** "Tests: open, to be agreed with Ines by 1 May."
+- **D.** "Runtime needs: a daily task, chosen 3 March."
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all eleven</summary>
 
-**1. D.** Choose the capability for each part: project knowledge for answers from a document, code for exact figures. Memory (A) isn't a source, research (B) is for outside information, and an artifact (C) doesn't hold the handbook. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
+**1. B.** The saws use the list at 7 a.m., an hour before Salim is there (constraint 2). All numbers were right in the two-month test, and a change can be undone with one click, so the worker can make it alone. (A) was the right first step, and the two-month test has done its work. Now it would leave the list wrong until Salim has counted. (C) is right when a change can't be undone. Here the saws would start with 30 wrong numbers. (D) suits something rare and serious. Small mistakes happen on most days, and no plan would be ready. *Domain 4: Workflow Design and Integration. Read:* [2.1 The anatomy of an AI Worker](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/anatomy-of-an-ai-worker/)
 
-**2. A.** The Role Contract is portable and owned; the model (B) and runtime (D) are replaceable. Chat history (C) is not a definition. *Domain 5: Configuration and Knowledge Management. Read:* [2.6 The Role Contract](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/role-contract/)
+**2. B.** The owner is the one named person who answers for the worker's results. Its results are the stock, and Salim answers for the stock. (A) owns the company, but doesn't answer for the stock from day to day. (C) both sign, but with two names nobody knows who has to act when the list is wrong. (D) can stop or repair the worker. Faisal doesn't answer for what is on the shelves. *Domain 4: Workflow Design and Integration. Read:* [2.1 The anatomy of an AI Worker](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/anatomy-of-an-ai-worker/)
 
-**3. B.** An AI Worker is defined by a role, repeated work within limits, and a named owner. The model (A), tools (C) and a reviewed voice or approved name (D) don't make a chatbot a worker. *Domain 4: Workflow Design and Integration. Read:* [2.2 Five things people call "AI"](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/five-things-called-ai/)
+**3. D.** A line in a contract states the rule, but doesn't stop anything. This system can't take a single right away, so the code is the lock that fits: without Salim, no article can be deleted. (A) reminds the worker each day. It is still only a text, and the account could still delete. (B) would stop every delete, but the worker could no longer correct the numbers before 7 a.m. (C) is the best way when a system allows it. This one has only two kinds of account. *Domain 4: Workflow Design and Integration. Read:* [2.6 The Role Contract](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/role-contract/)
 
-**4. B, C.** A Role Contract names the owner and the limits. The model (A) is rented and replaceable, and chat history (D) isn't part of it. *Domain 4: Workflow Design and Integration. Read:* [2.1 The anatomy of an AI Worker](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/anatomy-of-an-ai-worker/)
+**4. D.** The board's rules are the official source, and the new app can read them (constraint 3). When the board changes them again, the worker sees the change. (A) helps with style. Last year's replies partly rest on the old rule. (B) is quick to move, but it still says eight weeks. (C) is always at hand, but it is one more copy, and it gets old in the same way. *Domain 5: Configuration and Knowledge Management. Read:* [2.3 Worker, runtime and channel](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/worker-runtime-channel/)
 
-**5. A.** The runtime is replaceable; the role and knowledge are owned and portable. Runtime settings (B), the model and vendor pages (C) and the login setup (D) go with the runtime. *Domain 5: Configuration and Knowledge Management. Read:* [2.3 Worker, runtime and channel](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/worker-runtime-channel/)
+**5. B.** The charity's rule lets every volunteer ask for a draft, and approve and send a reply (constraints 1 and 2). The volunteer is there, so the hospital gets its answer soonest this way. (A) is right when only these two may approve. Here it makes the hospital wait without a reason. (C) would help fastest, but nobody has read the text. "Answer them now" is a request, not an approval of a reply. (D) is too strict. Every volunteer may ask for a draft. *Domain 4: Workflow Design and Integration. Read:* [2.3 Worker, runtime and channel](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/worker-runtime-channel/)
 
-**6. C.** The channel is where people reach the worker. Its limits (A), knowledge (B) and owner (D) stay the same. *Domain 4: Workflow Design and Integration. Read:* [2.3 Worker, runtime and channel](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/worker-runtime-channel/)
+**6. D.** The answers were written in May, and the board changed the loan rules in October. With the old answers, a worker that says six weeks would fail, and one that says eight would pass. (A) shows that two lists look alike, but not how the new app answers. (B) must come before the first real email, but as the second step. Today it would measure the worker against an old rule. (C) is right when the job changes. A new app is only a new way to run the same role. *Domain 5: Configuration and Knowledge Management. Read:* [2.3 Worker, runtime and channel](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/worker-runtime-channel/)
 
-**7. A, C.** Code for exact figures, and the model for writing. Memory (B) isn't a calculator, and web research (D) doesn't know the file. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
+**7. B, C.** The answers must come from the approved handbook, which each chat in the project can read. Exact totals from many rows should be worked out by code, and not guessed. (A) finds and cites outside pages. The totals are in the office's own file. (D) keeps wishes and habits from earlier chats. It isn't the official handbook. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
-**8. D.** Delegated workers work from a person's brief; standing workers are started by triggers (A). "Autonomous" (B) and "scheduled" (C) aren't the book's two kinds. *Domain 4: Workflow Design and Integration. Read:* [2.6 The Role Contract](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/role-contract/)
+**8. B.** The work comes at no fixed time, and the draft is wanted soon after it. A run that starts with the email does both, and does nothing when no request comes. (A) needs no person, but a request can wait for nearly an hour, and most runs would find nothing. (C) is right for a job that comes now and then. Here nothing happens while the clerk is busy or asleep. (D) suits work that belongs to a day or a week. A request at nine in the morning would wait until the next day. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
-**9. A.** Outside, current information needs research with sources. Memory (B) and the model's training data (C, D) are out of date and unsourced. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
+**9. D.** Steps for one kind of job belong in a skill. It is there when the report is made, and it doesn't fill the daily chats with customers. (A) is for wishes and settled points. Steps to follow in the same way each time need a fixed text. (B) works, but only if the manager thinks of it and uses the right version. (C) is the place for rules that hold all the time. Here 14 steps would be read in every chat, for one job a month. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
-**10. B.** Checkable means a person can hold the worker to it. The model's approval (A) isn't ownership, and checkboxes (C) or length (D) don't make it checkable. *Domain 5: Configuration and Knowledge Management. Read:* [2.6 The Role Contract](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/role-contract/)
+**10. B.** Fixed steps that work need no judgment, so a program does them best. Strange sales need somebody to choose what to look at next, and that suits the AI Worker. (A) finds mistakes that the program doesn't make, and costs somebody's time each day. (C) does the same work twice, and tells the manager nothing about strange days. (D) is possible, but it brings a chance of mistakes into steps that have none now. *Domain 4: Workflow Design and Integration. Read:* [2.2 Five things people call "AI"](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/five-things-called-ai/)
 
-**11. C.** Authority (how far it may act alone), escalation (when it stops and asks, and whom) and evaluations (how it is tested) make up "What bounds it", and each would have caught this claim. The policy (A) may already say so, but knowledge doesn't make the worker stop. Removing approval altogether (B) is a setting that carries out an authority decision nobody has written yet. An owner (D) is already named, and answers for results after the fact. *Domain 4: Workflow Design and Integration. Read:* [2.1 Anatomy of an AI Worker](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/anatomy-of-an-ai-worker/)
+**11. A, B.** "Careful" can't be tested, so the line needs a verb such as draft or never. Knowledge must name an official source, such as the approved price list, because memory isn't one. (C) is allowed in a first draft. It says what is missing, who decides, and by when. (D) says how the worker runs, with a date. That can change later without a new role. *Domain 5: Configuration and Knowledge Management. Read:* [2.6 The Role Contract](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/role-contract/)
 
 </details>
 

@@ -1,5 +1,7 @@
 # Step 11: AI Fluency: The 4Ds
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 11` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Practise the four skills of working with AI: Delegation, Description, Discernment and Diligence. Before you hand over Copperleaf's weekly reminder job, you write a 4D plan for it: what to delegate, how to describe it, how you will judge the result, and what you stay responsible for. Then you run the job and compare what happened with your plan.
@@ -162,122 +164,166 @@ The list should be the same as step 05's: **12** invoices, **14,795.91**, with t
 
 </details>
 
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me which part of the reminder job I didn't delegate, and why. Then ask me where my plan and what really happened were different. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 11 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all twelve on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 11.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 11.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-11.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** A recruiter asks Claude to draft interview questions while she adds her own and edits Claude's, back and forth. Which way of working is this? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve questions, written like the exam's: each says how many answers to choose. The first six are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other six stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 11 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all twelve on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 11.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 11.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** Automation: Claude carries out a task she has fully described
-- **B.** Agency: Claude works on its own on tasks still to come
-- **C.** Delegation: she hands Claude the authority to decide alone
-- **D.** Augmentation: she and Claude think the task through together
+#### Case 1: Drafts by seven
 
-**2.** A finance lead delegates expense report checks to Claude. Which TWO decisions belong to Delegation and Discernment in the 4Ds? *Choose two.*
+> A translation office in Tampere works for makers of farm machines. Every evening at 8 p.m., an AI run turns the day's new manuals into Finnish drafts. Nobody watches it. Aino wrote the 4D plan for the run.
+>
+> A manual has about 100 pages. Ten of them tell people how not to get hurt. For these ten, the run copies in a Finnish text that a translator has already checked and signed. A translator has time to compare 30 pages of a draft with the manual.
+>
+> The run keeps a record of the pages that it couldn't read. Last week, a translator found smooth, invented text on three such pages.
+>
+> One client, Kauris, also wants five Finnish slogans for a new machine, and will choose one. It has settled everything else: the style, the length, three words that each slogan must hold, and two examples to follow. A translator has a quarter of an hour in all for this job.
+>
+> **Constraints**
+>
+> 1. A translator signs every text before it goes to a client.
+> 2. Kauris allows AI for its texts. The second client, Halla, allows no AI for its manuals.
+> 3. Kauris needs its drafts at 7 a.m. One translator is free this month to translate manuals without AI.
 
-- **A.** What Claude may approve alone, and what waits for a person
-- **B.** Which expense categories the report groups its totals under
-- **C.** How the report is worded so staff can read it quickly
-- **D.** Who checks the result, when, and against what
+**1.** A draft of 100 pages is ready, and the run's record names four pages. Which pages should the translator compare with the manual first? *Choose one.*
 
-**3.** Claude keeps returning summaries without saying when a document was missing. Which D is weak, and what is the fix? *Choose one.*
+- **A.** The first 30 pages of the draft, where the main words are set
+- **B.** The ten safety pages, then the four pages in the record
+- **C.** The four pages in the record, then others taken by chance
+- **D.** The 30 pages where the Finnish text sounds least smooth
 
-- **A.** Description: say what to return, and what to do when input is missing
-- **B.** Discernment: have a person check every summary before it is used
-- **C.** Delegation: let Claude decide alone when a document can be skipped
-- **D.** Diligence: add a sign-off line naming who approved each summary
+**2.** How should a translator work with AI on the slogans? *Choose one.*
 
-**4.** Before a team sends AI-drafted client letters, who is told AI was involved and who signs is still undecided. Which D is this? *Choose one.*
+- **A.** Try versions together in a chat, and change them step by step
+- **B.** Add the slogans to tonight's run, and read the drafts at 7 a.m.
+- **C.** Give one full instruction, and check the slogans that come back
+- **D.** Write the slogans alone, and let the AI correct the spelling
 
-- **A.** Description
-- **B.** Delegation
-- **C.** Diligence
-- **D.** Discernment
+**3.** At 6 p.m. there are three new manuals, two from Kauris and one from Halla. What should Aino do? *Choose one.*
 
-**5.** A support lead sets up Claude to answer routine tickets overnight using approved replies, with no person in the loop. Which way of working is this? *Choose one.*
+- **A.** Put in Kauris's two, and give Halla's to a translator
+- **B.** Put in all three, with Halla's name taken out first
+- **C.** Hold all three, and ask Halla to allow the use of AI
+- **D.** Put in all three, and have Halla's draft signed twice
 
-- **A.** Agency
-- **B.** Automation
-- **C.** Augmentation
-- **D.** Delegation
+#### Case 2: The Sunday order
 
-**6.** A team asks Claude to format a list of names into a table. Which way of working is this? *Choose one.*
+> A farm supplier in Mwanza has six shops. From February, an AI run will work alone every Sunday at 10 p.m. It reads each shop's stock count, and works out how many bags of seed and fertiliser each shop needs from the company's own central store. Neema, the stock manager, is writing the 4D plan.
+>
+> An order can go into the central store's book at any hour, also on Sunday night. From Monday at 6 a.m., the store sets the bags aside, and the first orders in the book get them. Until Tuesday at noon, an order can be changed or cancelled free of charge.
+>
+> Five shops type their count on Sunday evening. The hill shop has no internet. Its count comes on paper, and is typed on Monday at 11 a.m.
+>
+> Neema works from 8 a.m. to 4 p.m., Monday to Friday.
+>
+> **Constraints**
+>
+> 1. Orders to the central store stay inside the company. An order to an outside supplier needs Neema's signature.
+> 2. Each shop's order must rest on a count of the same week.
+> 3. The run can read the counts and write in the order book, and nothing else.
 
-- **A.** Agency
-- **B.** Augmentation
-- **C.** Diligence
-- **D.** Automation
+**4.** What should the Delegation line say about orders to the central store? *Choose one.*
 
-**7.** Which request shows strong Description? *Choose one.*
+- **A.** The run drafts them, and Neema places them at 8 a.m.
+- **B.** The run drafts them, and each shop places its own
+- **C.** The run places them, and nobody looks at them again
+- **D.** The run places them, and Neema may change them later
 
-- **A.** "Make the overdue report the same way as last month, but tidier and quicker."
-- **B.** "You are an expert credit controller. Produce a thorough, accurate overdue report."
-- **C.** "Table customer, amount and days overdue; list any with no due date separately."
-- **D.** "Help me with the overdue report, and ask me questions if anything is unclear."
+**5.** Neema can check the order once a week. Which time should the plan name? *Choose one.*
 
-**8.** A team uses all four Ds on one job. Which TWO belong to Diligence? *Choose two.*
+- **A.** Monday at 8 a.m.
+- **B.** Friday at 3 p.m.
+- **C.** Monday at noon
+- **D.** Tuesday at 2 p.m.
 
-- **A.** Choosing the table's columns and their order
-- **B.** Picking the model and effort for the job
-- **C.** Deciding what data may go into the tool
-- **D.** Deciding who signs before the result is used
+**6.** The hill shop needs its bags every week too. How should Neema plan the runs? *Choose one.*
 
-**9.** A manager reviews Claude's draft only by asking "does this look right?" Which D needs strengthening? *Choose one.*
+- **A.** On Sunday for five shops, and on Monday at 11:30 for the hill shop
+- **B.** On Sunday for five shops, and a week later for the hill shop's count
+- **C.** On Sunday for all six shops, with the hill shop's count of last week
+- **D.** On Monday at 11:30 for all six shops, so that every count is there
 
-- **A.** Description: say what form the draft should come back in
-- **B.** Discernment: say who checks, when and against what
-- **C.** Delegation: limit what Claude may decide on its own
-- **D.** Diligence: record who signs the draft off before use
+#### Single questions
 
-**10.** A firm lets Claude approve small refunds alone but routes larger ones to a person. Which D is this? *Choose one.*
+**7.** Claude sorts 60 ideas from the staff of a workshop into a top ten. The list is neat, and all the ideas are real. But the cheap ones stand first, and the manager had hoped for those that prevent accidents. What should the next request add? *Choose one.*
 
-- **A.** Diligence
-- **B.** Discernment
-- **C.** Description
-- **D.** Delegation
+- **A.** Who will read it: a manager who answers for safety
+- **B.** How to behave: strict, and ready to question weak ideas
+- **C.** How to rank: accidents prevented first, then the cost
+- **D.** What to hand back: ten ideas, with a reason beside each
 
-**11.** A team writes its 4D plan and commits it before the run. Why does the timing matter? *Choose one.*
+**8.** Tonight an AI run will sort 900 letters by one written line of instructions. The line was agreed in a long chat. How can the team best find out this afternoon whether the line is clear enough? *Choose one.*
 
-- **A.** So Claude can read the plan as its instructions while it runs the job
-- **B.** So the plan can be updated afterwards to match what the run produced
-- **C.** So the run can be compared with a plan made before seeing the result
-- **D.** So the plan is short enough to fit in the model's context window
+- **A.** Ask the AI in the long chat whether the line is clear enough
+- **B.** Run all of the letters tonight, and look for mistakes tomorrow
+- **C.** Let a colleague read it, and say what they would expect from it
+- **D.** Give it with ten letters to a new chat that knows nothing else
 
-**12.** Before the full run, how can a team test that the Description line of its plan says what it means? *Choose one.*
+**9.** An AI run works alone each night and compares two customer lists. A new colleague asks if it may also correct a wrong address. What settles the question tonight? *Choose one.*
 
-- **A.** Give it to a fresh chat with a small sample, and compare with the intent
-- **B.** Read it aloud and ask if anyone finds it confusing
-- **C.** Ask Claude in the same chat to rate the Description line out of ten for clarity
-- **D.** Run the full job, then judge the Description line by how the results turned out
+- **A.** The number of nights it has worked without a mistake
+- **B.** The fact that it works alone, without a person there
+- **C.** The line in its plan that says what it may change
+- **D.** The backup, from which the old list can be brought back
+
+**10.** A manager gets a report from an AI run each week, and never sees the run at work. They want to know how the reports are made. Which two things show it best? *Choose two.*
+
+- **A.** The records of what the last few runs read and wrote
+- **B.** The time at which each of the reports was finished
+- **C.** The AI's note that it has checked all of its figures
+- **D.** Mistakes that come back in one report after another
+
+**11.** Tonight an AI run drafts thank-you letters for a charity for the first time. A person reads the drafts tomorrow. Which two decisions can't wait until tomorrow? *Choose two.*
+
+- **A.** What it does when a gift has no amount
+- **B.** Which drafts are good enough to be sent
+- **C.** What the next run should do differently
+- **D.** Which facts about the givers may go in
+
+**12.** AI drafts the notes of a meeting. A manager corrects and signs them. A partner company, which wasn't at the meeting, will plan its work from them. What should the manager do about AI's part? *Choose one.*
+
+- **A.** Tell the people who were at the meeting, as they know the facts
+- **B.** Say in the notes that AI drafted them, and who checked them
+- **C.** Tell the partner company about it if somebody there asks
+- **D.** Say nothing, as the manager has corrected and signed the notes
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all twelve</summary>
 
-**1. D.** Thinking together on a task, back and forth, is augmentation. Automation (A) is the AI doing a described task, agency (B) is the AI working alone on tasks still to come, and delegation (C) is one of the 4Ds, not a way of working. *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
+**1. C.** The run couldn't read those four pages, and last week it invented text on such pages. The safety text is already signed and only copied in, so the rest of the time goes to pages that nobody has checked. (A) helps to keep the words the same, but a gap can be on any page. (B) is the usual order, as a mistake there can hurt someone. Here a translator has already checked and signed these ten pages. (D) misses the real danger. The invented text last week was smooth. *Domain 2: Output Evaluation and Quality Control. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
 
-**2. A, D.** Delegation is what the AI may do alone; Discernment is judging the result. Report categories (B) and wording (C) are Description: how the result comes back. *Domain 4: Workflow Design and Integration. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+**2. C.** Kauris has already settled the style, the length, the words and the examples. So the job can be described fully at once, and the choice between the slogans is the client's. (A) is right while the style is still open, and each version shows what the next should be. Here it uses up the quarter of an hour on choices that Kauris has made. (B) puts a job that comes once into a run that turns manuals into drafts every night. (D) is possible, but five good slogans take one person longer than a quarter of an hour. *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
 
-**3. A.** Description covers what to hand back and what to do when something is missing. Checking (B) catches the gap after the fact, more authority (C) makes it worse, and a sign-off (D) is about responsibility, not the request. *Domain 1: Task Definition and Prompting. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+**3. A.** What may go in is settled before the run, client by client (constraint 2). For Halla's manual, a translator is free who works without AI (constraint 3). (B) hides whose manual it is, but Halla forbids AI for the manual itself. (C) is polite to Halla, but Kauris would not get its two drafts by 7 a.m. (D) checks the result better. The manual has still been given to an AI. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
 
-**4. C.** Diligence is taking responsibility: what may go in, disclosure, and who signs. Description (A) is the request, Delegation (B) is what the AI does alone, and Discernment (D) is judging the result. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+**4. D.** The store sets the bags aside from 6 a.m., before Neema starts. A wrong order can be changed free of charge until Tuesday at noon, so the run can act first. (A) is right when an action can't be taken back. Here it costs the shops their place in the line. (B) needs six people to act before 6 a.m., and Neema no longer sees the whole order. (C) uses the early start, but gives up the free days in which a mistake can be put right. *Domain 4: Workflow Design and Integration. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
 
-**5. A.** AI working alone on tasks still to come is agency, and it needs the most control. Automation (B) is a described task a person starts, augmentation (C) is working together, and delegation (D) is one of the 4Ds. *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
+**5. C.** At noon on Monday the hill shop's count is typed, so all six shops can be checked. A full day is left to change the order. (A) is the first chance, but the hill shop's count is still on paper then. (B) is a quiet time for a review. By then this week's order can no longer be changed. (D) has every count, but the free changes ended at noon. *Domain 4: Workflow Design and Integration. Read:* [0.3.3 Putting the 4Ds together](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/putting-them-together/)
 
-**6. D.** A described, bounded task that the AI does is automation. It isn't ongoing work on future tasks (A), nobody thinks it through together (B), and Diligence (C) is one of the 4Ds. *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
+**6. A.** The five shops can order on Sunday night and keep their early place in the book. The hill shop's count is typed on Monday at 11 a.m., so its order comes from a second, small run. (B) uses only Sunday runs, but the count is then a week old, and the shop waits a week for its bags. (C) gives the hill shop an early place too, but its order would rest on an old count (constraint 2). (D) is simpler, with one run and one order. But the first orders get the bags, and five shops would lose half a day. *Domain 1: Task Definition and Prompting. Read:* [0.3.3 Putting the 4Ds together](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/putting-them-together/)
 
-**7. C.** Description says what comes back, in what form, and what to do when something is missing. Last month (A) relies on memory, a persona (B) names no result, and D leaves the result undefined. *Domain 1: Task Definition and Prompting. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+**7. C.** The list came back in the right form, but by the wrong measure. How the AI should weigh the ideas is a step of the work, and only the manager can say it. (A) is a hint, and may help. The AI must still guess what the reader wants to see first. (B) would make the list shorter or harder to get into, but doesn't say what counts as strong. (D) makes it easier to see why an idea stands first. The ideas would still be weighed by cost. *Domain 1: Task Definition and Prompting. Read:* [0.3.2 The four Ds, "The framework's names for the parts"](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/#the-frameworks-names-for-the-parts)
 
-**8. C, D.** Diligence covers what goes in, disclosure and sign-off. Columns (A) are Description, and picking the model (B) is setting up the work, not taking responsibility for it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.3.3 Putting the 4Ds together](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/putting-them-together/)
+**8. D.** The run will have only the line, without the talk behind it. A new chat has the same gap, so ten letters show what the line really does. (A) asks an AI that has read the whole talk. It knows what the team meant, but the run won't. (B) is a true test, but 900 letters may have to be sorted again. (C) can improve the words, but it shows how a person reads them, and not what an AI does. *Domain 1: Task Definition and Prompting. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
 
-**9. B.** Discernment is judging the result against something definite, and "does this look right?" has nothing to judge against. Description (A), Delegation (C) and Diligence (D) cover other parts of the job. *Domain 2: Output Evaluation and Quality Control. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+**9. C.** Working alone says how the AI works, and gives it no right to act. What it may change is decided action by action, in writing, before the run. (A) is a good reason to give it more rights later. Somebody still has to decide that. (B) mixes up two things. A run can work alone and still be told to change nothing. (D) helps the person who writes the line, as the mistake can be undone. It isn't a permission. *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
 
-**10. D.** Deciding what the AI may do alone, and what goes to a person, is Delegation. The others are disclosure and sign-off (A), judging results (B) and describing the request (C). *Domain 4: Workflow Design and Integration. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+**10. A, D.** A run's record shows what it opened and wrote. A mistake that comes back points to a fault in how the report is made, not to bad luck. (B) shows that the run works on time, but not what it did. (C) is the run's word about itself. It can stand under a wrong report too. *Domain 2: Output Evaluation and Quality Control. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
 
-**11. C.** A plan fixed before the run is an honest yardstick; one written after drifts to fit the result (B). The plan is for the people (A), and length (D) isn't the reason. *Domain 4: Workflow Design and Integration. Read:* [Lab 0.3: Your 4D plan, before the run](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/lab/)
+**11. A, D.** Nobody is there during the run. What goes in, and how it acts when something is missing, must be written down before it starts. (B) is judged after the run, when the drafts are there. (C) comes out of tomorrow's reading. The first run has to show it. *Domain 4: Workflow Design and Integration. Read:* [0.3.3 Putting the 4Ds together](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/putting-them-together/)
 
-**12. A.** A fresh chat with a small sample shows what the words alone produce, before the job depends on them. Reading it aloud (B) and a rating (C) are opinions about the words, and testing on the full run (D) is too late. *Domain 1: Task Definition and Prompting. Read:* [Lab 0.3: Your 4D plan, before the run](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/lab/)
+**12. B.** Everyone who relies on the work should know, also people who never used the AI. A line in the notes reaches them all. (A) reaches people who can find mistakes. The partner relies on the notes and hears nothing. (C) leaves it to the partner to guess that there is something to ask. (D) takes responsibility for the text, which is right. It isn't the same as being open about how it was made. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
 
 </details>
 

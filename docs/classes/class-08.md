@@ -213,7 +213,9 @@ Do it in the **chat tab** of Claude Desktop, in your project, with the two skill
 
 **2. The book's Check yourself round,** on your own in the book, with no AI. Write your score for each exam domain in the step's `NOTES.md`: [step 15](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/check-yourself/), [step 16](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/check-yourself/).
 
-**3. Practice questions.** Each is shown one at a time; answer first, then Claude tells you if you were right, explains why, and answers your questions.
+**3. Practice questions,** on their own pages: [step 15](https://panaversity.github.io/learn-ai-at-work/practice/step-15.html) and [step 16](https://panaversity.github.io/learn-ai-at-work/practice/step-16.html). Answer each one on your own first, then read the answer and the reasons.
+
+Or answer them in the **chat tab** of Claude Desktop with the practice-questions skill, when you want to ask about an answer. Each is shown one at a time; answer first, then Claude tells you if you were right, explains why, and answers your questions.
 
 ```text
 Practice questions for class 8.

@@ -1,5 +1,7 @@
 # Step 01: What AI Actually Is
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 01` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Find out what an AI actually is, and why it can sound right and be wrong. You see the tokens it reads, ask Claude Copperleaf questions with and without the files and the web, watch a chat remember and a new one forget, log where each answer came from, name what went wrong with four properties, then choose which model to use for which job.
@@ -283,165 +285,198 @@ Most of these are already columns in your log, so this is one read of `work/fiel
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Seventeen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 01 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all seventeen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 01.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 01.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 🖥️ **Answer them on [this step's own page](https://panaversity.github.io/learn-ai-at-work/practice/step-01.html).** A case stays on the screen beside its questions, and each answer explains why the other options are wrong. The page is made from the questions below, so you can also read them here.
 
-**1.** Claude states a regulation's effective date with great confidence, with no source. What does that confidence tell you? *Choose one.*
+> 📝 **Practice in the CCAO-F 1.1 style.** Seventeen questions, written like the exam's: each says how many answers to choose. The first eight are on two shared cases: read the case, and look for the fact or the constraint that decides each question. The other nine stand alone. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 01 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all seventeen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 01.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 01.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. They were renewed on 27 December 2026, so if you answered them before that day, answer them again. If you miss one, read the section it names.
 
-- **A.** Nothing: it sounds equally sure when guessing; check an official source
-- **B.** It probably came from a web search, which makes it more likely current
-- **C.** It is probably right: models hedge when they are unsure of a fact
-- **D.** It came from its training, so check the cutoff and record the date
+#### Case 1: Saturdays in the garden
 
-**2.** An analyst asks Claude to count exactly how many rows in a 4,000-row export have a status of "Overdue". What is the most reliable way? *Choose one.*
+> Busi plans weddings at Fynbos Yard, a wedding venue near Cape Town. Claude drafts the letters to the couples, and Busi reads each one before it goes out.
+>
+> In June, the owner raised the prices and put them on the venue's website. The price list on Busi's computer is still the old one.
+>
+> Each couple has its own chat. Couples often phone to change a wish, and Busi types it only into that chat. The guests' meals are in a spreadsheet. Some guests choose by phone, and Busi adds their meals on Fridays.
+>
+> **Constraints**
+>
+> 1. Claude's memory and its search of past chats are switched off.
+> 2. A couple gets an answer within two hours.
+> 3. Busi has tested the faster model on 30 old questions. It was right on prices and menus, but it often left out a condition of the contract.
 
-- **A.** Ask for the count twice in normal replies and use the average
-- **B.** Ask Claude to count the first 400 rows and multiply by ten
-- **C.** Have Claude run code on the file to count the rows exactly
-- **D.** Ask for the count in a reply, with each row listed as proof
+**1.** A new couple asks what a Saturday in November costs. How should Claude get the price? *Choose one.*
 
-**3.** Midway through a very long chat, Claude starts ignoring a constraint given at the start. What is a likely reason, and a good fix? *Choose one.*
+- **A.** Work from what it knows about Cape Town venues
+- **B.** Read the attached price list, and quote the line
+- **C.** Read a letter that Busi sent to a couple in May
+- **D.** Search the venue's website, and name the page
 
-- **A.** Memory is full; clear it, and Claude will recall the constraint
-- **B.** Early text may be out of view; restate the key points in a fresh chat
-- **C.** The model is degrading under load; switch to a smaller, faster one
-- **D.** Claude decided the constraint no longer applied; ask why it changed
+**2.** A couple phoned four times in May. On Monday they ask for a new plan of the day, with all their wishes in it. Where should Busi ask Claude for it? *Choose one.*
 
-**4.** A team must pick a model and effort for two jobs: tagging 500 support emails by topic, and a judgment call on a contract clause. What is the best plan? *Choose one.*
+- **A.** In a new chat that is told to look up the old one
+- **B.** In a new chat, after asking the old one to remember
+- **C.** In the couple's own chat, with a short new message
+- **D.** In a new chat, with the guest spreadsheet attached
 
-- **A.** A fast model for tagging, tested on a sample; a capable one for the contract
-- **B.** The most capable model at high effort for both, so neither job is risked
-- **C.** The same mid-range model for both, so results are consistent across jobs
-- **D.** A fast model for both, with a person spot-checking the contract judgment
+**3.** It is Thursday. The kitchen needs the number of vegetarian meals for Saturday. Claude ran a small program on the spreadsheet and found 31. What should Busi do next? *Choose one.*
 
-**5.** Claude lists five court cases supporting a claim. A paralegal can't find two of them. What is the likely explanation? *Choose one.*
+- **A.** Add the meals chosen by phone, and run it again
+- **B.** Ask Claude in the chat if it is sure of the 31
+- **C.** Send the 31 to the kitchen as it stands now
+- **D.** Count the vegetarian rows by hand, and compare
 
-- **A.** The two cases are probably too recent to be in legal databases yet
-- **B.** The paralegal likely misspelled them; have her review and recheck her search
-- **C.** The model wrote plausible text without a source; verify every citation
-- **D.** The cases were probably settled, so their records were sealed later
+**4.** It is 1 p.m. The app shows that the strong model is not available until 5 p.m. The other models work. A couple asks which menus have no meat. What should Busi do? *Choose one.*
 
-**6.** A user asks Claude about an event from last month and gets an outdated answer. What should she do? *Choose one.*
+- **A.** Lower the strong model's effort, and ask again
+- **B.** Wait until the strong model is back at 5 p.m.
+- **C.** Test the faster model on ten questions first
+- **D.** Let the faster model write the draft right away
 
-- **A.** Ask again in an incognito chat, then check the new answer carefully there
-- **B.** Ask again, stating firmly that the event happened last month
-- **C.** Switch to the most capable model, which has the most recent training
-- **D.** Use web search or research so the answer comes from a current source
+#### Case 2: Labels for the felt room
 
-**7.** Claude miscounts the letters in a product code. Why? *Choose one.*
+> Aibek writes the labels for the museum of Tash-Bulak, a small town in Kyrgyzstan. Claude drafts each label from a photo of the object's card. All 180 labels so far are in one long chat.
+>
+> Its first message has the rule: "Write for a child of twelve. End with the card's number." Twice this week, Claude stopped following it. Each time, Aibek typed the rule again, and a few labels later it was lost.
+>
+> The objects are gifts from families in the town. Nothing about them was ever published, except about the three carpets. The national museum has a page about each of them on its website.
+>
+> Gulnara leads the museum's workshop. They have made felt, a thick wool cloth, for 30 years.
+>
+> **Constraints**
+>
+> 1. The labels are cut into metal plates. A plate can't be changed later.
+> 2. A plate holds 300 characters. The plate maker's order form counts them, and it counts the letters ө, ү and ң twice.
 
-- **A.** It reads tokens, not letters, so counting characters is unreliable
-- **B.** It was rushed, and a higher effort setting would make it count right
-- **C.** The product code uses unusual characters that confuse every model
-- **D.** It copied the count from a similar code it had seen in training
+**5.** Today's label is written for experts, and it has no card number. What should Aibek do? *Choose one.*
 
-**8.** Which TWO jobs suit a fast, cheaper model, if a quick test confirms it? *Choose two.*
+- **A.** Ask Claude to explain why it doesn't follow the rule
+- **B.** Send the photo of the card again, in a larger size
+- **C.** Type the rule once more in the chat, as a firm order
+- **D.** Go on in a new chat, with the rule and a good label
 
-- **A.** Tagging short emails by topic
-- **B.** Deciding a disputed refund for a key customer
-- **C.** Judging a contract clause's legal risk
-- **D.** Reformatting a list into a table
+**6.** The card of a carpet names the family and the village. Claude's label adds "made around 1890", but the card has no year. What should Aibek do about the year? *Choose one.*
 
-**9.** A team writes a prompt asking Claude to "be accurate and never make things up." Why isn't that enough? *Choose one.*
+- **A.** Look for the year on the national museum's page
+- **B.** Take it out, and say that the year isn't known
+- **C.** Ask Claude for the source, and add it below
+- **D.** Keep it, as the word "around" shows some doubt
 
-- **A.** Claude ignores lines like that, so they should go in capital letters
-- **B.** It is too short; a full page of accuracy rules would work better
-- **C.** A request can't stop prediction errors; give sources, tools and checks
-- **D.** It should say "you are an expert fact-checker who verifies every source"
+**7.** Aibek wants a short text on how felt is made. No card explains it, so Claude writes a draft from its training. What is the best next step? *Choose one.*
 
-**10.** What becomes possible when a model is given tools such as file reading and code? *Choose one.*
+- **A.** Give the draft to Gulnara to correct
+- **B.** Drop the draft, as no card supports it
+- **C.** Ask a second AI to check the draft
+- **D.** Compare the draft with two web pages
 
-- **A.** It stops making mistakes, because every answer now comes from a tool
-- **B.** It can ground its answers in your files and in exact computation
-- **C.** It remembers every earlier chat: tools save the conversation
-- **D.** It no longer needs checking, as long as each tool result is shown
+**8.** Claude writes a label in Kyrgyz, and says that it has 291 characters. How should Aibek check that it fits on the plate? *Choose one.*
 
-**11.** Claude gives a date, the user replies "Are you sure? I think it was 2025," and Claude changes its answer. What does this show? *Choose one.*
+- **A.** Let Claude count again by running a small program
+- **B.** Let Claude spell it out, one letter after the other
+- **C.** Paste it into the order form, and read the number
+- **D.** Count the characters by hand, and add the spaces
 
-- **A.** The second answer is more reliable, because Claude has corrected itself after a nudge
-- **B.** Models tend to agree with the asker, so check a source, not the new answer
-- **C.** Claude searched again, so the new date comes from a newer source
-- **D.** The first answer was a typing slip that the user's question caught
+#### Single questions
 
-**12.** A user starts a new chat, and Claude doesn't know what they agreed yesterday. Why? *Choose one.*
+**9.** A school secretary asks Claude to shorten a letter about a class trip. The short letter no longer says what the children must bring. The secretary writes "Shorter, half a page" again, and the list is still missing. What should they write now? *Choose one.*
 
-- **A.** The model was retrained overnight and lost what it learned in the chat
-- **B.** Memory deleted the chat, because it was longer than memory can hold
-- **C.** Yesterday's chat ran past the model's cutoff date, so it was dropped
-- **D.** Each new chat starts a fresh context unless the facts are given again
+- **A.** "Half a page. Parents must see all that the children bring."
+- **B.** "Half a page, please. Write it all in bullet points."
+- **C.** "Half a page. Read my first message again, please."
+- **D.** "Half a page. It is a letter to busy parents."
 
-**13.** Claude answers a policy question wrongly. The user attaches the current policy and asks again, and the answer is right. What changed? *Choose one.*
+**10.** In a hotel, the staff must ask early for a holiday. A trainee asks Claude how many days before. Claude says ten. The trainee writes, "Are you sure? I think it is five." Claude says, "You are right, five." How should the trainee ask now? *Choose one.*
 
-- **A.** The answer now comes from the document in its context, not its training
-- **B.** The second question was worded more clearly, so it understood what was asked
-- **C.** Attaching a file switches Claude to a more capable model for the reply
-- **D.** Claude remembered the mistake and avoided repeating it the second time
+- **A.** Open a new chat, and ask how many days it is
+- **B.** Ask Claude to choose between five days and ten
+- **C.** Attach the staff rules, and ask how many days it is
+- **D.** Attach the staff rules, and ask if five days is right
 
-**14.** A manager compares two AI tools for month-end reports. Both say they run the same model, yet one finishes the reports correctly far more often. Before choosing, what should she conclude and do? *Choose one.*
+**11.** A shop owner writes to the city about a parking fee. Claude's draft names five city rules by their numbers. The owner looks up two of them in the city's rule book, and neither is there. What should the owner do next? *Choose one.*
 
-- **A.** The model's name is what counts, so pick the cheaper of the two tools
-- **B.** One vendor must have a newer copy, so ask each for the training date
-- **C.** The longer-used tool has learned her reports, so keep using that one
-- **D.** The tools around the model differ, so test both on her own reports
+- **A.** Ask Claude for a web link to the two rules
+- **B.** Take the two out, and keep the other three
+- **C.** Look up the other three rules as well
+- **D.** Write next to the two that they aren't confirmed
 
-**15.** A newer, larger model adds long numbers that an older, smaller one got wrong. What should a careful team do? *Choose one.*
+**12.** The lowest legal wage in a country went up three weeks ago. A cafe manager asks Claude for it, with web search switched off. Claude gives the old amount. What helps most? *Choose one.*
 
-- **A.** Stop using code for sums, since larger models are now exact at arithmetic
-- **B.** Keep the old model, since a sudden new skill is most likely a test fluke
-- **C.** Retest its own tasks on the new model, and keep a tool for exact sums
-- **D.** Ask the vendor which addition rule was written into the new weights
+- **A.** Tell Claude that the wage went up three weeks ago
+- **B.** Choose the strongest model, and ask again there
+- **C.** Raise the effort, so that Claude thinks for longer
+- **D.** Turn on web search, and open the page that it names
 
-**16.** A marketing lead asks Claude to cut a campaign brief to one page. The shorter version leaves out the budget limits. She replies "Shorter. One page." more firmly, and the next version drops them too. What should she do? *Choose one.*
+**13.** An office that rents out flats wants to use a faster, cheaper model for some jobs. It will try the model on a few old examples first. Which two jobs should it try? *Choose two.*
 
-- **A.** Repeat the instruction in capitals, so Claude treats it as a firm rule
-- **B.** Say the goal: one page that still shows every budget limit up front
-- **C.** Switch to the fastest model, since cutting length is simple formatting
-- **D.** Paste the same one-page instruction into a fresh chat and review it there
+- **A.** Deciding if a tenant may pay two months late
+- **B.** Choosing between two offers for a new roof
+- **C.** Putting a typed list of names into a table
+- **D.** Sorting the emails into repairs, rent and other
 
-**17.** A sales team's AI chat can't answer questions about the firm's own discount rules, and guesses when pressed. Which TWO push this limit out? *Choose two.*
+**14.** A dentist's office compares two AI apps for its monthly report. Both use the same model, and one costs half as much. How should the office choose? *Choose one.*
 
-- **A.** Attach the current discount policy to the chat before asking
-- **B.** Raise the effort setting so it reviews its guess more carefully
-- **C.** Give it a connector to the folder where approved rules are kept
-- **D.** Ask for the answer in a fixed table format that a person can check
+- **A.** Ask both makers when their model was trained
+- **B.** Let both apps make last month's report
+- **C.** Take the cheaper app, as the model is the same
+- **D.** Take the app that has more users like them
+
+**15.** On Monday, a clerk told Claude in a chat that the office is closed on Wednesdays. Claude answered, "Thanks, I will remember that." On Thursday, a new chat says that the office is open all week. Claude's memory is off, and the clerk doesn't use a project. What should the clerk do from now on? *Choose one.*
+
+- **A.** Do all the work in Monday's chat, and never leave it
+- **B.** Give the opening days at the start of each new chat
+- **C.** Choose a model that was trained more recently
+- **D.** Tell the new chat, and ask it to learn them for good
+
+**16.** A bakery used Claude to run a small program that adds up 900 sales each week. A new, larger model has now added ten short lists in its replies, all correctly. How should the bakery get its weekly total from now on? *Choose one.*
+
+- **A.** Let the new model run a program for the sum
+- **B.** Let the new model add the 900 sales in its reply
+- **C.** Let the new model add them twice, and compare
+- **D.** Let the new model add them, and show each step
+
+**17.** The volunteers of a sports club ask Claude about the club's own refund rules, and it guesses. The current rules are in a shared folder that Claude has never seen. Which two changes help Claude to give the right rule? *Choose two.*
+
+- **A.** Tell Claude to be accurate and never to guess
+- **B.** Attach the club rules before you ask it
+- **C.** Ask Claude to name the rule behind each answer
+- **D.** Connect Claude to the folder with the rules
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all seventeen</summary>
 
-**1. A.** Confidence is not evidence: the model writes in the same sure style whether it knows or is guessing. Without a cited source you can't tell where it came from (B), models don't reliably hedge (C), and training data can be wrong or out of date even before the cutoff (D). *Domain 2: Output Evaluation and Quality Control. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
+**1. D.** The new prices are only on the website. A web search puts that page in front of Claude, and Busi can open the page to check the price. (A) gives a likely price for such a place. Its training doesn't hold this venue's new prices. (B) is usually the best way, as the file is the venue's own. But this file still has the prices from before June. (C) gives a real price of this venue, but the prices went up in June. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/)
 
-**2. C.** Exact counting is a job for a tool, so the answer comes from the data, not a prediction. Averaging (A), sampling (B) and a long listed reply (D) are still predictions. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/)
+**2. C.** The wishes are in this couple's chat and nowhere else. The app sends that whole chat to the model again before each reply, so the wishes are in front of it. (A) would need the search of past chats, and that is switched off (constraint 1). (B) would need the memory feature, and that is switched off too (constraint 1). (D) gives Claude a clean start and the meals. But the spreadsheet doesn't have the wishes that came by phone. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.1 The machine, "Then why did yesterday's chat seem to remember you?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/#then-why-did-yesterdays-chat-seem-to-remember-you)
 
-**3. B.** The model sees only what is in its context window. Restating the essentials in a new chat, or putting them in standing instructions, fixes it. Memory (A), model size (C) and asking for reasons (D) don't address context. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/)
+**3. A.** The program counts exactly, but it counts only what is in the spreadsheet. The meals chosen by phone since last Friday are not in it yet. (B) gives another sure sentence, but no new fact. Claude can't see the meals that are missing. (C) is right when the list is complete, because a program counts exactly. On a Thursday it isn't complete. (D) checks the counting, and the counting was not the problem. The same meals would be missing. *Domain 2: Output Evaluation and Quality Control. Read:* [0.1.3 From predictor to worker, "Does a tool make the answer true?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/#does-a-tool-make-the-answer-true)
 
-**4. A.** Match model and effort to each job, and test the cheaper choice instead of guessing. One setting for both (B, C) wastes money or quality, and a spot check (D) doesn't make a fast model fit a judgment call. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/)
+**4. D.** The test is done, and the faster model was right on menus (constraint 3). Busi reads the letter before it goes out, and the couple has its answer in time. (A) changes how long the model thinks. But the strong model isn't available before 5 p.m., at any effort. (B) is right for a question about the contract. For a menu it only makes the couple wait too long (constraint 2). (C) is the right habit with a model that nobody has tried on this kind of question. Here it has been done. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/)
 
-**5. C.** Models predict text and can invent citations, so verify each one. The others assume the cases are real without any evidence. *Domain 2: Output Evaluation and Quality Control. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
+**5. D.** In a very long chat, a rule from the start fades. Typing it again has already failed twice, so a fresh chat that starts with the rule is the better cure. (A) brings a likely story about the cause. The chat stays as long as it was. (B) helps when Claude misreads the card. Here the style and the ending are wrong, not the facts. (C) is the quick cure the first time that a rule fades. Here it has helped for only a few labels, twice. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.4 What it can and can't do, "Why do most failures involve two properties?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/capabilities-and-limitations/#why-do-most-failures-involve-two-properties)
 
-**6. D.** A model's knowledge has a cutoff, and tools bring current sources. Incognito with a review (A) and pressure (B) don't add knowledge, and no model's training covers events after its cutoff (C). *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/)
+**6. A.** The card has no year, so 1890 is only a likely guess. But the national museum has a page about this carpet. Aibek can take the year from there, or leave it out if the page has none. (B) is right for the other objects, as nothing about them was ever published. For the carpets, there is a page to look at first. (C) may bring a source that was made up too. Claude had only the card, and the card has no year. (D) sounds careful, but the year still comes from nowhere. Visitors would take it for a fact. *Domain 2: Output Evaluation and Quality Control. Read:* [0.1.1 The machine, "What is a hallucination, and why does it happen?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/#what-is-a-hallucination-and-why-does-it-happen)
 
-**7. A.** Tokens explain the miscount, and code fixes it. Effort (B) doesn't change how text is read, and C and D guess at causes. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/)
+**7. A.** Making felt is an old and well-known craft, so Claude's training can give a fair draft. The museum has a person who knows the work, and they can see what is wrong. (B) is right for a claim about one object, as only its card can support that. This text is about a common craft. (C) may find a slip, but it works from training too. Two AIs that agree are no proof. (D) is right when nobody in the house knows the craft. Gulnara knows it better than a page does. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.4 What it can and can't do, "What are the four properties?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/capabilities-and-limitations/#what-are-the-four-properties)
 
-**8. A, D.** Simple, checkable jobs suit cheaper models; judgment calls (B, C) need more. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/)
+**8. C.** The form counts some letters twice (constraint 2). Only its number says if the plate maker will take the label. (A) is the best way to get an exact count. But a plain count takes each letter once, and the form doesn't. (B) helps Claude to see single letters, but it would still count ө, ү and ң once. (D) is slow, and it gives the plain number. The plate maker's number can be higher. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.2 Why it behaves the way it does, "What are tokens, and what do they measure?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/#what-are-tokens-and-what-do-they-measure)
 
-**9. C.** Accuracy comes from sources, tools and checks, not a request. Capitals (A), more rules (B) or a persona (D) are still requests. *Domain 1: Task Definition and Prompting. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
+**9. A.** Claude did what the words asked for, and missed what the secretary meant. Saying what the letter must do for the parents closes this gap. (B) changes the look of the letter. It doesn't say which facts have to stay. (C) sends Claude back to a message that never said what matters. (D) says who reads the letter, which often helps. But Claude still has to guess what may be cut. *Domain 1: Task Definition and Prompting. Read:* [0.1.4 What it can and can't do, "How does steerability fail?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/capabilities-and-limitations/#how-does-steerability-fail)
 
-**10. B.** Tools turn a predictor into something that does checkable work, but it can still err (A, D). Tools don't give it memory of every chat (C). *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/)
+**10. C.** Claude tends to agree with the person who asks, so its second answer proves nothing. The staff rules hold the answer, and a question without a number doesn't show Claude which answer the trainee hopes for. (A) no longer shows the answer that the trainee hopes for. But Claude has never seen the rules of this hotel, so it can only guess again. (B) sounds fair, but both numbers came without a source. The real one may be a third. (D) brings the right source, but the question still shows the answer that the trainee hopes for. *Domain 1: Task Definition and Prompting. Read:* [0.1.2 Why it behaves the way it does, "Why does the AI sound sure even when it is wrong?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/#why-does-the-ai-sound-sure-even-when-it-is-wrong-and-why-does-it-tend-to-agree-with-you)
 
-**11. B.** Models tend to agree with the person asking (sycophancy), so a changed answer under pressure is no evidence either way: check a source. Nothing shows a correction (A) or a search (C), and a slip (D) is a guess. *Domain 2: Output Evaluation and Quality Control. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
+**11. C.** The model can write a rule number that only looks real. Two of five were wrong, so the other three need the same check before the letter goes out. (A) asks the source of the mistake to prove itself. A link can be made up too. (B) removes the known mistakes. But the other three came from the same draft, and nobody has looked at them. (D) is honest, but the letter would still rest on rules that aren't in the rule book. *Domain 2: Output Evaluation and Quality Control. Read:* [0.1.1 The machine, "What is a hallucination, and why does it happen?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/#what-is-a-hallucination-and-why-does-it-happen)
 
-**12. D.** The model works from its training and its context window, and a new chat starts a new context; put what it needs in the chat, a project or memory. Chats don't retrain the model (A), memory doesn't delete chats (B), and the cutoff (C) is about training data. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/)
+**12. D.** A model's training stops at a date, and later facts can only reach it from outside. A search brings today's page, and the manager can read the amount there. (A) is true and useful, but Claude still doesn't know the new amount. It may guess one. (B) often gives better work. But no model's training holds a fact that came after it. (C) gives Claude more time to think about facts that it doesn't have. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.1 The machine, "What does the cutoff mean for your work?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/#what-does-the-cutoff-mean-for-your-work)
 
-**13. A.** Putting the source in front of the model moves the answer from what it learned in training to what it can read now. The wording (B) didn't change, attaching a file doesn't switch models (C), and it didn't learn from the mistake (D). *Domain 3: Capability, Model, and Context Selection. Read:* [Lab 0.1: Where the answer comes from](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/lab/)
+**13. C, D.** Both jobs are simple, there are many of them, and a person can see at once if the result is right. Such work suits a fast model. (A) needs judgment about a person and a risk. Use a stronger model for advice, and let a person decide. (B) weighs price, quality and risk, and a wrong choice is expensive. This is work for a stronger model and a person. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/)
 
-**14. D.** The model is stateless, so at each step it knows only what the harness, the program around it, put in front of it; the harness also chooses the tools and runs the loop. The same model can do well in one harness and poorly in another, so test whole tools on your own task. The model's name alone (A) ignores the harness; the same model has the same training (B); and the weights are frozen, so no tool learns her reports by being used (C). *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/)
+**14. B.** The app gives the model its files and tools. So the same model can do well in one app and badly in another. Last month's report shows which app does this job. (A) brings nothing new, because the same model has the same training. (C) would be right if the model were the whole product. The app around it can make a big difference. (D) is a fair first hint, but other offices have other files. The office's own report is the better test. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.3 From predictor to worker, "Is the model the whole product?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/#is-the-model-the-whole-product)
 
-**15. C.** Skills can appear as models are trained larger (emergent abilities), but they stay uneven, so retest your own tasks on a new model and keep exact sums on a tool. A larger model can still slip on a longer sum (A); the gain is a real effect of scale, even if researchers argue about how sudden it is (B); and nobody writes an addition rule into the weights (D). *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/)
+**15. B.** The model learns nothing from a chat, even when it says so. Each new chat knows only what is put in front of it, so the clerk has to give the opening days again. (A) keeps the fact for a while. But a chat that grows very long starts to lose what was said early. (C) brings newer facts about the world, but not the opening days of this office. (D) helps this one chat. The next new chat starts without them again. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.1 The machine, "Why can't it learn from you as you talk?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/#why-cant-it-learn-from-you-as-you-talk)
 
-**16. B.** This is steerability failing as letter over spirit: the model followed "shorter" word for word and missed what she meant. Saying the goal closes the gap; repeating the instruction more forcefully (A, D) doesn't, and a faster model (C) changes nothing about the instruction. *Domain 1: Task Definition and Prompting. Read:* [0.1.4 What it can and can't do: four properties](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/capabilities-and-limitations/)
+**16. A.** A larger model can add better, but it still predicts the answer, and it can slip on a long sum. A program works the total out exactly. (B) trusts ten short lists too far. A list of 900 sales is a much harder sum. (C) can show that something is wrong. But two equal answers can both be wrong. (D) often helps with a hard problem. But each step is still predicted, and 900 steps leave much room for a slip. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.1 The machine, "Why can a bigger model do things a smaller one couldn't?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/#why-can-a-bigger-model-do-things-a-smaller-one-couldnt)
 
-**17. A, C.** The firm's own rules were never in the model's training, so this is the knowledge limit; your own documents in the window, and tools that fetch them, push it out. More effort (B) adds working, not knowledge, and a fixed format (D) helps steerability, not knowledge. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.4 What it can and can't do: four properties](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/capabilities-and-limitations/)
+**17. B, D.** The club's rules were never in the model's training. Both changes put the real rules in front of it. (A) may bring more answers like "I don't know", and that is better than a guess. But it can't give Claude the rules. (C) is a good habit once Claude has the rules. Without them, it may name a rule that doesn't exist. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.4 What it can and can't do, "What pushes each limit out?"](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/capabilities-and-limitations/#what-pushes-each-limit-out)
 
 </details>
 
