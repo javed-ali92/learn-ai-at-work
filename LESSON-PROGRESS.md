@@ -1,17 +1,21 @@
 # Lesson Progress
 
-- Current step: Step 07 — ready to begin after Step 06 commit and push.
-- Route: Full route, using Claude Free with manual file handling.
-- Steps 00–05 completed, committed and pushed.
-- Step 06 theory: 9 readings completed.
-- Step 06 theory quizzes: 31/32 (96.88%); one score not saved.
-- Step 06 practical work and sixth project rule completed.
-- Teacher discussion completed with AI assistance.
-- Check yourself: 10/11 (90.91%), manually combined.
-- NOTES.md completed and verified.
-- Final Work-checker: zero exceptions.
-- Step 06 learning time: 11 hours at home.
-- Pending: GitHub review, commit, push and independent practice.
-- Open matters: Policy inconsistency, unverified operational matters and bank release approval.
-- Workflow: Prioritise Claude practical work while its free usage is available.
-- Teaching: Roman Urdu, one small task at a time; keep work files in English.
+- Current step: Step 07 — practical work complete with limitations.
+- Route: Full route using Claude Free with manual file handling.
+- Steps 00–06 committed and pushed.
+- Step 07 theory: 9 planned readings completed.
+- Theory quizzes: 17/17 (100%), latest attempts.
+- Overnight job brief and simulated statement pack completed.
+- All six morning checks and safety boundary test completed.
+- Instructions or memory test and second opinion completed.
+- Nine statements, 25 invoice rows and five draft letters reviewed.
+- Fact-check confirmations: 262/262 verified.
+- Final assessment: guided practice completed; teacher discussion completed.
+- NOTES.md and final Work-checker review completed.
+- Work-checker: 10 remaining exceptions, all explained.
+- Cloud-only activities skipped under the Free route.
+- Pending: Independent assessment, domain scores and book case discussion.
+- Pending: GitHub commit and push for Step 07.
+- Limitations: No external release authorised; operational records unverified.
+- Teaching: Roman Urdu, one small task at a time; work files in English.
+- Reviews and documentation were AI-assisted.

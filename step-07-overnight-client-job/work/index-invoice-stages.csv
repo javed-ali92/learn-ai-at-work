@@ -1,0 +1,17 @@
+Invoice,Days overdue,Stage,Description
+INV-4141,72,60,More than 60 days: proposed hold
+INV-4161,58,45,Final notice (45 to 59 days)
+INV-4193,38,35,Phone call (35 to 44 days)
+INV-4207,29,21,Second reminder (21 to 34 days)
+INV-4238,5,0,Under 7 days: statement only
+INV-4199,33,-1,"In dispute, not chased"
+INV-4237,5,0,Under 7 days: statement only
+INV-4196,37,35,Phone call (35 to 44 days)
+INV-4206,29,21,Second reminder (21 to 34 days)
+INV-4220,17,7,Friendly reminder (7 to 20 days)
+INV-4224,15,7,Friendly reminder (7 to 20 days)
+INV-4231,9,7,Friendly reminder (7 to 20 days)
+INV-4221,16,7,Friendly reminder (7 to 20 days)
+INV-4234,8,7,Friendly reminder (7 to 20 days)
+INV-4245,2,0,Under 7 days: statement only
+INV-4217,19,7,Friendly reminder (7 to 20 days)
