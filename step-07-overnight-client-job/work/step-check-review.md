@@ -46,13 +46,17 @@ All ten remaining exceptions have been reviewed and explained. They have not bee
 - Cloud-only activities and technical permission tests were not completed.
 - Actual ledger, payment, credit, dispute and approved template records were unavailable.
 - Exact citation verification was not fully independent.
-- Independent Check yourself assessment and domain scores remain pending.
-- The final assessment was completed through guided practice, not as an independent submission.
+- Independent Check yourself assessment completed: 20/21 (95.24%). Full domain scores unavailable. Incorrect answer reviewed.
+- Initial guided assessment was AI-assisted. The subsequent book Check yourself assessment was independent (20/21, 95.24%).
 - Review commands and documentation were AI-assisted.
 - No external release, customer contact or credit hold is authorised.
 
 ## Final decision
 
-Practical work and structural verification are complete with documented limitations. Independent assessment remains outstanding.
+Practical work and structural verification are complete with documented limitations.
+Independent Check yourself assessment: 20/21 (95.24%).
+Practice quiz improved from 5/15 to 9/15 (60%).
+Both guided reviews are complete.
+Further study is needed in four practice domains.
 
 Original checker reports are preserved unedited. Full Step 07 completion must not be claimed until the outstanding requirements have been addressed.

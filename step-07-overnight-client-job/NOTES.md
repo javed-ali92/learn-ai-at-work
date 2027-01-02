@@ -247,8 +247,7 @@ After correction: 24/24 (100%).
 These results are from AI-guided questions,
 not an independent assessment or official grade.
 
-The independent two-page final assessment
-and official score out of 10 remain pending.
+Independent written assessment completed: 9.5/10 (AI-assisted grading). Official grade not available.
 
 ## Questions for discussion
 
@@ -275,27 +274,33 @@ not been answered independently.
 
 ## Check yourself (on my own, without AI)
 
-Status: Deferred.
+Status: Completed independently (20/21, 95.24%).
 
 The book's independent Check yourself round
-has not yet been attempted independently.
+has been completed with 20/21 correct answers
+(95.24%). The incorrect answer was reviewed.
 
 | Exam domain | Score | Sections to re-read |
 |---|---|---|
-| 1. Task definition and prompting | Pending | Pending |
-| 2. Output evaluation and quality control | Pending | Pending |
-| 3. Capability, model and context selection | Pending | Pending |
-| 4. Workflow design and integration | Pending | Pending |
-| 5. Configuration and knowledge management | Pending | Pending |
-| 6. Responsible use, data protection and governance | Pending | Pending |
+| 1. Task definition and prompting | Not available | Not determined |
+| 2. Output evaluation and quality control | Not available | Not determined |
+| 3. Capability, model and context selection | Not available | Not determined |
+| 4. Workflow design and integration | Not available | Not determined |
+| 5. Configuration and knowledge management | Not available | Not determined |
+| 6. Responsible use, data protection and governance | Not available | Not determined |
 
-Overall independent score: Pending.
+Overall independent score: 20/21 (95.24%).
 
-I will identify domains below 70% after
-completing the independent assessment.
+The independent assessment is complete.
+Domains below 70% could not be determined
+because the full domain score breakdown
+is unavailable.
 
 The separate Step 07 practice website quiz
-has also been deferred.
+has been completed with two recorded attempts.
+The score improved from 5/15 to 9/15 (60%).
+Both guided reviews are complete.
+Further study is needed in four exam domains.
 
 ## Completion status
 
@@ -306,16 +311,197 @@ has also been deferred.
 - Second opinion: completed.
 - Guided final assessment: completed.
 - Guided teacher discussion: completed.
-- Independent final assessment: pending.
-- Full independent book discussion: pending.
-- Independent Check yourself: pending.
-- Practice website quiz: pending.
-- Final Work-checker: pending.
+- Independent final assessment: completed (20/21, 95.24%).
+- Core book discussion: completed (5/5 with AI guidance).
+- Independent book discussion: not verified.
+- Optional discussion questions: not attempted in this session.
+- Independent Check yourself: completed (20/21, 95.24%).
+- Practice website quiz: completed (5/15 initially, 9/15 on reattempt; both guided reviews completed; further study needed).
+- Final Work-checker: completed on 1 January 2027; 262 exceptions resolved and 10 remaining exceptions explained.
 - GitHub commit and push: pending.
 
 Documentation and reflection wording were
 prepared with AI assistance and approved
 by the learner.
+
+## Independent Assessment Result
+
+- Total questions: 21
+- Correct answers: 20
+- Incorrect answers: 1
+- Score: 95.24%
+- Case 4: Online progress could not be saved.
+- Domain scores: Full breakdown unavailable because the assessment result page is no longer accessible.
+- Incorrect answer review: Completed by learner.
+
+## Guided Core Book Discussion
+
+### Case 2: Nisha's First Client
+
+### Question 1: Overnight AI work
+
+AI can work while Nisha is away, but she remains
+responsible for instructions, monitoring and
+output verification.
+
+Evidence: Exhibits 3 and 8. The recorded runs
+were started manually, while overnight execution
+was part of the story.
+
+### Question 2: Safety and permissions
+
+Asking is not enforcing. Disconnecting Gmail
+is a technical control, while asking AI not to
+change client files is only an instruction.
+
+Evidence: Exhibit 6.
+
+### Question 3: Multiple reviewers
+
+Different reviewers can identify different
+problems based on their available evidence.
+Only Nisha could contact the client to resolve
+outstanding questions in the story.
+
+Evidence: Exhibit 5.
+
+### Question 4: AI Worker identity
+
+An email sent through Nisha's connected account
+would appear under her name. A business worker
+needs a separate identity, defined permissions,
+authority and accountability.
+
+### Question 5: Professional responsibility
+
+Selected option 2: Keep the second signature.
+
+Send only the checked inventory and development
+lines. Verify the lease before sending it on
+Monday. Keep client communication under human
+control.
+
+Risk: The incomplete bridge may disappoint Mark
+and reduce the chance of future assignments.
+
+Evidence: Thursday night - Three drafts.
+
+### Discussion completion
+
+- Core questions: 5/5 completed with AI guidance.
+- Optional questions: Not attempted in this session.
+- Independent discussion: Not verified.
+- Documentation prepared with AI assistance.
+
+## Step 07 Practice Website Quiz
+
+### Previous Attempt
+
+- Total questions: 15
+- Correct answers: 5
+- Incorrect answers: 10
+- Score: 33.33%
+- Result verified on: 2 January 2027
+- Original attempt date: Not verified.
+
+### Domain-wise Performance
+
+| Exam domain | Score | Percentage |
+|---|---|---|
+| 1. Task Definition and Prompting | 2/2 | 100% |
+| 2. Output Evaluation and Quality Control | 1/3 | 33.33% |
+| 3. Capability, Model and Context Selection | Not shown | N/A |
+| 4. Workflow Design and Integration | 0/1 | 0% |
+| 5. Configuration and Knowledge Management | 1/4 | 25% |
+| 6. Responsible Use, Data Protection and Governance | 1/5 | 20% |
+
+### Guided Review
+
+- All 10 incorrect answers reviewed with AI guidance.
+- Questions reviewed: 1, 4, 6, 7, 8, 10, 11, 12, 13, 15.
+- Guided review completed on 2 January 2027.
+- Independent reattempt: Completed (9/15, 60%).
+
+### Key Learning Points
+
+- Update the scheduled task's own instructions.
+- Retest safety boundaries after permission changes.
+- Separate authorized work from unauthorized changes.
+- Update the actual source used by the AI task.
+- AI-generated commit history is not human approval.
+- Investigate common patterns in detected errors.
+- Identify problems without making unauthorized changes.
+- Keep frequently changing data in separate files.
+- Restrict AI access using least privilege.
+- Check connected apps and external sharing tools.
+
+### Second Attempt
+
+- Date: 2 January 2027
+- Total questions: 15
+- Correct answers: 9
+- Incorrect answers: 6
+- Score: 60%
+- Previous score: 33.33%
+- Improvement: 26.67 percentage points.
+- Reattempt completed after guided review.
+- This was not a fresh unseen assessment.
+
+### Second Attempt Domain-wise Performance
+
+| Exam domain | Score | Percentage |
+|---|---|---|
+| 1. Task Definition and Prompting | 1/2 | 50% |
+| 2. Output Evaluation and Quality Control | 2/3 | 66.67% |
+| 3. Capability, Model and Context Selection | Not shown | N/A |
+| 4. Workflow Design and Integration | 1/1 | 100% |
+| 5. Configuration and Knowledge Management | 2/4 | 50% |
+| 6. Responsible Use, Data Protection and Governance | 3/5 | 60% |
+
+### Second Guided Review
+
+- All 6 incorrect answers reviewed with AI guidance.
+- Questions reviewed: 2, 5, 6, 12, 13, 15.
+- Repeated mistakes: 6, 12, 13, 15.
+- Review completed on 2 January 2027.
+
+### Areas for Further Learning
+
+- Continue safe work when some information is missing.
+- Keep approval records in the company's repository.
+- Separate authorized work from unauthorized changes.
+- Keep changing data separate from permanent rules.
+- Use separate accounts with restricted permissions.
+- Distinguish instructions from technical restrictions.
+
+### Learning Progress
+
+The practice score improved from 5/15 to 9/15.
+Four of the five measured domains improved.
+Four measured domains remain below 70%.
+Further study is needed before claiming mastery.
+Both practice attempts and guided reviews are recorded
+separately from the book's independent assessment.
+
+## Independent Written Final Assessment
+
+Date: 2 January 2027
+Case: Greenfield Community School
+
+- Part A: 2/2
+- Part B: 2/2
+- Part C: 3/3
+- Part D: 1.5/2
+- Part E: 1/1
+- Total: 9.5/10 (95%)
+
+All five parts completed by the learner.
+Model answers consulted after submission.
+Grading was AI-assisted, not an official grade.
+Original answers preserved without correction.
+No further assessment attempts planned.
+
+Evidence: work/independent-final-assessment.md
 
 ## Reflection
 
